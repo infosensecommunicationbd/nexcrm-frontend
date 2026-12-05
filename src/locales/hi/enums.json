@@ -1,0 +1,534 @@
+{
+  "leadStage": {
+    "new": "नया",
+    "contacted": "संपर्क किया गया",
+    "qualified": "योग्य",
+    "proposal": "प्रस्ताव",
+    "negotiation": "बातचीत",
+    "won": "जीता",
+    "lost": "हारा हुआ"
+  },
+  "leadSource": {
+    "website": "वेबसाइट",
+    "referral": "रेफ़रल",
+    "social_media": "सोशल मीडिया",
+    "cold_call": "कोल्ड कॉल",
+    "email_campaign": "ईमेल अभियान",
+    "other": "अन्य"
+  },
+  "leadNoteType": {
+    "general": "सामान्य",
+    "follow_up": "फ़ॉलो अप",
+    "meeting": "बैठक",
+    "call": "कॉल",
+    "email": "ईमेल",
+    "other": "अन्य"
+  },
+  "dealStage": {
+    "discovery": "खोज",
+    "proposal": "प्रस्ताव",
+    "negotiation": "बातचीत",
+    "won": "जीता",
+    "lost": "हारा हुआ"
+  },
+  "dealPipeline": {
+    "default": "डिफ़ॉल्ट",
+    "enterprise": "एंटरप्राइज़"
+  },
+  "dealLifecycle": {
+    "open": "खुला",
+    "won": "जीता",
+    "in_progress": "प्रगति पर",
+    "completed": "पूर्ण",
+    "paid": "भुगतान किया गया",
+    "closed": "बंद"
+  },
+  "dealPriority": {
+    "low": "कम",
+    "medium": "मध्यम",
+    "high": "उच्च",
+    "urgent": "अत्यावश्यक",
+    "critical": "गंभीर"
+  },
+  "companyIndustry": {
+    "Technology": "प्रौद्योगिकी",
+    "Finance": "वित्त",
+    "Healthcare": "स्वास्थ्य सेवा",
+    "Education": "शिक्षा",
+    "Retail": "खुदरा",
+    "Manufacturing": "विनिर्माण",
+    "Other": "अन्य"
+  },
+  "companyType": {
+    "Sole Proprietorship": "एकल स्वामित्व",
+    "Partnership": "साझेदारी",
+    "LLC": "सीमित देयता कंपनी (LLC)",
+    "Corporation": "निगम",
+    "Public": "सार्वजनिक",
+    "Private": "निजी",
+    "Non-Profit": "गैर-लाभकारी",
+    "Government": "सरकार",
+    "Self-Employed": "स्व-रोज़गार",
+    "Other": "अन्य"
+  },
+  "companyEmployeeCount": {
+    "1-10": "1-10",
+    "11-50": "11-50",
+    "51-200": "51-200",
+    "201-500": "201-500",
+    "501-1000": "501-1000",
+    "1001-5000": "1001-5000",
+    "5000+": "5000+"
+  },
+  "leadStatus": {
+    "new": "नया",
+    "open": "खुला",
+    "in_progress": "प्रगति पर",
+    "open_deal": "खुला सौदा",
+    "unqualified": "अयोग्य",
+    "attempted": "संपर्क का प्रयास किया",
+    "connected": "कनेक्ट किया गया",
+    "bad_timing": "खराब समय"
+  },
+  "lifecycleStage": {
+    "subscriber": "सदस्य",
+    "lead": "लीड",
+    "mql": "मार्केटिंग योग्य लीड",
+    "sql": "बिक्री योग्य लीड",
+    "opportunity": "अवसर",
+    "customer": "ग्राहक",
+    "evangelist": "प्रचारक",
+    "other": "अन्य"
+  },
+  "activityFilter": {
+    "empty": "सभी",
+    "note": "नोट्स",
+    "email": "ईमेल",
+    "call": "कॉल",
+    "meeting": "बैठकें",
+    "task": "कार्य"
+  },
+  "callOutcome": {
+    "connected": "कनेक्ट किया गया",
+    "left_voicemail": "वॉइसमेल छोड़ा",
+    "no_answer": "कोई जवाब नहीं",
+    "busy": "व्यस्त",
+    "wrong_number": "गलत नंबर"
+  },
+  "projectStatus": {
+    "draft": "मसौदा",
+    "not_started": "शुरू नहीं हुआ",
+    "planning": "योजना",
+    "in_progress": "प्रगति पर",
+    "on_hold": "होल्ड पर",
+    "review": "समीक्षा",
+    "completed": "पूर्ण",
+    "cancelled": "रद्द"
+  },
+  "projectPriority": {
+    "low": "कम",
+    "medium": "मध्यम",
+    "high": "उच्च",
+    "urgent": "अत्यावश्यक"
+  },
+  "projectVisibility": {
+    "internal": "केवल आंतरिक",
+    "shared_with_client": "ग्राहक के साथ साझा",
+    "restricted": "प्रतिबंधित टीम एक्सेस"
+  },
+  "projectClientPermission": {
+    "view_only": "केवल देखें",
+    "view_comment": "देखें + टिप्पणी करें",
+    "view_comment_chat": "देखें + टिप्पणी + चैट",
+    "view_comment_chat_tasks": "देखें + टिप्पणी + चैट + कार्य बनाएं",
+    "full_collaboration": "पूर्ण सहयोग"
+  },
+  "projectContentVisibility": {
+    "internal": "आंतरिक",
+    "shared_with_client": "ग्राहक के साथ साझा"
+  },
+  "projectUpdateVisibility": {
+    "internal": "केवल आंतरिक",
+    "client_visible": "ग्राहक को दृश्यमान"
+  },
+  "milestoneStatus": {
+    "pending": "लंबित",
+    "in_progress": "प्रगति पर",
+    "completed": "पूर्ण",
+    "overdue": "अतिदेय"
+  },
+  "taskStatus": {
+    "todo": "करना है",
+    "pending": "लंबित",
+    "due": "देय",
+    "completed": "पूर्ण",
+    "failed": "विफल",
+    "cancelled": "रद्द"
+  },
+  "taskPriority": {
+    "high": "उच्च",
+    "medium": "मध्यम",
+    "low": "कम",
+    "none": "कोई नहीं"
+  },
+  "taskVisibility": {
+    "internal": "केवल आंतरिक",
+    "shared_with_client": "ग्राहक के साथ साझा"
+  },
+  "taskRecurrence": {
+    "daily": "दैनिक",
+    "weekly": "साप्ताहिक",
+    "monthly": "मासिक",
+    "quarterly": "त्रैमासिक",
+    "semiannual": "6 महीने",
+    "yearly": "वार्षिक"
+  },
+  "ticketStatus": {
+    "open": "खुला",
+    "in_progress": "प्रगति पर",
+    "waiting_on_client": "ग्राहक की प्रतीक्षा",
+    "resolved": "हल किया गया",
+    "closed": "बंद"
+  },
+  "ticketPriority": {
+    "low": "कम",
+    "medium": "मध्यम",
+    "high": "उच्च",
+    "urgent": "अत्यावश्यक"
+  },
+  "ticketVisibilityScope": {
+    "internal_only": "केवल आंतरिक",
+    "assigned_client_only": "केवल सौंपा गया ग्राहक",
+    "company_all_clients": "सभी कंपनी ग्राहक"
+  },
+  "hrEmployeeStatus": {
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "on_leave": "अवकाश पर",
+    "probation": "परिवीक्षा",
+    "invited": "आमंत्रित",
+    "inviteExpired": "आमंत्रण समाप्त"
+  },
+  "leaveStatus": {
+    "pending": "लंबित",
+    "approved": "स्वीकृत",
+    "rejected": "अस्वीकृत",
+    "cancelled": "रद्द"
+  },
+  "leaveDuration": {
+    "full_day": "पूरा दिन",
+    "multiple": "कई दिन",
+    "first_half": "पहली छमाही",
+    "second_half": "दूसरी छमाही"
+  },
+  "leaveType": {
+    "Sick Leave": "बीमारी की छुट्टी",
+    "Casual Leave": "आकस्मिक अवकाश",
+    "Annual Leave": "वार्षिक अवकाश",
+    "Maternity Leave": "मातृत्व अवकाश",
+    "Paternity Leave": "पितृत्व अवकाश",
+    "Unpaid Leave": "अवैतनिक अवकाश"
+  },
+  "attendanceStatus": {
+    "present": "उपस्थित",
+    "absent": "अनुपस्थित",
+    "half_day": "आधा दिन",
+    "late": "देर से",
+    "on_leave": "अवकाश पर",
+    "day_off": "अवकाश का दिन",
+    "holiday": "अवकाश"
+  },
+  "attendanceSource": {
+    "office": "कार्यालय",
+    "home": "घर",
+    "remote": "दूरस्थ"
+  },
+  "shiftType": {
+    "day_off": "अवकाश का दिन",
+    "general": "सामान्य शिफ्ट",
+    "morning": "सुबह की शिफ्ट",
+    "evening": "शाम की शिफ्ट",
+    "night": "रात की शिफ्ट"
+  },
+  "goalStatus": {
+    "Not Started": "शुरू नहीं हुआ",
+    "In Progress": "प्रगति पर",
+    "On Track": "सही रास्ते पर",
+    "At Risk": "जोखिम में",
+    "Completed": "पूर्ण",
+    "Not met": "पूरा नहीं हुआ",
+    "Cancelled": "रद्द",
+    "On Hold": "रोका गया",
+    "Failed": "असफल"
+  },
+  "goalMetricType": {
+    "percentage": "प्रतिशत",
+    "checklist": "माइलस्टोन चेकलिस्ट",
+    "yes_no": "हाँ / नहीं",
+    "key_results": "मुख्य परिणाम",
+    "linked": "लिंक किया गया प्रोजेक्ट / कार्य"
+  },
+  "goalVisibility": {
+    "Private": "निजी",
+    "Team visible": "टीम को दृश्यमान"
+  },
+  "goalReminder": {
+    "empty": "कोई रिमाइंडर नहीं",
+    "Weekly": "साप्ताहिक",
+    "Bi-weekly": "पाक्षिक",
+    "Monthly": "मासिक",
+    "Custom": "कस्टम तिथि"
+  },
+  "goalKeyResultStatus": {
+    "Not Started": "शुरू नहीं हुआ",
+    "In Progress": "प्रगति पर",
+    "Completed": "पूर्ण"
+  },
+  "goalType": {
+    "Monthly": "मासिक",
+    "Quarterly": "त्रैमासिक",
+    "Annual": "वार्षिक"
+  },
+  "goalPriority": {
+    "Low": "कम",
+    "Medium": "मध्यम",
+    "High": "उच्च",
+    "Critical": "गंभीर"
+  },
+  "goalCategory": {
+    "Performance": "प्रदर्शन",
+    "Professional Development": "व्यावसायिक विकास",
+    "Learning & Growth": "सीखना और विकास",
+    "Team Collaboration": "टीम सहयोग",
+    "Company Alignment": "कंपनी संरेखण"
+  },
+  "goalApproval": {
+    "Pending": "लंबित",
+    "Approved": "स्वीकृत",
+    "Rejected": "अस्वीकृत",
+    "Accepted": "स्वीकृत"
+  },
+  "incentiveType": {
+    "Bonus": "बोनस",
+    "Commission": "कमीशन",
+    "Performance Award": "प्रदर्शन पुरस्कार",
+    "Spot Bonus": "स्पॉट बोनस",
+    "Referral Bonus": "रेफ़रल बोनस",
+    "Sales Incentive": "बिक्री प्रोत्साहन",
+    "Other": "अन्य"
+  },
+  "incentiveStatus": {
+    "Pending": "लंबित",
+    "Approved": "स्वीकृत",
+    "Rejected": "अस्वीकृत",
+    "Paid": "भुगतान किया गया"
+  },
+  "reviewType": {
+    "Annual Review": "वार्षिक समीक्षा",
+    "Mid-Year Review": "मध्य-वर्ष समीक्षा",
+    "Probation Review": "परिवीक्षा समीक्षा",
+    "360° Review": "360° समीक्षा",
+    "Performance Improvement Plan": "प्रदर्शन सुधार योजना"
+  },
+  "reviewStatus": {
+    "Pending": "लंबित",
+    "In Progress": "प्रगति पर",
+    "Completed": "पूर्ण",
+    "Overdue": "अतिदेय",
+    "Cancelled": "रद्द"
+  },
+  "reviewBehavior": {
+    "Outstanding": "उत्कृष्ट",
+    "Strong": "मज़बूत",
+    "Solid": "ठोस",
+    "Developing": "विकासशील",
+    "Needs work": "सुधार की आवश्यकता"
+  },
+  "reviewPromotion": {
+    "empty": "मूल्यांकन नहीं किया गया",
+    "Yes": "हाँ",
+    "No": "नहीं"
+  },
+  "goalReviewAchieved": {
+    "Achieved": "प्राप्त किया",
+    "Partially achieved": "आंशिक रूप से प्राप्त",
+    "Not achieved": "प्राप्त नहीं हुआ"
+  },
+  "quoteStatus": {
+    "draft": "मसौदा",
+    "sent": "भेजा गया",
+    "viewed": "देखा गया",
+    "accepted": "स्वीकृत",
+    "declined": "अस्वीकृत",
+    "expired": "समाप्त",
+    "converted": "रूपांतरित"
+  },
+  "discountType": {
+    "percent": "% छूट",
+    "fixed": "राशि छूट"
+  },
+  "subscriptionStatus": {
+    "active": "सक्रिय",
+    "paused": "रोका गया",
+    "cancelled": "रद्द",
+    "expired": "समाप्त"
+  },
+  "billingCycle": {
+    "weekly": "साप्ताहिक",
+    "monthly": "मासिक",
+    "quarterly": "त्रैमासिक",
+    "yearly": "वार्षिक"
+  },
+  "campaignType": {
+    "email": "ईमेल",
+    "social": "सोशल",
+    "ads": "विज्ञापन",
+    "event": "कार्यक्रम",
+    "content": "सामग्री",
+    "webinar": "वेबिनार",
+    "other": "अन्य"
+  },
+  "campaignStatus": {
+    "draft": "मसौदा",
+    "scheduled": "निर्धारित",
+    "active": "सक्रिय",
+    "paused": "रोका गया",
+    "completed": "पूर्ण",
+    "cancelled": "रद्द"
+  },
+  "adPlatform": {
+    "google": "Google",
+    "meta": "Meta",
+    "linkedin": "LinkedIn",
+    "tiktok": "TikTok",
+    "x": "X",
+    "other": "अन्य"
+  },
+  "adStatus": {
+    "draft": "मसौदा",
+    "active": "सक्रिय",
+    "paused": "रोका गया",
+    "completed": "पूर्ण"
+  },
+  "socialChannel": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "youtube": "YouTube",
+    "email": "ईमेल",
+    "other": "अन्य"
+  },
+  "socialPostStatus": {
+    "draft": "मसौदा",
+    "scheduled": "निर्धारित",
+    "published": "प्रकाशित"
+  },
+  "formStatus": {
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय"
+  },
+  "currency": {
+    "USD": "USD — अमेरिकी डॉलर",
+    "EUR": "EUR — यूरो",
+    "GBP": "GBP — ब्रिटिश पाउंड",
+    "CAD": "CAD — कनाडाई डॉलर",
+    "AUD": "AUD — ऑस्ट्रेलियाई डॉलर",
+    "AED": "AED — यूएई दिरहम",
+    "INR": "INR — भारतीय रुपया",
+    "SGD": "SGD — सिंगापुर डॉलर",
+    "JPY": "JPY — जापानी येन",
+    "CNY": "CNY — चीनी युआन"
+  },
+  "projectClientFeature": {
+    "updates": "अपडेट",
+    "files": "फ़ाइलें",
+    "chat": "चैट",
+    "tasks": "कार्य",
+    "milestones": "माइलस्टोन",
+    "notes": "नोट्स",
+    "comments": "टिप्पणियाँ"
+  },
+  "projectClientFeatureInteract": {
+    "files": "अपलोड करें",
+    "chat": "पोस्ट करें",
+    "tasks": "बनाएं",
+    "comments": "जोड़ें"
+  },
+  "invoiceStatus": {
+    "draft": "मसौदा",
+    "sent": "भेजा गया",
+    "overdue": "अतिदेय",
+    "partially_paid": "आंशिक भुगतान",
+    "paid": "भुगतान किया गया",
+    "cancelled": "रद्द"
+  },
+  "vendorCostStatus": {
+    "unpaid": "अवैतनिक",
+    "partially_paid": "आंशिक भुगतान",
+    "paid": "भुगतान किया गया",
+    "cancelled": "रद्द"
+  },
+  "poStatus": {
+    "draft": "मसौदा",
+    "active": "सक्रिय",
+    "in_progress": "प्रगति पर",
+    "completed": "पूर्ण",
+    "cancelled": "रद्द",
+    "superseded": "अधिक्रमित"
+  },
+  "expenseStatus": {
+    "pending": "लंबित",
+    "approved": "स्वीकृत",
+    "reimbursed": "प्रतिपूर्ति की गई",
+    "rejected": "अस्वीकृत"
+  },
+  "paymentMethod": {
+    "bank_transfer": "बैंक हस्तांतरण",
+    "cheque": "चेक",
+    "cash": "नकद",
+    "credit_card": "क्रेडिट कार्ड",
+    "other": "अन्य"
+  },
+  "projectHealth": {
+    "healthy": "स्वस्थ",
+    "at_risk": "जोखिम में",
+    "critical": "गंभीर",
+    "not_started": "शुरू नहीं हुआ"
+  },
+  "projectHealthStrings": {
+    "noRiskFactors": "कोई जोखिम कारक नहीं",
+    "score": "स्कोर {{score}}/100"
+  },
+  "clientFeatureLevel": {
+    "interactWith": "बातचीत करें ({{action}})",
+    "none": "छिपा हुआ",
+    "view": "देखें",
+    "interact": "बातचीत करें"
+  },
+  "maritalStatus": {
+    "single": "अविवाहित",
+    "married": "विवाहित",
+    "divorced": "तलाकशुदा",
+    "widowed": "विधवा/विधुर",
+    "widower": "विधुर"
+  },
+  "shiftTypeShort": {
+    "general": "GS",
+    "morning": "MS",
+    "evening": "ES",
+    "night": "NS",
+    "day_off": "बंद"
+  },
+  "reviewRating": {
+    "5": "अपेक्षाओं से अधिक",
+    "4": "अपेक्षाओं से अधिक",
+    "3": "अपेक्षाओं पर खरा",
+    "2": "समर्थन की आवश्यकता",
+    "1": "जोखिम में",
+    "0": "अपेक्षाओं पर खरा"
+  },
+  "common": {
+    "all": "सभी"
+  }
+}

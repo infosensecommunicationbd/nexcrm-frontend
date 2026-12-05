@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "docTitle": "NexCRM — CRM, Projects, Support & HR in One Workspace",
+    "menu": "Menu",
+    "backToTop": "Back to Top"
+  },
+  "nav": {
+    "product": "Product",
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "pricing": "Pricing",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "eyebrow": "The All-in-One Workspace for Growing Teams",
+    "title": "Everything Your Business Runs On, in One Workspace",
+    "subtitle": "Close deals, deliver projects, resolve tickets and run HR from a single system. Every customer, task and invoice stays connected, so your team always knows what to do next.",
+    "primary": "Get Started Free",
+    "secondary": "See It in Action",
+    "imageAlt": "NexCRM dashboard showing total projects, pending tasks, open tickets, upcoming meetings, events, leave, holidays and pending follow-ups",
+    "noCard": "7-day free trial — no credit card required. Your workspace is ready in minutes.",
+    "cards": [
+      {
+        "title": "New Lead → Assign Owner",
+        "kind": "Automation"
+      },
+      {
+        "title": "Follow-Up Due Today",
+        "kind": "Reminder"
+      }
+    ]
+  },
+  "stats": {
+    "label": "NexCRM at a glance",
+    "items": [
+      {
+        "label": "Modules in One Login"
+      },
+      {
+        "label": "Record Types With Custom Fields"
+      },
+      {
+        "label": "Spreadsheet Import Templates"
+      },
+      {
+        "label": "Roles With Granular Permissions"
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Product Tour",
+    "title": "See NexCRM in Action",
+    "subtitle": "Real screens from the product, not mockups — shown with sample data. Pick an area to see how your team would work in it.",
+    "tabsLabel": "Product areas",
+    "items": [
+      {
+        "label": "Contacts",
+        "title": "Every Customer, Fully in Context",
+        "description": "Open a contact and see their company, deals, tickets, invoices, emails and meetings on one screen, with an engagement score that tells you who needs attention.",
+        "points": [
+          "Engagement score and last-contacted at a glance",
+          "Deals, tickets and invoices linked to the record",
+          "Note, email, call, task and follow-up in one click"
+        ],
+        "alt": "Contact record for a customer showing deals, tickets, invoices and key information"
+      },
+      {
+        "label": "Pipeline",
+        "title": "A Pipeline You Can Drag and Drop",
+        "description": "Move deals between stages on a board, see value and close dates on every card, and switch to table, report or calendar views of the same deals.",
+        "points": [
+          "Discovery, Proposal, Negotiation and Won columns",
+          "Priority, owner and close date on every card",
+          "Saved views and filters for every rep"
+        ],
+        "alt": "Deals board with Discovery, Proposal, Negotiation and Won columns"
+      },
+      {
+        "label": "Projects",
+        "title": "Projects That Report Their Own Health",
+        "description": "Each project tracks progress from its tasks, budget from real costs and time logs, and a health score that flags risk before the deadline does.",
+        "points": [
+          "Task-derived progress and health score",
+          "Budget against spend, including labour",
+          "Team workload, milestones and client access"
+        ],
+        "alt": "Project overview with a health score, progress ring, task statistics and team members"
+      },
+      {
+        "label": "Tasks",
+        "title": "Plan Work on a Gantt With Real Dependencies",
+        "description": "Link tasks finish-to-start, highlight the critical path and reschedule a whole chain by dragging one bar. List, board and calendar views included.",
+        "points": [
+          "Finish-to-start dependencies with cycle protection",
+          "Critical path and today marker",
+          "Subtasks, time logs and comments on every task"
+        ],
+        "alt": "Tasks Gantt chart with dependency arrows, a today marker and assignee avatars"
+      },
+      {
+        "label": "Support",
+        "title": "A Help Desk That Measures Itself",
+        "description": "Track response and resolution times, see what is open, waiting or urgent, and reply with canned responses while clients follow their tickets in the portal.",
+        "points": [
+          "First-response and resolution averages",
+          "Assignment, priority and due-date tracking",
+          "Client portal with scoped visibility"
+        ],
+        "alt": "Support tickets list with metric cards for open, waiting, urgent and average response time"
+      },
+      {
+        "label": "Automation",
+        "title": "Automate the Follow-Through",
+        "description": "Build workflows visually: trigger on a new lead, send the email, wait two days, branch on the stage and create the task. No code, and a dry run before you go live.",
+        "points": [
+          "Triggers, waits, branches and A/B splits",
+          "Emails, tasks, owners and field updates",
+          "Test runs with no side effects"
+        ],
+        "alt": "Visual workflow builder showing a lead welcome automation with a wait step and a branch"
+      },
+      {
+        "label": "Finance",
+        "title": "Know What You Are Owed and What You Owe",
+        "description": "Client POs, invoices, payments and vendor costs roll up into receivables and payables aging, tied back to the deal they came from.",
+        "points": [
+          "Receivables and payables aging by days past due",
+          "Invoices with payments and PDF download",
+          "Gross margin per deal"
+        ],
+        "alt": "Finance overview with totals, an aging table, overdue invoices and unpaid vendor costs"
+      },
+      {
+        "label": "HR",
+        "title": "Your Team, From Hire to Review",
+        "description": "Employee records, leave balances, attendance, shift rosters, goals and performance reviews, plus printable ID cards and appointment letters.",
+        "points": [
+          "Leave requests with working-day balances",
+          "Attendance clock linked to time tracking",
+          "Goals, reviews and incentives"
+        ],
+        "alt": "HR employees list with departments and designations"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything Your Team Needs, Connected",
+    "subtitle": "{{count}} modules that share the same contacts, companies and records, so nothing gets copied between tools.",
+    "modules": [
+      {
+        "title": "CRM",
+        "description": "Contacts, companies, leads and deals with visual pipelines, engagement scores and a revenue view for every customer."
+      },
+      {
+        "title": "Sales",
+        "description": "Email sequences with open and click tracking, reusable templates, booking pages, rep quotas and a weighted forecast."
+      },
+      {
+        "title": "Marketing",
+        "description": "Email campaigns with real open and click rates, lead-capture forms, ad campaign results and your brand assets in one place."
+      },
+      {
+        "title": "Products & Quotes",
+        "description": "A product catalog with inventory, quotes customers accept online, discount coupons and recurring subscription billing."
+      },
+      {
+        "title": "Projects & Tasks",
+        "description": "List, board and Gantt views with task dependencies, milestones, time tracking and an automatic project health score."
+      },
+      {
+        "title": "Support",
+        "description": "A help desk with SLA tracking, canned replies, internal notes and a client portal where customers follow their tickets."
+      },
+      {
+        "title": "Finance",
+        "description": "Invoices, payments, vendor costs and receivables and payables aging, all tied back to the deal they came from."
+      },
+      {
+        "title": "HR",
+        "description": "Employee records, leave, attendance, shift rosters, goals, performance reviews and printable ID cards."
+      },
+      {
+        "title": "Automation",
+        "description": "A visual workflow builder with branches, waits and A/B splits that sends emails, assigns owners and creates tasks for you."
+      },
+      {
+        "title": "AI Assistant",
+        "description": "Ask in plain language to create records, summarize a customer's history or draft an email in your company's voice."
+      },
+      {
+        "title": "Documents & Google",
+        "description": "One home for your files, plus Gmail, Google Calendar, Drive, Docs and Sheets connected to your records."
+      },
+      {
+        "title": "App Vault",
+        "description": "Shared logins stored encrypted, with authenticator codes and access you grant person by person."
+      }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "Why NexCRM",
+    "title": "Built for the Way Teams Work",
+    "items": [
+      {
+        "title": "A Portal for Your Clients",
+        "description": "Clients sign in to follow their projects, open support tickets and download the documents you share with them."
+      },
+      {
+        "title": "Roles and Permissions",
+        "description": "Decide exactly what each role can see, create, edit and delete, module by module."
+      },
+      {
+        "title": "Security Built In",
+        "description": "Two-factor sign-in with an authenticator app, encrypted credentials and strict separation between organizations."
+      },
+      {
+        "title": "Bring Your Data",
+        "description": "Import contacts, companies, deals, products, tasks and more from CSV, Excel or Google Sheets."
+      },
+      {
+        "title": "Connect ChatGPT or Claude",
+        "description": "Work with NexCRM from your AI assistant through a secure connector, or build on the public REST API."
+      },
+      {
+        "title": "Never Miss a Follow-Up",
+        "description": "Reminders for due tasks, meetings, invoices and follow-ups arrive in the app, by email and as push notifications."
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Modules"
+  },
+  "spotlights": {
+    "eyebrow": "A Closer Look",
+    "title": "The Details That Make the Difference",
+    "subtitle": "A few of the screens your team, your customers and your clients will spend their days in.",
+    "items": [
+      {
+        "label": "Sales Reporting",
+        "title": "Know Exactly Where Revenue Comes From",
+        "description": "Deals created versus won, win rate, revenue by month and a leaderboard with each rep’s quota attainment, all filtered to the period you pick.",
+        "points": [
+          "Created vs. won and win/loss at a glance",
+          "Won revenue by month with a stage-weighted forecast",
+          "Saved reports and CSV export"
+        ],
+        "alt": "Sales reporting page with leads created, deals won, win rate, revenue charts and a deals-by-owner leaderboard"
+      },
+      {
+        "label": "Calendar",
+        "title": "One Calendar for Everything",
+        "description": "Meetings, tasks, project deadlines, follow-ups, leave, holidays and birthdays come together on one calendar, with Google Calendar sync.",
+        "points": [
+          "Every kind of date, filterable by type",
+          "Project and milestone spans drawn across the month",
+          "Google Calendar sync and reminders"
+        ],
+        "alt": "Month calendar showing project spans, milestones and tasks across October"
+      },
+      {
+        "label": "Quotes",
+        "title": "Quotes Your Customers Accept Online",
+        "description": "Send a branded quote built from your product catalog. Customers open a link, review the line items, apply a coupon and accept, and you are notified the moment they do.",
+        "points": [
+          "Branded web view and PDF from the same quote",
+          "View, accept and decline tracking",
+          "Turn an accepted quote into a deal in one click"
+        ],
+        "alt": "Public quote page showing line items, totals and Print and Download PDF buttons"
+      },
+      {
+        "label": "Client Portal",
+        "title": "A Portal Your Clients Will Actually Use",
+        "description": "Clients sign in to see the projects they are part of, open and follow support tickets and download the documents you share with them. Nothing else.",
+        "points": [
+          "Project status and progress, scoped per client",
+          "Tickets with visibility rules you control",
+          "Shared folders and documents"
+        ],
+        "alt": "Client dashboard listing the client’s projects and support tickets"
+      }
+    ]
+  },
+  "mobile": {
+    "eyebrow": "Anywhere",
+    "title": "Works on Every Screen",
+    "subtitle": "The same workspace on a phone or tablet. Check the dashboard, open a contact or a project and log a call from wherever you are.",
+    "points": [
+      "Responsive on phones and tablets, with no separate app to install",
+      "Push notifications for due tasks, meetings and follow-ups",
+      "Note, email, call, task and follow-up actions on every record"
+    ],
+    "phones": [
+      {
+        "alt": "Contact record on a phone with quick actions and key statistics"
+      },
+      {
+        "alt": "Dashboard on a phone showing projects, pending tasks and open tickets"
+      },
+      {
+        "alt": "Project overview on a phone with a health score and task statistics"
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How It Works",
+    "title": "Up and Running in Three Steps",
+    "items": [
+      {
+        "title": "Create Your Workspace",
+        "description": "Sign up with your email and confirm it with a 6-digit code. Your organization is ready right away.",
+        "alt": "Sign-up form asking for the organization name, your name, email, password and phone"
+      },
+      {
+        "title": "Bring In Your Data",
+        "description": "Import contacts, companies and deals from a spreadsheet using a ready-made template, or start fresh.",
+        "alt": "Import Contacts from a Spreadsheet dialog with Google Sheet and file upload options"
+      },
+      {
+        "title": "Invite Your Team",
+        "description": "Send email invitations, assign roles and choose what each person can see.",
+        "alt": "Onboarding step for inviting up to five teammates by email"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Plans That Grow With You",
+    "subtitle": "Start with the plan that fits your team today.",
+    "note": "No credit card required to create your workspace.",
+    "mostPopular": "Most Popular",
+    "free": "Free",
+    "trialDays": "{{days}}-day free trial"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "q": "Do I need a credit card to sign up?",
+        "a": "No. Creating your workspace only takes your details and a verified email address."
+      },
+      {
+        "q": "Can I import my existing data?",
+        "a": "Yes. Contacts, companies, leads, deals, products, projects, tasks, tickets, employees and more can be imported from a CSV or Excel file or a Google Sheet, using a downloadable template for each."
+      },
+      {
+        "q": "Can my clients log in?",
+        "a": "Yes. Invite clients to the client portal, where they can follow the projects they are part of, open support tickets and download the documents you share with them."
+      },
+      {
+        "q": "How is my data kept secure?",
+        "a": "Each organization's records are kept separate from every other organization's. Accounts can be protected with app-based two-factor authentication, and passwords saved in the App Vault are stored encrypted."
+      },
+      {
+        "q": "Does NexCRM work with Google Workspace?",
+        "a": "Yes. Connect Gmail to send email from your records, sync Google Calendar, and create Google Docs and Sheets right from a contact, deal or project."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Bring Your Team Together?",
+    "subtitle": "Create your workspace in minutes. No credit card required."
+  },
+  "footer": {
+    "tagline": "Sales, projects, support, finance and HR for growing teams, in one workspace.",
+    "product": "Product",
+    "company": "Company",
+    "operatorLine": "NexCRM is a product of Example Company.",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms",
+    "contact": "Contact",
+    "partners": "Partners"
+  },
+  "contact": {
+    "docTitle": "Contact Us",
+    "eyebrow": "Contact Us",
+    "title": "Talk to the NexCRM Team",
+    "subtitle": "Questions about NexCRM, pricing, a demo or your account? Send us a message and a real person will get back to you within 2–3 business days.",
+    "formTitle": "Send Us a Message",
+    "formSubtitle": "Fill in the form and we will reply by email.",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "topic": "Topic",
+      "message": "Message"
+    },
+    "optional": "(Optional)",
+    "topicPlaceholder": "What is this about?",
+    "messagePlaceholder": "Tell us what you need help with, or what you would like to know…",
+    "messageHint": "The more detail you share, the faster we can help.",
+    "sending": "Sending…",
+    "consent": "By sending this message you agree to our",
+    "website": "Website",
+    "sentTitle": "Message Sent",
+    "sentBody": "Thanks{{namePart}}. We have received your message and will reply to {{email}} within 2–3 business days.",
+    "sentReference": "Your reference is {{reference}}.",
+    "sendAnother": "Send Another Message",
+    "errors": {
+      "name": "Please tell us your name.",
+      "email": "Please enter your email address so we can reply.",
+      "emailFormat": "Enter a valid email address.",
+      "topic": "Choose the topic that fits best.",
+      "message": "Please tell us a little more — at least 10 characters.",
+      "general": "Your message couldn't be sent. Please try again in a moment."
+    },
+    "email": {
+      "title": "Email Us",
+      "body": "Prefer your own inbox? Write to us directly."
+    },
+    "help": {
+      "title": "Help Center",
+      "body": "Step-by-step guides for every feature, open to everyone.",
+      "link": "Browse the Help Center"
+    },
+    "ticket": {
+      "title": "Already a Customer?",
+      "bodyIn": "Open a support ticket from your workspace and track it with your team.",
+      "bodyOut": "Sign in to your workspace to open a support ticket your team can track.",
+      "linkIn": "Open a Ticket",
+      "linkOut": "Sign In"
+    },
+    "hours": {
+      "title": "When We Reply",
+      "body": "We read every message and reply within 2–3 business days."
+    }
+  },
+  "notFound": {
+    "docTitle": "Page Not Found",
+    "title": "We couldn’t find that page",
+    "body": "The page you’re looking for doesn’t exist or may have moved. Check the address, or head back to the home page.",
+    "backHome": "Back to Home",
+    "needHelp": "Need a hand?",
+    "contactUs": "Contact us"
+  },
+  "legal": {
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Service",
+    "lastUpdated": "Last updated December 2026"
+  }
+}

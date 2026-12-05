@@ -1,0 +1,444 @@
+{
+  "contact": {
+    "consent": "En envoyant ce message, vous acceptez notre",
+    "docTitle": "Nous contacter",
+    "email": {
+      "body": "Vous préférez votre propre boîte de réception ? Écrivez-nous directement.",
+      "title": "Écrivez-nous"
+    },
+    "errors": {
+      "email": "Veuillez saisir votre adresse e-mail pour que nous puissions vous répondre.",
+      "emailFormat": "Saisissez une adresse e-mail valide.",
+      "general": "Votre message n'a pas pu être envoyé. Veuillez réessayer dans un instant.",
+      "message": "Veuillez nous en dire un peu plus — au moins 10 caractères.",
+      "name": "Veuillez nous indiquer votre nom.",
+      "topic": "Choisissez le sujet le plus adapté."
+    },
+    "eyebrow": "Nous contacter",
+    "fields": {
+      "company": "Entreprise",
+      "email": "E-mail",
+      "message": "Message",
+      "name": "Nom complet",
+      "phone": "Téléphone",
+      "topic": "Sujet"
+    },
+    "formSubtitle": "Remplissez le formulaire et nous vous répondrons par e-mail.",
+    "formTitle": "Envoyez-nous un message",
+    "help": {
+      "body": "Des guides étape par étape pour chaque fonctionnalité, ouverts à tous.",
+      "link": "Parcourir le centre d'aide",
+      "title": "Centre d'aide"
+    },
+    "hours": {
+      "body": "Nous lisons chaque message et répondons sous 2 à 3 jours ouvrés.",
+      "title": "Quand nous répondons"
+    },
+    "messageHint": "Plus vous donnez de détails, plus nous pouvons vous aider rapidement.",
+    "messagePlaceholder": "Dites-nous ce pour quoi vous avez besoin d'aide, ou ce que vous aimeriez savoir…",
+    "optional": "(Facultatif)",
+    "sendAnother": "Envoyer un autre message",
+    "sending": "Envoi…",
+    "sentBody": "Merci{{namePart}}. Nous avons bien reçu votre message et nous répondrons à {{email}} sous 2 à 3 jours ouvrés.",
+    "sentReference": "Votre référence est {{reference}}.",
+    "sentTitle": "Message envoyé",
+    "subtitle": "Des questions sur NexCRM, les tarifs, une démo ou votre compte ? Envoyez-nous un message et une personne réelle vous répondra sous 2 à 3 jours ouvrés.",
+    "ticket": {
+      "bodyIn": "Ouvrez un ticket d'assistance depuis votre espace de travail et suivez-le avec votre équipe.",
+      "bodyOut": "Connectez-vous à votre espace de travail pour ouvrir un ticket d'assistance que votre équipe pourra suivre.",
+      "linkIn": "Ouvrir un ticket",
+      "linkOut": "Se connecter",
+      "title": "Déjà client ?"
+    },
+    "title": "Parlez à l'équipe NexCRM",
+    "topicPlaceholder": "De quoi s'agit-il ?",
+    "website": "Site web"
+  },
+  "cta": {
+    "subtitle": "Créez votre espace de travail en quelques minutes. Aucune carte bancaire requise.",
+    "title": "Prêt à réunir votre équipe ?"
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "items": [
+      {
+        "a": "Non. La création de votre espace de travail ne nécessite que vos coordonnées et une adresse e-mail vérifiée.",
+        "q": "Ai-je besoin d'une carte bancaire pour m'inscrire ?"
+      },
+      {
+        "a": "Oui. Les contacts, entreprises, prospects, affaires, produits, projets, tâches, tickets, employés et bien plus peuvent être importés depuis un fichier CSV ou Excel ou une feuille Google Sheets, à l'aide d'un modèle téléchargeable pour chacun.",
+        "q": "Puis-je importer mes données existantes ?"
+      },
+      {
+        "a": "Oui. Invitez vos clients sur le portail client, où ils peuvent suivre les projets auxquels ils participent, ouvrir des tickets d'assistance et télécharger les documents que vous partagez avec eux.",
+        "q": "Mes clients peuvent-ils se connecter ?"
+      },
+      {
+        "a": "Les dossiers de chaque organisation sont conservés séparément de ceux de toute autre organisation. Les comptes peuvent être protégés par une authentification à deux facteurs via une application, et les mots de passe enregistrés dans l'App Vault sont stockés de manière chiffrée.",
+        "q": "Comment mes données sont-elles protégées ?"
+      },
+      {
+        "a": "Oui. Connectez Gmail pour envoyer des e-mails depuis vos dossiers, synchronisez Google Calendar, et créez des Google Docs et Sheets directement depuis un contact, une affaire ou un projet.",
+        "q": "NexCRM fonctionne-t-il avec Google Workspace ?"
+      }
+    ],
+    "title": "Questions fréquentes"
+  },
+  "features": {
+    "eyebrow": "Fonctionnalités",
+    "modules": [
+      {
+        "description": "Contacts, entreprises, prospects et affaires avec pipelines visuels, scores d'engagement et une vue des revenus pour chaque client.",
+        "title": "CRM"
+      },
+      {
+        "description": "Séquences d'e-mails avec suivi des ouvertures et des clics, modèles réutilisables, pages de réservation, quotas par commercial et prévisions pondérées.",
+        "title": "Sales"
+      },
+      {
+        "description": "Campagnes e-mail avec taux d'ouverture et de clic réels, formulaires de capture de prospects, résultats des campagnes publicitaires et vos ressources de marque au même endroit.",
+        "title": "Marketing"
+      },
+      {
+        "description": "Un catalogue de produits avec inventaire, des devis que les clients acceptent en ligne, des coupons de réduction et une facturation d'abonnements récurrents.",
+        "title": "Products & Quotes"
+      },
+      {
+        "description": "Vues liste, Kanban et Gantt avec dépendances entre tâches, jalons, suivi du temps et un score de santé automatique du projet.",
+        "title": "Projects & Tasks"
+      },
+      {
+        "description": "Un centre d'assistance avec suivi des SLA, réponses prédéfinies, notes internes et un portail client où les clients suivent leurs tickets.",
+        "title": "Support"
+      },
+      {
+        "description": "Factures, paiements, coûts fournisseurs et ancienneté des créances et dettes, le tout rattaché à l'affaire dont ils proviennent.",
+        "title": "Finance"
+      },
+      {
+        "description": "Dossiers des employés, congés, présence, plannings des équipes, objectifs, évaluations de performance et cartes d'identité imprimables.",
+        "title": "HR"
+      },
+      {
+        "description": "Un créateur visuel de flux de travail avec branches, attentes et tests A/B qui envoie des e-mails, assigne des responsables et crée des tâches pour vous.",
+        "title": "Automation"
+      },
+      {
+        "description": "Demandez en langage simple de créer des dossiers, de résumer l'historique d'un client ou de rédiger un e-mail dans le ton de votre entreprise.",
+        "title": "AI Assistant"
+      },
+      {
+        "description": "Un seul endroit pour vos fichiers, plus Gmail, Google Calendar, Drive, Docs et Sheets connectés à vos dossiers.",
+        "title": "Documents & Google"
+      },
+      {
+        "description": "Identifiants partagés stockés de manière chiffrée, avec codes d'authentification et un accès que vous accordez personne par personne.",
+        "title": "App Vault"
+      }
+    ],
+    "subtitle": "{{count}} modules qui partagent les mêmes contacts, entreprises et dossiers, pour que rien ne soit copié d'un outil à l'autre.",
+    "title": "Tout ce dont votre équipe a besoin, connecté"
+  },
+  "footer": {
+    "company": "Entreprise",
+    "contact": "Contact",
+    "operatorLine": "NexCRM est un produit d'Example Company.",
+    "privacyPolicy": "Politique de confidentialité",
+    "product": "Produit",
+    "tagline": "Ventes, projets, assistance, finance et RH pour les équipes en croissance, dans un seul espace de travail.",
+    "terms": "Conditions",
+    "partners": "Partenaires"
+  },
+  "hero": {
+    "cards": [
+      {
+        "kind": "Automatisation",
+        "title": "Nouveau prospect → Assigner un responsable"
+      },
+      {
+        "kind": "Rappel",
+        "title": "Suivi à échéance aujourd'hui"
+      }
+    ],
+    "eyebrow": "L'espace de travail tout-en-un pour les équipes en croissance",
+    "imageAlt": "Tableau de bord NexCRM affichant le total des projets, les tâches en attente, les tickets ouverts, les réunions à venir, les événements, les congés, les jours fériés et les suivis en attente",
+    "noCard": "Essai gratuit de 7 jours — aucune carte bancaire requise. Votre espace de travail est prêt en quelques minutes.",
+    "primary": "Commencer gratuitement",
+    "secondary": "Voir en action",
+    "subtitle": "Concluez des affaires, livrez des projets, résolvez des tickets et gérez les RH depuis un seul système. Chaque client, tâche et facture reste connecté, pour que votre équipe sache toujours quoi faire ensuite.",
+    "title": "Tout ce sur quoi repose votre entreprise, dans un seul espace de travail"
+  },
+  "highlights": {
+    "eyebrow": "Pourquoi NexCRM",
+    "items": [
+      {
+        "description": "Les clients se connectent pour suivre leurs projets, ouvrir des tickets d'assistance et télécharger les documents que vous partagez avec eux.",
+        "title": "Un portail pour vos clients"
+      },
+      {
+        "description": "Décidez exactement ce que chaque rôle peut voir, créer, modifier et supprimer, module par module.",
+        "title": "Rôles et autorisations"
+      },
+      {
+        "description": "Connexion à deux facteurs avec une application d'authentification, identifiants chiffrés et séparation stricte entre organisations.",
+        "title": "Sécurité intégrée"
+      },
+      {
+        "description": "Importez contacts, entreprises, affaires, produits, tâches et bien plus depuis CSV, Excel ou Google Sheets.",
+        "title": "Apportez vos données"
+      },
+      {
+        "description": "Travaillez avec NexCRM depuis votre assistant IA via un connecteur sécurisé, ou développez sur l'API REST publique.",
+        "title": "Connectez ChatGPT ou Claude"
+      },
+      {
+        "description": "Les rappels pour les tâches à échéance, réunions, factures et suivis arrivent dans l'application, par e-mail et en notifications push.",
+        "title": "Ne manquez jamais un suivi"
+      }
+    ],
+    "title": "Conçu pour la façon dont les équipes travaillent"
+  },
+  "legal": {
+    "lastUpdated": "Dernière mise à jour : décembre 2026",
+    "privacyTitle": "Politique de confidentialité",
+    "termsTitle": "Conditions d'utilisation"
+  },
+  "marquee": {
+    "label": "Modules"
+  },
+  "meta": {
+    "backToTop": "Retour en haut",
+    "docTitle": "NexCRM — CRM, projets, assistance et RH dans un seul espace de travail",
+    "menu": "Menu"
+  },
+  "mobile": {
+    "eyebrow": "Partout",
+    "phones": [
+      {
+        "alt": "Dossier d'un contact sur un téléphone avec actions rapides et statistiques clés"
+      },
+      {
+        "alt": "Tableau de bord sur un téléphone affichant les projets, les tâches en attente et les tickets ouverts"
+      },
+      {
+        "alt": "Vue d'ensemble d'un projet sur un téléphone avec un score de santé et des statistiques de tâches"
+      }
+    ],
+    "points": [
+      "Adapté aux téléphones et tablettes, sans application séparée à installer",
+      "Notifications push pour les tâches à échéance, réunions et suivis",
+      "Actions note, e-mail, appel, tâche et suivi sur chaque dossier"
+    ],
+    "subtitle": "Le même espace de travail sur un téléphone ou une tablette. Consultez le tableau de bord, ouvrez un contact ou un projet et consignez un appel où que vous soyez.",
+    "title": "Fonctionne sur tous les écrans"
+  },
+  "nav": {
+    "faq": "FAQ",
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "product": "Produit"
+  },
+  "notFound": {
+    "backHome": "Retour à l'accueil",
+    "body": "La page que vous recherchez n'existe pas ou a peut-être été déplacée. Vérifiez l'adresse, ou retournez à la page d'accueil.",
+    "contactUs": "Nous contacter",
+    "docTitle": "Page introuvable",
+    "needHelp": "Besoin d'aide ?",
+    "title": "Nous n'avons pas trouvé cette page"
+  },
+  "pricing": {
+    "eyebrow": "Tarifs",
+    "free": "Gratuit",
+    "mostPopular": "Le plus populaire",
+    "note": "Aucune carte bancaire requise pour créer votre espace de travail.",
+    "subtitle": "Commencez avec le forfait qui convient à votre équipe aujourd'hui.",
+    "title": "Des forfaits qui grandissent avec vous",
+    "trialDays": "Essai gratuit de {{days}} jours"
+  },
+  "showcase": {
+    "eyebrow": "Visite du produit",
+    "items": [
+      {
+        "alt": "Dossier d'un client affichant les affaires, tickets, factures et informations clés",
+        "description": "Ouvrez un contact et voyez son entreprise, ses affaires, tickets, factures, e-mails et réunions sur un seul écran, avec un score d'engagement qui vous indique qui a besoin d'attention.",
+        "label": "Contacts",
+        "points": [
+          "Score d'engagement et dernier contact en un coup d'œil",
+          "Affaires, tickets et factures liés au dossier",
+          "Note, e-mail, appel, tâche et suivi en un clic"
+        ],
+        "title": "Chaque client, entièrement en contexte"
+      },
+      {
+        "alt": "Tableau des affaires avec les colonnes Découverte, Proposition, Négociation et Gagné",
+        "description": "Déplacez les affaires entre les étapes sur un tableau, voyez la valeur et les dates de clôture sur chaque carte, et passez aux vues tableau, rapport ou calendrier des mêmes affaires.",
+        "label": "Pipeline",
+        "points": [
+          "Colonnes Découverte, Proposition, Négociation et Gagné",
+          "Priorité, responsable et date de clôture sur chaque carte",
+          "Vues enregistrées et filtres pour chaque commercial"
+        ],
+        "title": "Un pipeline que vous pouvez glisser-déposer"
+      },
+      {
+        "alt": "Vue d'ensemble d'un projet avec un score de santé, un anneau de progression, des statistiques de tâches et les membres de l'équipe",
+        "description": "Chaque projet suit sa progression à partir de ses tâches, son budget à partir des coûts réels et des journaux de temps, et un score de santé qui signale les risques avant l'échéance.",
+        "label": "Projets",
+        "points": [
+          "Progression et score de santé calculés à partir des tâches",
+          "Budget comparé aux dépenses, main-d'œuvre incluse",
+          "Charge de travail de l'équipe, jalons et accès client"
+        ],
+        "title": "Des projets qui rendent compte de leur propre santé"
+      },
+      {
+        "alt": "Diagramme de Gantt des tâches avec flèches de dépendance, un marqueur du jour et les avatars des assignés",
+        "description": "Reliez les tâches de fin à début, mettez en évidence le chemin critique et reprogrammez toute une chaîne en faisant glisser une seule barre. Vues liste, Kanban et calendrier incluses.",
+        "label": "Tâches",
+        "points": [
+          "Dépendances de fin à début avec protection contre les cycles",
+          "Chemin critique et marqueur du jour",
+          "Sous-tâches, journaux de temps et commentaires sur chaque tâche"
+        ],
+        "title": "Planifiez le travail sur un Gantt avec de vraies dépendances"
+      },
+      {
+        "alt": "Liste des tickets d'assistance avec cartes de métriques pour les tickets ouverts, en attente, urgents et le temps de réponse moyen",
+        "description": "Suivez les temps de réponse et de résolution, voyez ce qui est ouvert, en attente ou urgent, et répondez avec des réponses prédéfinies pendant que les clients suivent leurs tickets sur le portail.",
+        "label": "Assistance",
+        "points": [
+          "Moyennes de première réponse et de résolution",
+          "Suivi de l'assignation, de la priorité et de la date d'échéance",
+          "Portail client avec visibilité limitée"
+        ],
+        "title": "Un centre d'assistance qui se mesure lui-même"
+      },
+      {
+        "alt": "Créateur visuel de flux de travail affichant une automatisation de bienvenue pour les prospects avec une étape d'attente et une branche",
+        "description": "Créez des flux de travail visuellement : déclenchez sur un nouveau prospect, envoyez l'e-mail, attendez deux jours, branchez selon l'étape et créez la tâche. Sans code, et avec un essai à blanc avant la mise en ligne.",
+        "label": "Automatisation",
+        "points": [
+          "Déclencheurs, attentes, branches et tests A/B",
+          "E-mails, tâches, responsables et mises à jour de champs",
+          "Essais sans effets secondaires"
+        ],
+        "title": "Automatisez le suivi"
+      },
+      {
+        "alt": "Vue d'ensemble des finances avec totaux, un tableau d'ancienneté, des factures en retard et des coûts fournisseurs impayés",
+        "description": "Les bons de commande clients, factures, paiements et coûts fournisseurs se regroupent en ancienneté des créances et des dettes, rattachés à l'affaire dont ils proviennent.",
+        "label": "Finance",
+        "points": [
+          "Ancienneté des créances et des dettes par jours de retard",
+          "Factures avec paiements et téléchargement PDF",
+          "Marge brute par affaire"
+        ],
+        "title": "Sachez ce qui vous est dû et ce que vous devez"
+      },
+      {
+        "alt": "Liste des employés RH avec départements et fonctions",
+        "description": "Dossiers des employés, soldes de congés, présence, plannings des équipes, objectifs et évaluations de performance, plus cartes d'identité et lettres de nomination imprimables.",
+        "label": "RH",
+        "points": [
+          "Demandes de congé avec soldes en jours ouvrés",
+          "Pointage de présence lié au suivi du temps",
+          "Objectifs, évaluations et primes"
+        ],
+        "title": "Votre équipe, de l'embauche à l'évaluation"
+      }
+    ],
+    "subtitle": "De vrais écrans du produit, pas des maquettes — présentés avec des données d'exemple. Choisissez un domaine pour voir comment votre équipe y travaillerait.",
+    "tabsLabel": "Domaines du produit",
+    "title": "Voyez NexCRM en action"
+  },
+  "spotlights": {
+    "eyebrow": "Un regard plus attentif",
+    "items": [
+      {
+        "alt": "Page de rapports de ventes avec prospects créés, affaires gagnées, taux de réussite, graphiques de revenus et un classement des affaires par responsable",
+        "description": "Affaires créées contre gagnées, taux de réussite, revenus par mois et un classement avec l'atteinte des quotas de chaque commercial, le tout filtré sur la période de votre choix.",
+        "label": "Rapports de ventes",
+        "points": [
+          "Créées contre gagnées et gains/pertes en un coup d'œil",
+          "Revenus gagnés par mois avec une prévision pondérée par étape",
+          "Rapports enregistrés et export CSV"
+        ],
+        "title": "Sachez exactement d'où viennent les revenus"
+      },
+      {
+        "alt": "Calendrier mensuel affichant les périodes de projets, les jalons et les tâches sur octobre",
+        "description": "Réunions, tâches, échéances de projets, suivis, congés, jours fériés et anniversaires se réunissent sur un seul calendrier, avec synchronisation Google Calendar.",
+        "label": "Calendrier",
+        "points": [
+          "Tous les types de dates, filtrables par type",
+          "Périodes de projets et de jalons tracées sur le mois",
+          "Synchronisation Google Calendar et rappels"
+        ],
+        "title": "Un seul calendrier pour tout"
+      },
+      {
+        "alt": "Page publique de devis affichant les lignes, les totaux et les boutons Imprimer et Télécharger le PDF",
+        "description": "Envoyez un devis à votre image, créé depuis votre catalogue de produits. Les clients ouvrent un lien, examinent les lignes, appliquent un coupon et acceptent, et vous êtes averti dès qu'ils le font.",
+        "label": "Devis",
+        "points": [
+          "Vue web à votre image et PDF à partir du même devis",
+          "Suivi de la consultation, de l'acceptation et du refus",
+          "Transformez un devis accepté en affaire en un clic"
+        ],
+        "title": "Des devis que vos clients acceptent en ligne"
+      },
+      {
+        "alt": "Tableau de bord client listant les projets et les tickets d'assistance du client",
+        "description": "Les clients se connectent pour voir les projets auxquels ils participent, ouvrir et suivre des tickets d'assistance et télécharger les documents que vous partagez avec eux. Rien d'autre.",
+        "label": "Portail client",
+        "points": [
+          "Statut et progression des projets, limités par client",
+          "Tickets avec des règles de visibilité que vous contrôlez",
+          "Dossiers et documents partagés"
+        ],
+        "title": "Un portail que vos clients utiliseront vraiment"
+      }
+    ],
+    "subtitle": "Quelques-uns des écrans dans lesquels votre équipe, vos clients et vos partenaires passeront leurs journées.",
+    "title": "Les détails qui font la différence"
+  },
+  "stats": {
+    "items": [
+      {
+        "label": "Modules dans une seule connexion"
+      },
+      {
+        "label": "Types de dossiers avec champs personnalisés"
+      },
+      {
+        "label": "Modèles d'import de feuilles de calcul"
+      },
+      {
+        "label": "Rôles avec autorisations granulaires"
+      }
+    ],
+    "label": "NexCRM en un coup d'œil"
+  },
+  "steps": {
+    "eyebrow": "Comment ça marche",
+    "items": [
+      {
+        "alt": "Formulaire d'inscription demandant le nom de l'organisation, votre nom, e-mail, mot de passe et téléphone",
+        "description": "Inscrivez-vous avec votre e-mail et confirmez-le avec un code à 6 chiffres. Votre organisation est prête immédiatement.",
+        "title": "Créez votre espace de travail"
+      },
+      {
+        "alt": "Boîte de dialogue Importer des contacts depuis une feuille de calcul avec les options Google Sheet et téléversement de fichier",
+        "description": "Importez contacts, entreprises et affaires depuis une feuille de calcul à l'aide d'un modèle prêt à l'emploi, ou partez de zéro.",
+        "title": "Apportez vos données"
+      },
+      {
+        "alt": "Étape d'intégration pour inviter jusqu'à cinq collègues par e-mail",
+        "description": "Envoyez des invitations par e-mail, assignez des rôles et choisissez ce que chaque personne peut voir.",
+        "title": "Invitez votre équipe"
+      }
+    ],
+    "title": "Opérationnel en trois étapes"
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "leadStage": {
+    "new": "Nouveau",
+    "contacted": "Contacté",
+    "qualified": "Qualifié",
+    "proposal": "Proposition",
+    "negotiation": "Négociation",
+    "won": "Gagné",
+    "lost": "Perdu"
+  },
+  "leadSource": {
+    "website": "Site web",
+    "referral": "Recommandation",
+    "social_media": "Réseaux sociaux",
+    "cold_call": "Appel à froid",
+    "email_campaign": "Campagne e-mail",
+    "other": "Autre"
+  },
+  "leadNoteType": {
+    "general": "Général",
+    "follow_up": "Suivi",
+    "meeting": "Réunion",
+    "call": "Appel",
+    "email": "E-mail",
+    "other": "Autre"
+  },
+  "dealStage": {
+    "discovery": "Découverte",
+    "proposal": "Proposition",
+    "negotiation": "Négociation",
+    "won": "Gagné",
+    "lost": "Perdu"
+  },
+  "dealPipeline": {
+    "default": "Par défaut",
+    "enterprise": "Entreprise"
+  },
+  "dealLifecycle": {
+    "open": "Ouvert",
+    "won": "Gagné",
+    "in_progress": "En cours",
+    "completed": "Terminé",
+    "paid": "Payé",
+    "closed": "Fermé"
+  },
+  "dealPriority": {
+    "low": "Faible",
+    "medium": "Moyenne",
+    "high": "Élevée",
+    "urgent": "Urgent",
+    "critical": "Critique"
+  },
+  "companyIndustry": {
+    "Technology": "Technologie",
+    "Finance": "Finance",
+    "Healthcare": "Santé",
+    "Education": "Éducation",
+    "Retail": "Commerce de détail",
+    "Manufacturing": "Fabrication",
+    "Other": "Autre"
+  },
+  "companyType": {
+    "Sole Proprietorship": "Entreprise individuelle",
+    "Partnership": "Partenariat",
+    "LLC": "Société à responsabilité limitée (LLC)",
+    "Corporation": "Société",
+    "Public": "Public",
+    "Private": "Privé",
+    "Non-Profit": "Sans but lucratif",
+    "Government": "Gouvernement",
+    "Self-Employed": "Indépendant",
+    "Other": "Autre"
+  },
+  "companyEmployeeCount": {
+    "1-10": "1-10",
+    "11-50": "11-50",
+    "51-200": "51-200",
+    "201-500": "201-500",
+    "501-1000": "501-1000",
+    "1001-5000": "1001-5000",
+    "5000+": "5000+"
+  },
+  "leadStatus": {
+    "new": "Nouveau",
+    "open": "Ouvert",
+    "in_progress": "En cours",
+    "open_deal": "Affaire ouverte",
+    "unqualified": "Non qualifié",
+    "attempted": "Tentative de contact",
+    "connected": "Connecté",
+    "bad_timing": "Mauvais timing"
+  },
+  "lifecycleStage": {
+    "subscriber": "Abonné",
+    "lead": "Prospect",
+    "mql": "Prospect qualifié marketing",
+    "sql": "Prospect qualifié commercial",
+    "opportunity": "Opportunité",
+    "customer": "Client",
+    "evangelist": "Ambassadeur",
+    "other": "Autre"
+  },
+  "activityFilter": {
+    "empty": "Tous",
+    "note": "Notes",
+    "email": "E-mails",
+    "call": "Appels",
+    "meeting": "Réunions",
+    "task": "Tâches"
+  },
+  "callOutcome": {
+    "connected": "Connecté",
+    "left_voicemail": "Message vocal laissé",
+    "no_answer": "Pas de réponse",
+    "busy": "Occupé",
+    "wrong_number": "Mauvais numéro"
+  },
+  "projectStatus": {
+    "draft": "Brouillon",
+    "not_started": "Non commencé",
+    "planning": "Planification",
+    "in_progress": "En cours",
+    "on_hold": "En attente",
+    "review": "Révision",
+    "completed": "Terminé",
+    "cancelled": "Annulé"
+  },
+  "projectPriority": {
+    "low": "Faible",
+    "medium": "Moyenne",
+    "high": "Élevée",
+    "urgent": "Urgent"
+  },
+  "projectVisibility": {
+    "internal": "Interne uniquement",
+    "shared_with_client": "Partagé avec le client",
+    "restricted": "Accès restreint à l'équipe"
+  },
+  "projectClientPermission": {
+    "view_only": "Lecture seule",
+    "view_comment": "Voir + Commenter",
+    "view_comment_chat": "Voir + Commenter + Discussion",
+    "view_comment_chat_tasks": "Voir + Commenter + Discussion + Créer des tâches",
+    "full_collaboration": "Collaboration complète"
+  },
+  "projectContentVisibility": {
+    "internal": "Interne",
+    "shared_with_client": "Partagé avec le client"
+  },
+  "projectUpdateVisibility": {
+    "internal": "Interne uniquement",
+    "client_visible": "Visible par le client"
+  },
+  "milestoneStatus": {
+    "pending": "En attente",
+    "in_progress": "En cours",
+    "completed": "Terminé",
+    "overdue": "En retard"
+  },
+  "taskStatus": {
+    "todo": "À faire",
+    "pending": "En attente",
+    "due": "À échéance",
+    "completed": "Terminé",
+    "failed": "Échoué",
+    "cancelled": "Annulé"
+  },
+  "taskPriority": {
+    "high": "Élevée",
+    "medium": "Moyenne",
+    "low": "Faible",
+    "none": "Aucune"
+  },
+  "taskVisibility": {
+    "internal": "Interne uniquement",
+    "shared_with_client": "Partagé avec le client"
+  },
+  "taskRecurrence": {
+    "daily": "Quotidien",
+    "weekly": "Hebdomadaire",
+    "monthly": "Mensuel",
+    "quarterly": "Trimestriel",
+    "semiannual": "6 mois",
+    "yearly": "Annuel"
+  },
+  "ticketStatus": {
+    "open": "Ouvert",
+    "in_progress": "En cours",
+    "waiting_on_client": "En attente du client",
+    "resolved": "Résolu",
+    "closed": "Fermé"
+  },
+  "ticketPriority": {
+    "low": "Faible",
+    "medium": "Moyenne",
+    "high": "Élevée",
+    "urgent": "Urgent"
+  },
+  "ticketVisibilityScope": {
+    "internal_only": "Interne uniquement",
+    "assigned_client_only": "Client assigné uniquement",
+    "company_all_clients": "Tous les clients de l'entreprise"
+  },
+  "hrEmployeeStatus": {
+    "active": "Actif",
+    "inactive": "Inactif",
+    "on_leave": "En congé",
+    "probation": "Période d'essai",
+    "invited": "Invité",
+    "inviteExpired": "Invitation expirée"
+  },
+  "leaveStatus": {
+    "pending": "En attente",
+    "approved": "Approuvé",
+    "rejected": "Rejeté",
+    "cancelled": "Annulé"
+  },
+  "leaveDuration": {
+    "full_day": "Journée complète",
+    "multiple": "Plusieurs jours",
+    "first_half": "Première moitié",
+    "second_half": "Deuxième moitié"
+  },
+  "leaveType": {
+    "Sick Leave": "Congé maladie",
+    "Casual Leave": "Congé occasionnel",
+    "Annual Leave": "Congé annuel",
+    "Maternity Leave": "Congé de maternité",
+    "Paternity Leave": "Congé de paternité",
+    "Unpaid Leave": "Congé sans solde"
+  },
+  "attendanceStatus": {
+    "present": "Présent",
+    "absent": "Absent",
+    "half_day": "Demi-journée",
+    "late": "En retard",
+    "on_leave": "En congé",
+    "day_off": "Jour de repos",
+    "holiday": "Jour férié"
+  },
+  "attendanceSource": {
+    "office": "Bureau",
+    "home": "Domicile",
+    "remote": "À distance"
+  },
+  "shiftType": {
+    "day_off": "Jour de repos",
+    "general": "Équipe générale",
+    "morning": "Équipe du matin",
+    "evening": "Équipe du soir",
+    "night": "Équipe de nuit"
+  },
+  "goalStatus": {
+    "Not Started": "Non commencé",
+    "In Progress": "En cours",
+    "On Track": "Sur la bonne voie",
+    "At Risk": "À risque",
+    "Completed": "Terminé",
+    "Not met": "Non atteint",
+    "Cancelled": "Annulé",
+    "On Hold": "En attente",
+    "Failed": "Échoué"
+  },
+  "goalMetricType": {
+    "percentage": "Pourcentage",
+    "checklist": "Liste des jalons",
+    "yes_no": "Oui / Non",
+    "key_results": "Résultats clés",
+    "linked": "Projet / tâches liés"
+  },
+  "goalVisibility": {
+    "Private": "Privé",
+    "Team visible": "Visible par l'équipe"
+  },
+  "goalReminder": {
+    "empty": "Aucun rappel",
+    "Weekly": "Hebdomadaire",
+    "Bi-weekly": "Bimensuel",
+    "Monthly": "Mensuel",
+    "Custom": "Date personnalisée"
+  },
+  "goalKeyResultStatus": {
+    "Not Started": "Non commencé",
+    "In Progress": "En cours",
+    "Completed": "Terminé"
+  },
+  "goalType": {
+    "Monthly": "Mensuel",
+    "Quarterly": "Trimestriel",
+    "Annual": "Annuel"
+  },
+  "goalPriority": {
+    "Low": "Faible",
+    "Medium": "Moyenne",
+    "High": "Élevée",
+    "Critical": "Critique"
+  },
+  "goalCategory": {
+    "Performance": "Performance",
+    "Professional Development": "Développement professionnel",
+    "Learning & Growth": "Apprentissage et croissance",
+    "Team Collaboration": "Collaboration d'équipe",
+    "Company Alignment": "Alignement avec l'entreprise"
+  },
+  "goalApproval": {
+    "Pending": "En attente",
+    "Approved": "Approuvé",
+    "Rejected": "Rejeté",
+    "Accepted": "Accepté"
+  },
+  "incentiveType": {
+    "Bonus": "Prime",
+    "Commission": "Commission",
+    "Performance Award": "Prime de performance",
+    "Spot Bonus": "Prime ponctuelle",
+    "Referral Bonus": "Prime de parrainage",
+    "Sales Incentive": "Incentive commercial",
+    "Other": "Autre"
+  },
+  "incentiveStatus": {
+    "Pending": "En attente",
+    "Approved": "Approuvé",
+    "Rejected": "Rejeté",
+    "Paid": "Payé"
+  },
+  "reviewType": {
+    "Annual Review": "Évaluation annuelle",
+    "Mid-Year Review": "Évaluation de mi-année",
+    "Probation Review": "Évaluation de la période d'essai",
+    "360° Review": "Évaluation 360°",
+    "Performance Improvement Plan": "Plan d'amélioration de la performance"
+  },
+  "reviewStatus": {
+    "Pending": "En attente",
+    "In Progress": "En cours",
+    "Completed": "Terminé",
+    "Overdue": "En retard",
+    "Cancelled": "Annulé"
+  },
+  "reviewBehavior": {
+    "Outstanding": "Exceptionnel",
+    "Strong": "Fort",
+    "Solid": "Solide",
+    "Developing": "En développement",
+    "Needs work": "À améliorer"
+  },
+  "reviewPromotion": {
+    "empty": "Non évalué",
+    "Yes": "Oui",
+    "No": "Non"
+  },
+  "goalReviewAchieved": {
+    "Achieved": "Atteint",
+    "Partially achieved": "Partiellement atteint",
+    "Not achieved": "Non atteint"
+  },
+  "quoteStatus": {
+    "draft": "Brouillon",
+    "sent": "Envoyé",
+    "viewed": "Vu",
+    "accepted": "Accepté",
+    "declined": "Refusé",
+    "expired": "Expiré",
+    "converted": "Converti"
+  },
+  "discountType": {
+    "percent": "% de réduction",
+    "fixed": "Montant de réduction"
+  },
+  "subscriptionStatus": {
+    "active": "Actif",
+    "paused": "En pause",
+    "cancelled": "Annulé",
+    "expired": "Expiré"
+  },
+  "billingCycle": {
+    "weekly": "Hebdomadaire",
+    "monthly": "Mensuel",
+    "quarterly": "Trimestriel",
+    "yearly": "Annuel"
+  },
+  "campaignType": {
+    "email": "E-mail",
+    "social": "Social",
+    "ads": "Publicités",
+    "event": "Événement",
+    "content": "Contenu",
+    "webinar": "Webinaire",
+    "other": "Autre"
+  },
+  "campaignStatus": {
+    "draft": "Brouillon",
+    "scheduled": "Programmé",
+    "active": "Actif",
+    "paused": "En pause",
+    "completed": "Terminé",
+    "cancelled": "Annulé"
+  },
+  "adPlatform": {
+    "google": "Google",
+    "meta": "Meta",
+    "linkedin": "LinkedIn",
+    "tiktok": "TikTok",
+    "x": "X",
+    "other": "Autre"
+  },
+  "adStatus": {
+    "draft": "Brouillon",
+    "active": "Actif",
+    "paused": "En pause",
+    "completed": "Terminé"
+  },
+  "socialChannel": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "youtube": "YouTube",
+    "email": "E-mail",
+    "other": "Autre"
+  },
+  "socialPostStatus": {
+    "draft": "Brouillon",
+    "scheduled": "Programmé",
+    "published": "Publié"
+  },
+  "formStatus": {
+    "active": "Actif",
+    "inactive": "Inactif"
+  },
+  "currency": {
+    "USD": "USD — Dollar américain",
+    "EUR": "EUR — Euro",
+    "GBP": "GBP — Livre sterling",
+    "CAD": "CAD — Dollar canadien",
+    "AUD": "AUD — Dollar australien",
+    "AED": "AED — Dirham des EAU",
+    "INR": "INR — Roupie indienne",
+    "SGD": "SGD — Dollar de Singapour",
+    "JPY": "JPY — Yen japonais",
+    "CNY": "CNY — Yuan chinois"
+  },
+  "projectClientFeature": {
+    "updates": "Mises à jour",
+    "files": "Fichiers",
+    "chat": "Discussion",
+    "tasks": "Tâches",
+    "milestones": "Jalons",
+    "notes": "Notes",
+    "comments": "Commentaires"
+  },
+  "projectClientFeatureInteract": {
+    "files": "Téléverser",
+    "chat": "Publier",
+    "tasks": "Créer",
+    "comments": "Ajouter"
+  },
+  "invoiceStatus": {
+    "draft": "Brouillon",
+    "sent": "Envoyé",
+    "overdue": "En retard",
+    "partially_paid": "Partiellement payé",
+    "paid": "Payé",
+    "cancelled": "Annulé"
+  },
+  "vendorCostStatus": {
+    "unpaid": "Impayé",
+    "partially_paid": "Partiellement payé",
+    "paid": "Payé",
+    "cancelled": "Annulé"
+  },
+  "poStatus": {
+    "draft": "Brouillon",
+    "active": "Actif",
+    "in_progress": "En cours",
+    "completed": "Terminé",
+    "cancelled": "Annulé",
+    "superseded": "Remplacé"
+  },
+  "expenseStatus": {
+    "pending": "En attente",
+    "approved": "Approuvé",
+    "reimbursed": "Remboursé",
+    "rejected": "Rejeté"
+  },
+  "paymentMethod": {
+    "bank_transfer": "Virement bancaire",
+    "cheque": "Chèque",
+    "cash": "Espèces",
+    "credit_card": "Carte de crédit",
+    "other": "Autre"
+  },
+  "projectHealth": {
+    "healthy": "Sain",
+    "at_risk": "À risque",
+    "critical": "Critique",
+    "not_started": "Non commencé"
+  },
+  "projectHealthStrings": {
+    "noRiskFactors": "Aucun facteur de risque",
+    "score": "Score {{score}}/100"
+  },
+  "clientFeatureLevel": {
+    "interactWith": "Interagir ({{action}})",
+    "none": "Masqué",
+    "view": "Voir",
+    "interact": "Interagir"
+  },
+  "maritalStatus": {
+    "single": "Célibataire",
+    "married": "Marié(e)",
+    "divorced": "Divorcé(e)",
+    "widowed": "Veuf/Veuve",
+    "widower": "Veuf"
+  },
+  "shiftTypeShort": {
+    "general": "GS",
+    "morning": "MS",
+    "evening": "ES",
+    "night": "NS",
+    "day_off": "Repos"
+  },
+  "reviewRating": {
+    "5": "Dépasse les attentes",
+    "4": "Dépasse les attentes",
+    "3": "Répond aux attentes",
+    "2": "A besoin de soutien",
+    "1": "À risque",
+    "0": "Répond aux attentes"
+  },
+  "common": {
+    "all": "Tous"
+  }
+}

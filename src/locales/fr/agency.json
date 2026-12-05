@@ -1,0 +1,57 @@
+{
+  "title": "Agence",
+  "subtitle": "Gérez tous les espaces de vos clients au même endroit : liez un client, entrez pour aider, et voyez l'ensemble de votre activité d'un coup d'œil.",
+  "enterpriseOnly": "Les comptes multiples d'agence sont une fonction Enterprise. Si une agence vous gère, ses invitations apparaîtront tout de même ci-dessous.",
+  "enableTitle": "Faire de cet espace une agence",
+  "enableText": "Le mode agence vous permet d'inviter des espaces clients, d'y entrer avec leur accord et de consolider leurs pipelines ici.",
+  "enableButton": "Activer le mode agence",
+  "enabled": "Le mode agence est activé.",
+  "stats": {
+    "workspaces": "Espaces clients",
+    "users": "Utilisateurs au total",
+    "pipeline": "Pipeline ouvert",
+    "won": "Valeur gagnée"
+  },
+  "clientsTitle": "Espaces clients",
+  "noClients": "Aucun client lié pour le moment — invitez le premier ci-dessous.",
+  "clientMeta": "{{users}} utilisateurs · {{deals}} affaires ouvertes",
+  "pipelineOpen": "Pipeline ouvert",
+  "won": "Gagné",
+  "enter": "Entrer dans l'espace",
+  "revoke": "Révoquer",
+  "revoked": "Lien d'agence révoqué.",
+  "revokeConfirm": {
+    "title": "Révoquer ce lien ?",
+    "message": "Votre équipe perdra immédiatement accès à {{name}}."
+  },
+  "inviteTitle": "Inviter un espace client",
+  "inviteText": "Saisissez l'e-mail d'un administrateur de l'espace du client. Une fois accepté, votre propriétaire et vos administrateurs pourront y entrer. Le client peut révoquer l'accès à tout moment.",
+  "invitePlaceholder": "admin@entreprise-du-client.com",
+  "inviteButton": "Envoyer l'invitation",
+  "inviteSent": "Invitation envoyée.",
+  "pending": "En attente",
+  "incomingTitle": "Invitations d'agence pour vous",
+  "incomingText": "Une agence souhaite gérer un de vos espaces. Accepter permet à son équipe d'entrer pour aider — vous pouvez la retirer à tout moment ci-dessous.",
+  "accept": "Accepter",
+  "decline": "Refuser",
+  "accepted": "Espace lié.",
+  "declined": "Invitation refusée.",
+  "noLinkable": "Vous n'êtes administrateur d'aucun espace pouvant être lié.",
+  "managedByTitle": "Agences gérant cet espace",
+  "managedByText": "Ces agences peuvent entrer dans cet espace. En retirer une met fin à son accès immédiatement.",
+  "linkedOn": "lié le {{date}}",
+  "unlink": "Retirer l'agence",
+  "unlinked": "Accès de l'agence retiré.",
+  "unlinkConfirm": {
+    "title": "Retirer cette agence ?",
+    "message": "{{name}} perdra immédiatement l'accès à cet espace."
+  },
+  "acceptTitle": "Invitation d'agence",
+  "acceptText": "{{name}} souhaite gérer l'un de vos espaces NexCRM. Si vous acceptez, son équipe pourra y entrer pour aider à le gérer — chaque entrée est journalisée, et vous pouvez révoquer l'accès à tout moment.",
+  "acceptPickWorkspace": "Espace à lier",
+  "acceptNotFound": "Cette invitation n'est pas ouverte pour votre compte — elle a peut-être été acceptée, refusée ou envoyée à un autre e-mail.",
+  "banner": {
+    "viewing": "Vous consultez {{child}} en tant qu'agence pour {{parent}}",
+    "return": "Retour à {{parent}}"
+  }
+}

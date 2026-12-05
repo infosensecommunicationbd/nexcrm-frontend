@@ -1,0 +1,12 @@
+{
+  "question": "Comment NexCRM fonctionne-t-il pour vous ?",
+  "commentLabel": "Quelque chose à nous dire ? (facultatif)",
+  "commentPlaceholder": "Dites-nous ce qui fonctionne bien ou ce que nous pourrions améliorer…",
+  "submit": "Envoyer l'avis",
+  "sending": "Envoi…",
+  "dismiss": "Non merci",
+  "close": "Fermer",
+  "thanksTitle": "Merci !",
+  "thanksBody": "Merci de nous aider à améliorer NexCRM.",
+  "error": "Impossible d'envoyer votre avis. Veuillez réessayer."
+}

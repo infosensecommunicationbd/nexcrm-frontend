@@ -1,0 +1,151 @@
+{
+  "lastUpdated": "Última actualización: diciembre de 2026",
+  "privacy": {
+    "intro1": "NexCRM, operado por Example Company («nosotros», «nuestro»), respeta su privacidad. Esta Política de privacidad explica qué información recopilamos cuando utiliza la plataforma y los sitios web de NexCRM (el «Servicio»), cómo la usamos y compartimos, cuánto tiempo la conservamos y los derechos y opciones de los que dispone. Al utilizar el Servicio, acepta las prácticas descritas aquí.",
+    "intro2": "NexCRM es una herramienta empresarial. Cuando su empleador u organización («Organización») le proporciona acceso, la Organización es la responsable del tratamiento de los datos de su espacio de trabajo y NexCRM actúa como encargado del tratamiento en su nombre. Si tiene preguntas sobre los datos que controla su Organización, póngase en contacto con el administrador de su Organización.",
+    "s1": {
+      "autoItems": [
+        "Datos de uso: páginas visitadas, funciones utilizadas, acciones realizadas y marcas de tiempo.",
+        "Datos del dispositivo y de registro: dirección IP, tipo de navegador y de dispositivo, sistema operativo y ubicación aproximada derivada de la IP.",
+        "Cookies y tecnologías similares: consulte «Cookies y seguimiento» más abajo."
+      ],
+      "autoLabel": "Información recopilada automáticamente:",
+      "thirdParties": "Información de terceros: si conecta una integración (por ejemplo, Google, Gmail o un proveedor de pagos), recibimos los datos que usted autoriza a compartir a ese servicio.",
+      "title": "1. Información que recopilamos",
+      "youProvideItems": [
+        "Datos de la cuenta: nombre, correo electrónico, teléfono, contraseña, rol, cargo y datos de la organización proporcionados al registrarse o en los ajustes.",
+        "Contenido que crea: contactos, empresas, clientes potenciales, negocios, proyectos, tareas, tickets, empleados, asistencia, archivos, mensajes y otros registros.",
+        "Soporte y comentarios: mensajes, valoraciones y archivos adjuntos que envía a nuestro equipo.",
+        "Datos de facturación: selección del plan y, en los planes de pago, información de pago gestionada por nuestro procesador de pagos (no almacenamos los números completos de las tarjetas)."
+      ],
+      "youProvideLabel": "Información que usted proporciona:"
+    },
+    "s10": {
+      "body": "El Servicio está destinado a un uso empresarial y no está dirigido a menores de 16 años. No recopilamos a sabiendas datos personales de menores. Si cree que un menor nos ha proporcionado datos, póngase en contacto con nosotros para que podamos eliminarlos.",
+      "title": "10. Privacidad de los menores"
+    },
+    "s11": {
+      "body": "El Servicio puede enlazar o integrarse con sitios y servicios de terceros que tienen sus propias prácticas de privacidad. No somos responsables de su contenido ni de sus políticas; revíselos por separado.",
+      "title": "11. Enlaces y servicios de terceros"
+    },
+    "s12": {
+      "behavesItems": [
+        "Permanece inactiva en todas las páginas hasta que inicia sesión en la extensión y hay un formulario de inicio de sesión real. No lee ni transmite el contenido general de las páginas, y captura un nombre de usuario y una contraseña solo cuando usted mismo los envía, para ofrecerle guardar ese inicio de sesión en su bóveda.",
+        "Ningún secreto de la bóveda se almacena en su dispositivo. Las contraseñas se obtienen de la API solo en el momento en que copia, revela o autocompleta una, se mantienen en memoria y luego se descartan. Cada revelación queda registrada en el registro de auditoría de su organización.",
+        "Su token de sesión de la API y sus ajustes se guardan en el almacenamiento de la extensión del navegador para que no se le pida iniciar sesión en cada página. Al cerrar sesión se revoca el token y se borra ese almacenamiento; al desinstalar la extensión se elimina.",
+        "Después de copiar una contraseña, la extensión la borra de su portapapeles unos 20 segundos después. Para no destruir algo más que haya copiado entretanto, primero compara el portapapeles con el valor que copió y lo deja intacto si difieren. El contenido del portapapeles nunca se transmite ni se conserva."
+      ],
+      "behavesLabel": "Cómo se comporta la extensión:",
+      "closing": "Los datos que gestiona la extensión se utilizan únicamente para ofrecer estas funciones. No los vendemos, no los transferimos a terceros fuera de los usos descritos en esta política, no los usamos para nada ajeno a la finalidad única de la extensión ni para determinar la solvencia crediticia o con fines de préstamo. Las secciones anteriores sobre seguridad, conservación, sus derechos y cómo contactarnos se aplican íntegramente a la extensión.",
+      "handlesItems": [
+        "Información de autenticación: el correo electrónico y la contraseña que utiliza para iniciar sesión en NexCRM, y las credenciales almacenadas en su bóveda (contraseñas, claves de dos factores, códigos de recuperación y notas relacionadas). Se envían únicamente a la API de NexCRM para su propia cuenta.",
+        "Información de identificación personal: la dirección de correo electrónico de la cuenta con la que inicia sesión, utilizada para autenticarle.",
+        "Dirección web de la página en la que se encuentra: cuando se centra en un campo de inicio de sesión de un sitio, la extensión envía la dirección de esa página a la API de NexCRM para que pueda devolver las credenciales que coinciden con ese sitio. Se utiliza solo para esa búsqueda. No creamos, almacenamos ni analizamos un historial de las páginas que visita."
+      ],
+      "handlesLabel": "Qué gestiona la extensión:",
+      "intro": "La extensión de navegador NexCRM Password Manager es el complemento de la Bóveda de aplicaciones dentro del Servicio. Requiere una cuenta de NexCRM y existe con una única finalidad: permitir que un usuario que ha iniciado sesión utilice sus propias credenciales guardadas en el navegador: verlas y copiarlas, autocompletar un formulario de inicio de sesión, rellenar el código rotativo de dos factores, generar una contraseña y guardar un nuevo inicio de sesión en su bóveda.",
+      "title": "12. Extensión de navegador NexCRM Password Manager"
+    },
+    "s13": {
+      "body": "Podemos actualizar esta Política de privacidad ocasionalmente. Los cambios sustanciales se comunicarán a través del Servicio o por correo electrónico, y la fecha de «Última actualización» anterior cambiará. El uso continuado tras una actualización constituye la aceptación de la política revisada.",
+      "title": "13. Cambios en esta política"
+    },
+    "s14": {
+      "bodyAfterEmail": "y le responderemos lo antes posible.",
+      "bodyBeforeEmail": "¿Preguntas o solicitudes sobre esta política? Escriba a",
+      "title": "14. Contacto"
+    },
+    "s2": {
+      "items": [
+        "Para proporcionar, mantener y mejorar el Servicio y desarrollar nuevas funciones.",
+        "Para autenticar a los usuarios, proteger las cuentas y prevenir el fraude o el abuso.",
+        "Para enviar mensajes relacionados con el servicio (verificación, restablecimiento de contraseñas, facturación y avisos importantes).",
+        "Para enviar actualizaciones y consejos opcionales sobre el producto: puede darse de baja en cualquier momento.",
+        "Para prestar asistencia al cliente y responder a sus solicitudes.",
+        "Para cumplir las obligaciones legales y hacer cumplir nuestros Términos."
+      ],
+      "title": "2. Cómo usamos la información"
+    },
+    "s3": {
+      "body": "Cuando se aplica el RGPD o leyes similares, tratamos los datos personales sobre la base de: la ejecución de un contrato (para prestar el Servicio), nuestros intereses legítimos (para proteger y mejorar el Servicio), su consentimiento (para comunicaciones opcionales) y el cumplimiento de obligaciones legales.",
+      "title": "3. Bases jurídicas del tratamiento"
+    },
+    "s4": {
+      "items": [
+        "Dentro de su Organización: con otros usuarios autorizados, según sus roles y permisos.",
+        "Con proveedores de servicios (subencargados): alojamiento, entrega de correo electrónico y procesamiento de pagos, que actúan siguiendo nuestras instrucciones y con obligaciones de confidencialidad.",
+        "Por motivos legales: para cumplir la ley, responder a solicitudes lícitas o proteger los derechos, la seguridad y los bienes de NexCRM, nuestros usuarios o el público.",
+        "En una transmisión empresarial: como parte de una fusión, adquisición o venta de activos, con aviso a los usuarios afectados."
+      ],
+      "lead": "No vendemos sus datos personales. Los compartimos únicamente:",
+      "title": "4. Cómo compartimos la información"
+    },
+    "s5": {
+      "body": "Utilizamos cookies estrictamente necesarias y almacenamiento local para mantener su sesión iniciada y recordar sus preferencias. Podemos utilizar análisis limitados para comprender el uso y mejorar el Servicio. Puede controlar las cookies a través de su navegador; desactivar las cookies necesarias puede afectar a funciones básicas, como permanecer conectado.",
+      "title": "5. Cookies y seguimiento"
+    },
+    "s6": {
+      "body": "Conservamos los datos personales mientras su cuenta esté activa y según sea necesario para prestar el Servicio. El contenido del espacio de trabajo se conserva para su Organización hasta que lo elimine un administrador o se cierre la cuenta. Tras la cancelación, puede exportar sus datos durante 30 días, tras los cuales los eliminamos o anonimizamos, salvo cuando la ley exija su conservación (por ejemplo, los registros de facturación).",
+      "title": "6. Conservación de datos"
+    },
+    "s7": {
+      "body": "Protegemos los datos con medidas estándar del sector, como el cifrado en tránsito (HTTPS/TLS), contraseñas con hash, controles de acceso basados en roles y aislamiento entre inquilinos, de modo que los datos de cada Organización estén separados. Ningún método de transmisión o almacenamiento es 100 % seguro, pero trabajamos para proteger su información y abordar con prontitud cualquier vulnerabilidad que descubramos.",
+      "title": "7. Seguridad de los datos"
+    },
+    "s8": {
+      "body": "NexCRM puede tratar y almacenar datos en países distintos del suyo. Cuando sea necesario, utilizamos garantías adecuadas (como las cláusulas contractuales tipo) para las transferencias transfronterizas.",
+      "title": "8. Transferencias internacionales de datos"
+    },
+    "s9": {
+      "bodyAfterEmail": "para ejercer estos derechos. Si NexCRM trata datos en nombre de su Organización, remitiremos su solicitud a esta. También puede tener derecho a presentar una reclamación ante su autoridad local de protección de datos.",
+      "bodyBeforeEmail": "Puede gestionar gran parte de su información en Ajustes, o escribir a",
+      "items": [
+        "Acceder a los datos personales que tenemos sobre usted y solicitar una copia (portabilidad).",
+        "Corregir datos inexactos o completar datos incompletos.",
+        "Eliminar sus datos, o solicitar la limitación de determinados tratamientos u oponerse a ellos.",
+        "Retirar el consentimiento para las comunicaciones opcionales en cualquier momento."
+      ],
+      "lead": "Según su ubicación, puede tener derecho a:",
+      "title": "9. Sus derechos y opciones"
+    }
+  },
+  "privacyTitle": "Política de privacidad",
+  "terms": {
+    "contact": {
+      "bodyAfterEmail": ".",
+      "bodyBeforeEmail": "¿Preguntas? Escriba a",
+      "title": "Contacto"
+    },
+    "intro1": "Al utilizar NexCRM, acepta estos Términos. Léalo detenidamente.",
+    "intro2": "NexCRM es operado por Example Company («nosotros», «nuestro»).",
+    "s1": {
+      "body": "Usted es responsable de mantener seguras sus credenciales de acceso y de toda la actividad realizada con su cuenta.",
+      "title": "1. Cuenta"
+    },
+    "s2": {
+      "body": "No utilice NexCRM con fines ilícitos, abusivos o fraudulentos. No intente perturbar el servicio.",
+      "title": "2. Uso aceptable"
+    },
+    "s3": {
+      "body": "Los planes de pago se renuevan automáticamente. Cancele en cualquier momento desde Facturación y suscripción. Los reembolsos quedan a nuestra discreción.",
+      "title": "3. Suscripción y pago"
+    },
+    "s4": {
+      "body": "Usted es el propietario de los datos que introduce en NexCRM. Los tratamos en su nombre. Puede exportarlos en cualquier momento.",
+      "title": "4. Propiedad de los datos"
+    },
+    "s5": {
+      "body": "Cualquiera de las partes puede rescindir el acuerdo. Tras la cancelación, puede exportar sus datos durante 30 días.",
+      "title": "5. Cancelación"
+    },
+    "s6": {
+      "body": "El servicio se proporciona «tal cual». La responsabilidad se limita a las tarifas pagadas en los 12 meses anteriores.",
+      "title": "6. Responsabilidad"
+    },
+    "s7": {
+      "body": "Estos Términos se rigen e interpretan de acuerdo con las leyes del Estado de California, sin tener en cuenta sus principios de conflicto de leyes.",
+      "title": "7. Ley aplicable"
+    }
+  },
+  "termsTitle": "Términos del servicio"
+}

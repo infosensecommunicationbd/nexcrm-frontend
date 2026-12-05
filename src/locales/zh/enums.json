@@ -1,0 +1,534 @@
+{
+  "leadStage": {
+    "new": "新建",
+    "contacted": "已联系",
+    "qualified": "已合格",
+    "proposal": "提案",
+    "negotiation": "谈判",
+    "won": "已赢单",
+    "lost": "已丢失"
+  },
+  "leadSource": {
+    "website": "网站",
+    "referral": "推荐",
+    "social_media": "社交媒体",
+    "cold_call": "陌生拜访电话",
+    "email_campaign": "电子邮件营销",
+    "other": "其他"
+  },
+  "leadNoteType": {
+    "general": "一般",
+    "follow_up": "跟进",
+    "meeting": "会议",
+    "call": "通话",
+    "email": "电子邮件",
+    "other": "其他"
+  },
+  "dealStage": {
+    "discovery": "发掘",
+    "proposal": "提案",
+    "negotiation": "谈判",
+    "won": "已赢单",
+    "lost": "已丢失"
+  },
+  "dealPipeline": {
+    "default": "默认",
+    "enterprise": "企业版"
+  },
+  "dealLifecycle": {
+    "open": "开放",
+    "won": "已赢单",
+    "in_progress": "进行中",
+    "completed": "已完成",
+    "paid": "已付款",
+    "closed": "已关闭"
+  },
+  "dealPriority": {
+    "low": "低",
+    "medium": "中",
+    "high": "高",
+    "urgent": "紧急",
+    "critical": "危急"
+  },
+  "companyIndustry": {
+    "Technology": "科技",
+    "Finance": "金融",
+    "Healthcare": "医疗保健",
+    "Education": "教育",
+    "Retail": "零售",
+    "Manufacturing": "制造业",
+    "Other": "其他"
+  },
+  "companyType": {
+    "Sole Proprietorship": "独资企业",
+    "Partnership": "合伙企业",
+    "LLC": "有限责任公司 (LLC)",
+    "Corporation": "公司",
+    "Public": "上市公司",
+    "Private": "私人",
+    "Non-Profit": "非营利",
+    "Government": "政府",
+    "Self-Employed": "自雇",
+    "Other": "其他"
+  },
+  "companyEmployeeCount": {
+    "1-10": "1-10",
+    "11-50": "11-50",
+    "51-200": "51-200",
+    "201-500": "201-500",
+    "501-1000": "501-1000",
+    "1001-5000": "1001-5000",
+    "5000+": "5000+"
+  },
+  "leadStatus": {
+    "new": "新建",
+    "open": "开放",
+    "in_progress": "进行中",
+    "open_deal": "开放交易",
+    "unqualified": "不合格",
+    "attempted": "已尝试联系",
+    "connected": "已接通",
+    "bad_timing": "时机不佳"
+  },
+  "lifecycleStage": {
+    "subscriber": "订阅者",
+    "lead": "潜在客户",
+    "mql": "营销合格潜在客户",
+    "sql": "销售合格潜在客户",
+    "opportunity": "商机",
+    "customer": "客户",
+    "evangelist": "品牌倡导者",
+    "other": "其他"
+  },
+  "activityFilter": {
+    "empty": "全部",
+    "note": "备注",
+    "email": "电子邮件",
+    "call": "通话",
+    "meeting": "会议",
+    "task": "任务"
+  },
+  "callOutcome": {
+    "connected": "已接通",
+    "left_voicemail": "已留言",
+    "no_answer": "无人接听",
+    "busy": "忙线",
+    "wrong_number": "号码错误"
+  },
+  "projectStatus": {
+    "draft": "草稿",
+    "not_started": "未开始",
+    "planning": "规划中",
+    "in_progress": "进行中",
+    "on_hold": "暂停",
+    "review": "审核",
+    "completed": "已完成",
+    "cancelled": "已取消"
+  },
+  "projectPriority": {
+    "low": "低",
+    "medium": "中",
+    "high": "高",
+    "urgent": "紧急"
+  },
+  "projectVisibility": {
+    "internal": "仅内部",
+    "shared_with_client": "与客户共享",
+    "restricted": "受限团队访问"
+  },
+  "projectClientPermission": {
+    "view_only": "仅查看",
+    "view_comment": "查看 + 评论",
+    "view_comment_chat": "查看 + 评论 + 聊天",
+    "view_comment_chat_tasks": "查看 + 评论 + 聊天 + 创建任务",
+    "full_collaboration": "完全协作"
+  },
+  "projectContentVisibility": {
+    "internal": "内部",
+    "shared_with_client": "与客户共享"
+  },
+  "projectUpdateVisibility": {
+    "internal": "仅内部",
+    "client_visible": "客户可见"
+  },
+  "milestoneStatus": {
+    "pending": "待处理",
+    "in_progress": "进行中",
+    "completed": "已完成",
+    "overdue": "逾期"
+  },
+  "taskStatus": {
+    "todo": "待办",
+    "pending": "待处理",
+    "due": "到期",
+    "completed": "已完成",
+    "failed": "失败",
+    "cancelled": "已取消"
+  },
+  "taskPriority": {
+    "high": "高",
+    "medium": "中",
+    "low": "低",
+    "none": "无"
+  },
+  "taskVisibility": {
+    "internal": "仅内部",
+    "shared_with_client": "与客户共享"
+  },
+  "taskRecurrence": {
+    "daily": "每日",
+    "weekly": "每周",
+    "monthly": "每月",
+    "quarterly": "每季度",
+    "semiannual": "6个月",
+    "yearly": "每年"
+  },
+  "ticketStatus": {
+    "open": "开放",
+    "in_progress": "进行中",
+    "waiting_on_client": "等待客户",
+    "resolved": "已解决",
+    "closed": "已关闭"
+  },
+  "ticketPriority": {
+    "low": "低",
+    "medium": "中",
+    "high": "高",
+    "urgent": "紧急"
+  },
+  "ticketVisibilityScope": {
+    "internal_only": "仅内部",
+    "assigned_client_only": "仅指定客户",
+    "company_all_clients": "所有公司客户"
+  },
+  "hrEmployeeStatus": {
+    "active": "活跃",
+    "inactive": "非活跃",
+    "on_leave": "休假中",
+    "probation": "试用期",
+    "invited": "已邀请",
+    "inviteExpired": "邀请已过期"
+  },
+  "leaveStatus": {
+    "pending": "待处理",
+    "approved": "已批准",
+    "rejected": "已拒绝",
+    "cancelled": "已取消"
+  },
+  "leaveDuration": {
+    "full_day": "全天",
+    "multiple": "多天",
+    "first_half": "上半天",
+    "second_half": "下半天"
+  },
+  "leaveType": {
+    "Sick Leave": "病假",
+    "Casual Leave": "临时假",
+    "Annual Leave": "年假",
+    "Maternity Leave": "产假",
+    "Paternity Leave": "陪产假",
+    "Unpaid Leave": "无薪假"
+  },
+  "attendanceStatus": {
+    "present": "出席",
+    "absent": "缺勤",
+    "half_day": "半天",
+    "late": "迟到",
+    "on_leave": "休假中",
+    "day_off": "休息日",
+    "holiday": "假日"
+  },
+  "attendanceSource": {
+    "office": "办公室",
+    "home": "在家",
+    "remote": "远程"
+  },
+  "shiftType": {
+    "day_off": "休息日",
+    "general": "普通班",
+    "morning": "早班",
+    "evening": "晚班",
+    "night": "夜班"
+  },
+  "goalStatus": {
+    "Not Started": "未开始",
+    "In Progress": "进行中",
+    "On Track": "进展顺利",
+    "At Risk": "有风险",
+    "Completed": "已完成",
+    "Not met": "未达到",
+    "Cancelled": "已取消",
+    "On Hold": "已暂停",
+    "Failed": "失败"
+  },
+  "goalMetricType": {
+    "percentage": "百分比",
+    "checklist": "里程碑清单",
+    "yes_no": "是/否",
+    "key_results": "关键结果",
+    "linked": "关联项目/任务"
+  },
+  "goalVisibility": {
+    "Private": "私人",
+    "Team visible": "团队可见"
+  },
+  "goalReminder": {
+    "empty": "无提醒",
+    "Weekly": "每周",
+    "Bi-weekly": "每两周",
+    "Monthly": "每月",
+    "Custom": "自定义日期"
+  },
+  "goalKeyResultStatus": {
+    "Not Started": "未开始",
+    "In Progress": "进行中",
+    "Completed": "已完成"
+  },
+  "goalType": {
+    "Monthly": "每月",
+    "Quarterly": "每季度",
+    "Annual": "年度"
+  },
+  "goalPriority": {
+    "Low": "低",
+    "Medium": "中",
+    "High": "高",
+    "Critical": "危急"
+  },
+  "goalCategory": {
+    "Performance": "绩效",
+    "Professional Development": "职业发展",
+    "Learning & Growth": "学习与成长",
+    "Team Collaboration": "团队协作",
+    "Company Alignment": "公司一致性"
+  },
+  "goalApproval": {
+    "Pending": "待处理",
+    "Approved": "已批准",
+    "Rejected": "已拒绝",
+    "Accepted": "已接受"
+  },
+  "incentiveType": {
+    "Bonus": "奖金",
+    "Commission": "佣金",
+    "Performance Award": "绩效奖",
+    "Spot Bonus": "即时奖金",
+    "Referral Bonus": "推荐奖金",
+    "Sales Incentive": "销售激励",
+    "Other": "其他"
+  },
+  "incentiveStatus": {
+    "Pending": "待处理",
+    "Approved": "已批准",
+    "Rejected": "已拒绝",
+    "Paid": "已付款"
+  },
+  "reviewType": {
+    "Annual Review": "年度评估",
+    "Mid-Year Review": "年中评估",
+    "Probation Review": "试用期评估",
+    "360° Review": "360°评估",
+    "Performance Improvement Plan": "绩效改进计划"
+  },
+  "reviewStatus": {
+    "Pending": "待处理",
+    "In Progress": "进行中",
+    "Completed": "已完成",
+    "Overdue": "逾期",
+    "Cancelled": "已取消"
+  },
+  "reviewBehavior": {
+    "Outstanding": "杰出",
+    "Strong": "强劲",
+    "Solid": "扎实",
+    "Developing": "发展中",
+    "Needs work": "需要改进"
+  },
+  "reviewPromotion": {
+    "empty": "未评估",
+    "Yes": "是",
+    "No": "否"
+  },
+  "goalReviewAchieved": {
+    "Achieved": "已达成",
+    "Partially achieved": "部分达成",
+    "Not achieved": "未达成"
+  },
+  "quoteStatus": {
+    "draft": "草稿",
+    "sent": "已发送",
+    "viewed": "已查看",
+    "accepted": "已接受",
+    "declined": "已拒绝",
+    "expired": "已过期",
+    "converted": "已转化"
+  },
+  "discountType": {
+    "percent": "%折扣",
+    "fixed": "金额折扣"
+  },
+  "subscriptionStatus": {
+    "active": "活跃",
+    "paused": "已暂停",
+    "cancelled": "已取消",
+    "expired": "已过期"
+  },
+  "billingCycle": {
+    "weekly": "每周",
+    "monthly": "每月",
+    "quarterly": "每季度",
+    "yearly": "每年"
+  },
+  "campaignType": {
+    "email": "电子邮件",
+    "social": "社交",
+    "ads": "广告",
+    "event": "活动",
+    "content": "内容",
+    "webinar": "网络研讨会",
+    "other": "其他"
+  },
+  "campaignStatus": {
+    "draft": "草稿",
+    "scheduled": "已计划",
+    "active": "活跃",
+    "paused": "已暂停",
+    "completed": "已完成",
+    "cancelled": "已取消"
+  },
+  "adPlatform": {
+    "google": "Google",
+    "meta": "Meta",
+    "linkedin": "LinkedIn",
+    "tiktok": "TikTok",
+    "x": "X",
+    "other": "其他"
+  },
+  "adStatus": {
+    "draft": "草稿",
+    "active": "活跃",
+    "paused": "已暂停",
+    "completed": "已完成"
+  },
+  "socialChannel": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "youtube": "YouTube",
+    "email": "电子邮件",
+    "other": "其他"
+  },
+  "socialPostStatus": {
+    "draft": "草稿",
+    "scheduled": "已计划",
+    "published": "已发布"
+  },
+  "formStatus": {
+    "active": "活跃",
+    "inactive": "非活跃"
+  },
+  "currency": {
+    "USD": "USD — 美元",
+    "EUR": "EUR — 欧元",
+    "GBP": "GBP — 英镑",
+    "CAD": "CAD — 加拿大元",
+    "AUD": "AUD — 澳大利亚元",
+    "AED": "AED — 阿联酋迪拉姆",
+    "INR": "INR — 印度卢比",
+    "SGD": "SGD — 新加坡元",
+    "JPY": "JPY — 日元",
+    "CNY": "CNY — 人民币"
+  },
+  "projectClientFeature": {
+    "updates": "更新",
+    "files": "文件",
+    "chat": "聊天",
+    "tasks": "任务",
+    "milestones": "里程碑",
+    "notes": "备注",
+    "comments": "评论"
+  },
+  "projectClientFeatureInteract": {
+    "files": "上传",
+    "chat": "发布",
+    "tasks": "创建",
+    "comments": "添加"
+  },
+  "invoiceStatus": {
+    "draft": "草稿",
+    "sent": "已发送",
+    "overdue": "逾期",
+    "partially_paid": "部分付款",
+    "paid": "已付款",
+    "cancelled": "已取消"
+  },
+  "vendorCostStatus": {
+    "unpaid": "未付款",
+    "partially_paid": "部分付款",
+    "paid": "已付款",
+    "cancelled": "已取消"
+  },
+  "poStatus": {
+    "draft": "草稿",
+    "active": "活跃",
+    "in_progress": "进行中",
+    "completed": "已完成",
+    "cancelled": "已取消",
+    "superseded": "已被取代"
+  },
+  "expenseStatus": {
+    "pending": "待处理",
+    "approved": "已批准",
+    "reimbursed": "已报销",
+    "rejected": "已拒绝"
+  },
+  "paymentMethod": {
+    "bank_transfer": "银行转账",
+    "cheque": "支票",
+    "cash": "现金",
+    "credit_card": "信用卡",
+    "other": "其他"
+  },
+  "projectHealth": {
+    "healthy": "健康",
+    "at_risk": "有风险",
+    "critical": "危急",
+    "not_started": "未开始"
+  },
+  "projectHealthStrings": {
+    "noRiskFactors": "无风险因素",
+    "score": "得分 {{score}}/100"
+  },
+  "clientFeatureLevel": {
+    "interactWith": "互动（{{action}}）",
+    "none": "隐藏",
+    "view": "查看",
+    "interact": "互动"
+  },
+  "maritalStatus": {
+    "single": "单身",
+    "married": "已婚",
+    "divorced": "离异",
+    "widowed": "丧偶",
+    "widower": "鳏夫"
+  },
+  "shiftTypeShort": {
+    "general": "GS",
+    "morning": "MS",
+    "evening": "ES",
+    "night": "NS",
+    "day_off": "休"
+  },
+  "reviewRating": {
+    "5": "超出预期",
+    "4": "超出预期",
+    "3": "达到预期",
+    "2": "需要支持",
+    "1": "有风险",
+    "0": "达到预期"
+  },
+  "common": {
+    "all": "全部"
+  }
+}

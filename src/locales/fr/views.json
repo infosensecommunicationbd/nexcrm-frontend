@@ -1,0 +1,108 @@
+{
+  "board": {
+    "addTask": "Ajouter une tâche",
+    "collapseColumn": "Réduire la colonne",
+    "columnOptions": "Options de colonne",
+    "deleteSectionMessage": "Supprimer la section « {{name}} » ? Les tâches qu’elle contient passeront à « Aucune section ».",
+    "dropHere": "Déposez les enregistrements ici",
+    "noSection": "Aucune section",
+    "noTasksYet": "Aucune tâche pour le moment",
+    "selectCard": "Sélectionner la carte"
+  },
+  "calendar": {
+    "month": "Mois",
+    "next": "Suivant",
+    "prev": "Préc.",
+    "selectMonth": "Sélectionner le mois",
+    "selectYear": "Sélectionner l'année",
+    "today": "Aujourd'hui",
+    "week": "Semaine"
+  },
+  "cards": {
+    "assignedAgent": "Agent attribué",
+    "closeDate": "Date de clôture",
+    "closePreview": "Fermer l’aperçu",
+    "dealValue": "Valeur de l'affaire",
+    "editContact": "Modifier le contact",
+    "editDeal": "Modifier l'affaire",
+    "feature": "Fonctionnalité",
+    "linkedDeal": "Affaire liée",
+    "noNotes": "Aucune note disponible.",
+    "notesPreview": "Aperçu des notes",
+    "openFullRecord": "Ouvrir l'enregistrement complet",
+    "pipeline": "Pipeline",
+    "previewDeal": "Aperçu de l'affaire",
+    "sendEmail": "Envoyer un e-mail",
+    "summarizeWithAi": "Résumer avec l'IA",
+    "totalValue": "Valeur totale",
+    "untitledTask": "Tâche sans titre",
+    "weightedAmount": "Montant pondéré"
+  },
+  "gantt": {
+    "balanced": "Équilibré",
+    "clickRemoveDependency": "Cliquez pour supprimer la dépendance",
+    "colorBy": "Couleur par",
+    "colorByPriority": "Couleur par priorité",
+    "colorByStatus": "Couleur par statut",
+    "criticalPath": "Chemin critique",
+    "criticalPathHint": "Mettre en évidence le chemin critique (chaîne sans marge)",
+    "dependencies": "Dépendances",
+    "dependenciesHint": "Afficher ou masquer les flèches de dépendance",
+    "dragLinkHint": "Faites glisser sur une autre tâche pour la lier (celle-ci se termine → celle-là commence)",
+    "emptyDescription": "Ajoutez des tâches avec des dates de début et d’échéance pour les voir sur la chronologie.",
+    "exportFailed": "Impossible d'exporter la chronologie. Veuillez réessayer.",
+    "groupBy": "Regrouper par",
+    "groupByAssignee": "Regrouper par personne attribuée",
+    "groupByAssigneeHint": "Regrouper la chronologie par personne attribuée",
+    "groupByProject": "Regrouper par projet",
+    "groupBySection": "Regrouper par section",
+    "noGrouping": "Aucun regroupement",
+    "noScheduledTasks": "Aucune tâche pour le moment.",
+    "pdfDocument": "Document PDF",
+    "pngImage": "Image PNG",
+    "workloadEmpty": "Aucune tâche planifiée pour mesurer la charge de travail."
+  },
+  "list": {
+    "addSection": "Ajouter une section",
+    "addTask": "Ajouter une tâche",
+    "clearDate": "Effacer la date",
+    "nextPeriod": "Période suivante",
+    "nothingHere": "Rien ici pour le moment.",
+    "previousPeriod": "Période précédente",
+    "sectionName": "Nom de la section",
+    "sectionOptions": "Options de section",
+    "taskActions": "Actions de la tâche"
+  },
+  "names": {
+    "board": "Tableau",
+    "calendar": "Calendrier",
+    "gantt": "Gantt",
+    "list": "Liste",
+    "report": "Rapport",
+    "table": "Tableau"
+  },
+  "quickAdd": {
+    "addTask": "Ajouter une tâche",
+    "taskTitle": "Titre de la tâche"
+  },
+  "report": {
+    "adjustFilters": "Ajustez la recherche ou les filtres actuels pour remplir cette vue.",
+    "count": "Nombre",
+    "largestSegment": "Segment le plus important",
+    "noRecords": "Aucun enregistrement ne correspond à ce rapport.",
+    "ofTotal": "% du total",
+    "pageOf": "Page {{page}} sur {{total}}",
+    "stage": "Étape",
+    "summarized": "Données résumées",
+    "totalRecords": "Total d'enregistrements",
+    "unsummarized": "Ensemble de données non résumé"
+  },
+  "settings": {
+    "moreActions": "Plus d'actions",
+    "title": "Paramètres de la vue"
+  },
+  "table": {
+    "totalAmount": "Montant total",
+    "weightedAmount": "Montant pondéré"
+  }
+}

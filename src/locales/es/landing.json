@@ -1,0 +1,444 @@
+{
+  "meta": {
+    "docTitle": "NexCRM — CRM, Proyectos, Soporte y HR en un solo espacio de trabajo",
+    "menu": "Menú",
+    "backToTop": "Volver arriba"
+  },
+  "nav": {
+    "product": "Producto",
+    "features": "Funciones",
+    "howItWorks": "Cómo funciona",
+    "pricing": "Precios",
+    "faq": "Preguntas frecuentes"
+  },
+  "hero": {
+    "eyebrow": "El espacio de trabajo todo en uno para equipos en crecimiento",
+    "title": "Todo lo que su empresa necesita, en un solo espacio de trabajo",
+    "subtitle": "Cierre oportunidades, entregue proyectos, resuelva tickets y gestione HR desde un único sistema. Cada cliente, tarea y factura permanece conectado, para que su equipo siempre sepa qué hacer a continuación.",
+    "primary": "Empezar gratis",
+    "secondary": "Verlo en acción",
+    "imageAlt": "Panel de NexCRM que muestra el total de proyectos, tareas pendientes, tickets abiertos, reuniones próximas, eventos, permisos, festivos y seguimientos pendientes",
+    "noCard": "Prueba gratuita de 7 días — sin tarjeta de crédito. Su espacio de trabajo está listo en minutos.",
+    "cards": [
+      {
+        "title": "Nuevo cliente potencial → Asignar propietario",
+        "kind": "Automatización"
+      },
+      {
+        "title": "Seguimiento con vencimiento hoy",
+        "kind": "Recordatorio"
+      }
+    ]
+  },
+  "stats": {
+    "label": "NexCRM de un vistazo",
+    "items": [
+      {
+        "label": "Módulos en un solo acceso"
+      },
+      {
+        "label": "Tipos de registro con campos personalizados"
+      },
+      {
+        "label": "Plantillas de importación de hojas de cálculo"
+      },
+      {
+        "label": "Roles con permisos detallados"
+      }
+    ]
+  },
+  "showcase": {
+    "eyebrow": "Recorrido por el producto",
+    "title": "Vea NexCRM en acción",
+    "subtitle": "Pantallas reales del producto, no maquetas — mostradas con datos de ejemplo. Elija un área para ver cómo trabajaría su equipo en ella.",
+    "tabsLabel": "Áreas del producto",
+    "items": [
+      {
+        "label": "Contactos",
+        "title": "Cada cliente, con todo su contexto",
+        "description": "Abra un contacto y vea su empresa, oportunidades, tickets, facturas, correos y reuniones en una sola pantalla, con una puntuación de interacción que le indica quién necesita atención.",
+        "points": [
+          "Puntuación de interacción y último contacto de un vistazo",
+          "Oportunidades, tickets y facturas vinculados al registro",
+          "Nota, correo, llamada, tarea y seguimiento en un clic"
+        ],
+        "alt": "Registro de contacto de un cliente que muestra oportunidades, tickets, facturas e información clave"
+      },
+      {
+        "label": "Pipeline",
+        "title": "Un pipeline que puede arrastrar y soltar",
+        "description": "Mueva oportunidades entre etapas en un tablero, vea el valor y las fechas de cierre en cada tarjeta y cambie a vistas de tabla, informe o calendario de las mismas oportunidades.",
+        "points": [
+          "Columnas de Descubrimiento, Propuesta, Negociación y Ganado",
+          "Prioridad, propietario y fecha de cierre en cada tarjeta",
+          "Vistas y filtros guardados para cada representante"
+        ],
+        "alt": "Tablero de oportunidades con columnas de Descubrimiento, Propuesta, Negociación y Ganado"
+      },
+      {
+        "label": "Proyectos",
+        "title": "Proyectos que informan de su propio estado",
+        "description": "Cada proyecto sigue su progreso a partir de sus tareas, su presupuesto a partir de costes reales y registros de tiempo, y una puntuación de estado que señala el riesgo antes de que lo haga la fecha límite.",
+        "points": [
+          "Progreso y puntuación de estado derivados de las tareas",
+          "Presupuesto frente a gasto, incluida la mano de obra",
+          "Carga de trabajo del equipo, hitos y acceso de clientes"
+        ],
+        "alt": "Resumen del proyecto con puntuación de estado, anillo de progreso, estadísticas de tareas y miembros del equipo"
+      },
+      {
+        "label": "Tareas",
+        "title": "Planifique el trabajo en un Gantt con dependencias reales",
+        "description": "Vincule tareas de fin a inicio, resalte la ruta crítica y reprograme toda una cadena arrastrando una sola barra. Vistas de lista, tablero y calendario incluidas.",
+        "points": [
+          "Dependencias de fin a inicio con protección contra ciclos",
+          "Ruta crítica y marcador de hoy",
+          "Subtareas, registros de tiempo y comentarios en cada tarea"
+        ],
+        "alt": "Diagrama de Gantt de tareas con flechas de dependencia, un marcador de hoy y avatares de asignados"
+      },
+      {
+        "label": "Soporte",
+        "title": "Un servicio de ayuda que se mide a sí mismo",
+        "description": "Siga los tiempos de respuesta y resolución, vea qué está abierto, en espera o urgente, y responda con respuestas predefinidas mientras los clientes siguen sus tickets en el portal.",
+        "points": [
+          "Promedios de primera respuesta y resolución",
+          "Seguimiento de asignación, prioridad y fecha de vencimiento",
+          "Portal del cliente con visibilidad limitada"
+        ],
+        "alt": "Lista de tickets de soporte con tarjetas de métricas de abiertos, en espera, urgentes y tiempo medio de respuesta"
+      },
+      {
+        "label": "Automatización",
+        "title": "Automatice el seguimiento",
+        "description": "Cree flujos de trabajo visualmente: actívelos con un nuevo cliente potencial, envíe el correo, espere dos días, bifurque según la etapa y cree la tarea. Sin código, y con una prueba en seco antes de publicar.",
+        "points": [
+          "Activadores, esperas, bifurcaciones y divisiones A/B",
+          "Correos, tareas, propietarios y actualizaciones de campos",
+          "Ejecuciones de prueba sin efectos secundarios"
+        ],
+        "alt": "Constructor visual de flujos de trabajo que muestra una automatización de bienvenida para clientes potenciales con un paso de espera y una bifurcación"
+      },
+      {
+        "label": "Finanzas",
+        "title": "Sepa qué le deben y qué debe",
+        "description": "Las órdenes de compra de clientes, facturas, pagos y costes de proveedores se resumen en antigüedad de cuentas por cobrar y por pagar, vinculadas a la oportunidad de la que proceden.",
+        "points": [
+          "Antigüedad de cuentas por cobrar y por pagar por días de retraso",
+          "Facturas con pagos y descarga en PDF",
+          "Margen bruto por oportunidad"
+        ],
+        "alt": "Resumen de finanzas con totales, una tabla de antigüedad, facturas vencidas y costes de proveedores sin pagar"
+      },
+      {
+        "label": "HR",
+        "title": "Su equipo, desde la contratación hasta la evaluación",
+        "description": "Registros de empleados, saldos de permisos, asistencia, turnos, objetivos y evaluaciones de rendimiento, además de tarjetas de identificación y cartas de nombramiento imprimibles.",
+        "points": [
+          "Solicitudes de permiso con saldos en días laborables",
+          "Reloj de asistencia vinculado al seguimiento del tiempo",
+          "Objetivos, evaluaciones e incentivos"
+        ],
+        "alt": "Lista de empleados de HR con departamentos y cargos"
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": "Todo lo que su equipo necesita, conectado",
+    "subtitle": "{{count}} módulos que comparten los mismos contactos, empresas y registros, para que nada se copie entre herramientas.",
+    "modules": [
+      {
+        "title": "CRM",
+        "description": "Contactos, empresas, clientes potenciales y oportunidades con pipelines visuales, puntuaciones de interacción y una vista de ingresos para cada cliente."
+      },
+      {
+        "title": "Sales",
+        "description": "Secuencias de correo con seguimiento de aperturas y clics, plantillas reutilizables, páginas de reserva, cuotas de representantes y una previsión ponderada."
+      },
+      {
+        "title": "Marketing",
+        "description": "Campañas de correo con tasas reales de apertura y clics, formularios de captación de clientes potenciales, resultados de campañas publicitarias y los activos de su marca en un solo lugar."
+      },
+      {
+        "title": "Products & Quotes",
+        "description": "Un catálogo de productos con inventario, presupuestos que los clientes aceptan en línea, cupones de descuento y facturación de suscripciones recurrentes."
+      },
+      {
+        "title": "Projects & Tasks",
+        "description": "Vistas de lista, tablero y Gantt con dependencias de tareas, hitos, seguimiento del tiempo y una puntuación automática de estado del proyecto."
+      },
+      {
+        "title": "Support",
+        "description": "Un servicio de ayuda con seguimiento de SLA, respuestas predefinidas, notas internas y un portal del cliente donde los clientes siguen sus tickets."
+      },
+      {
+        "title": "Finance",
+        "description": "Facturas, pagos, costes de proveedores y antigüedad de cuentas por cobrar y por pagar, todo vinculado a la oportunidad de la que proceden."
+      },
+      {
+        "title": "HR",
+        "description": "Registros de empleados, permisos, asistencia, turnos, objetivos, evaluaciones de rendimiento y tarjetas de identificación imprimibles."
+      },
+      {
+        "title": "Automation",
+        "description": "Un constructor visual de flujos de trabajo con bifurcaciones, esperas y divisiones A/B que envía correos, asigna propietarios y crea tareas por usted."
+      },
+      {
+        "title": "AI Assistant",
+        "description": "Pregunte en lenguaje sencillo para crear registros, resumir el historial de un cliente o redactar un correo con la voz de su empresa."
+      },
+      {
+        "title": "Documents & Google",
+        "description": "Un solo lugar para sus archivos, además de Gmail, Google Calendar, Drive, Docs y Sheets conectados a sus registros."
+      },
+      {
+        "title": "App Vault",
+        "description": "Accesos compartidos guardados cifrados, con códigos de autenticación y un acceso que usted concede persona a persona."
+      }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "Por qué NexCRM",
+    "title": "Creado para la forma en que trabajan los equipos",
+    "items": [
+      {
+        "title": "Un portal para sus clientes",
+        "description": "Los clientes inician sesión para seguir sus proyectos, abrir tickets de soporte y descargar los documentos que usted comparte con ellos."
+      },
+      {
+        "title": "Roles y permisos",
+        "description": "Decida exactamente qué puede ver, crear, editar y eliminar cada rol, módulo por módulo."
+      },
+      {
+        "title": "Seguridad integrada",
+        "description": "Inicio de sesión en dos factores con una aplicación de autenticación, credenciales cifradas y una estricta separación entre organizaciones."
+      },
+      {
+        "title": "Traiga sus datos",
+        "description": "Importe contactos, empresas, oportunidades, productos, tareas y más desde CSV, Excel o Google Sheets."
+      },
+      {
+        "title": "Conecte ChatGPT o Claude",
+        "description": "Trabaje con NexCRM desde su asistente de IA mediante un conector seguro, o desarrolle sobre la API REST pública."
+      },
+      {
+        "title": "Nunca pierda un seguimiento",
+        "description": "Los recordatorios de tareas, reuniones, facturas y seguimientos con vencimiento llegan en la aplicación, por correo electrónico y como notificaciones push."
+      }
+    ]
+  },
+  "marquee": {
+    "label": "Módulos"
+  },
+  "spotlights": {
+    "eyebrow": "Un vistazo más de cerca",
+    "title": "Los detalles que marcan la diferencia",
+    "subtitle": "Algunas de las pantallas en las que su equipo, sus clientes potenciales y sus clientes pasarán el día.",
+    "items": [
+      {
+        "label": "Informes de ventas",
+        "title": "Sepa exactamente de dónde proceden los ingresos",
+        "description": "Oportunidades creadas frente a ganadas, tasa de éxito, ingresos por mes y una clasificación con el cumplimiento de cuota de cada representante, todo filtrado al periodo que elija.",
+        "points": [
+          "Creadas frente a ganadas y ganadas/perdidas de un vistazo",
+          "Ingresos ganados por mes con una previsión ponderada por etapa",
+          "Informes guardados y exportación a CSV"
+        ],
+        "alt": "Página de informes de ventas con clientes potenciales creados, oportunidades ganadas, tasa de éxito, gráficos de ingresos y una clasificación de oportunidades por propietario"
+      },
+      {
+        "label": "Calendario",
+        "title": "Un calendario para todo",
+        "description": "Reuniones, tareas, fechas límite de proyectos, seguimientos, permisos, festivos y cumpleaños se reúnen en un solo calendario, con sincronización con Google Calendar.",
+        "points": [
+          "Todo tipo de fechas, filtrables por tipo",
+          "Intervalos de proyectos e hitos dibujados a lo largo del mes",
+          "Sincronización con Google Calendar y recordatorios"
+        ],
+        "alt": "Calendario mensual que muestra intervalos de proyectos, hitos y tareas a lo largo de octubre"
+      },
+      {
+        "label": "Presupuestos",
+        "title": "Presupuestos que sus clientes aceptan en línea",
+        "description": "Envíe un presupuesto con su marca creado desde su catálogo de productos. Los clientes abren un enlace, revisan las partidas, aplican un cupón y aceptan, y usted recibe una notificación en el momento en que lo hacen.",
+        "points": [
+          "Vista web con marca y PDF a partir del mismo presupuesto",
+          "Seguimiento de visualización, aceptación y rechazo",
+          "Convierta un presupuesto aceptado en una oportunidad en un clic"
+        ],
+        "alt": "Página pública de presupuesto que muestra partidas, totales y botones de Imprimir y Descargar PDF"
+      },
+      {
+        "label": "Portal del cliente",
+        "title": "Un portal que sus clientes realmente usarán",
+        "description": "Los clientes inician sesión para ver los proyectos de los que forman parte, abrir y seguir tickets de soporte y descargar los documentos que usted comparte con ellos. Nada más.",
+        "points": [
+          "Estado y progreso de proyectos, limitados por cliente",
+          "Tickets con reglas de visibilidad que usted controla",
+          "Carpetas y documentos compartidos"
+        ],
+        "alt": "Panel del cliente que enumera los proyectos y tickets de soporte del cliente"
+      }
+    ]
+  },
+  "mobile": {
+    "eyebrow": "En cualquier lugar",
+    "title": "Funciona en cualquier pantalla",
+    "subtitle": "El mismo espacio de trabajo en un teléfono o una tableta. Consulte el panel, abra un contacto o un proyecto y registre una llamada desde donde esté.",
+    "points": [
+      "Adaptable a teléfonos y tabletas, sin una aplicación separada que instalar",
+      "Notificaciones push para tareas, reuniones y seguimientos con vencimiento",
+      "Acciones de nota, correo, llamada, tarea y seguimiento en cada registro"
+    ],
+    "phones": [
+      {
+        "alt": "Registro de contacto en un teléfono con acciones rápidas y estadísticas clave"
+      },
+      {
+        "alt": "Panel en un teléfono que muestra proyectos, tareas pendientes y tickets abiertos"
+      },
+      {
+        "alt": "Resumen de proyecto en un teléfono con puntuación de estado y estadísticas de tareas"
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Cómo funciona",
+    "title": "En marcha en tres pasos",
+    "items": [
+      {
+        "title": "Cree su espacio de trabajo",
+        "description": "Regístrese con su correo electrónico y confírmelo con un código de 6 dígitos. Su organización está lista de inmediato.",
+        "alt": "Formulario de registro que solicita el nombre de la organización, su nombre, correo electrónico, contraseña y teléfono"
+      },
+      {
+        "title": "Traiga sus datos",
+        "description": "Importe contactos, empresas y oportunidades desde una hoja de cálculo con una plantilla lista para usar, o empiece desde cero.",
+        "alt": "Diálogo Importar contactos desde una hoja de cálculo con opciones de Google Sheet y subida de archivos"
+      },
+      {
+        "title": "Invite a su equipo",
+        "description": "Envíe invitaciones por correo electrónico, asigne roles y elija qué puede ver cada persona.",
+        "alt": "Paso de incorporación para invitar hasta a cinco compañeros por correo electrónico"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Precios",
+    "title": "Planes que crecen con usted",
+    "subtitle": "Empiece con el plan que se adapte a su equipo hoy.",
+    "note": "No se requiere tarjeta de crédito para crear su espacio de trabajo.",
+    "mostPopular": "El más popular",
+    "free": "Gratis",
+    "trialDays": "Prueba gratuita de {{days}} días"
+  },
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Necesito una tarjeta de crédito para registrarme?",
+        "a": "No. Para crear su espacio de trabajo solo necesita sus datos y una dirección de correo electrónico verificada."
+      },
+      {
+        "q": "¿Puedo importar mis datos actuales?",
+        "a": "Sí. Contactos, empresas, clientes potenciales, oportunidades, productos, proyectos, tareas, tickets, empleados y más se pueden importar desde un archivo CSV o Excel o una Google Sheet, con una plantilla descargable para cada uno."
+      },
+      {
+        "q": "¿Pueden iniciar sesión mis clientes?",
+        "a": "Sí. Invite a los clientes al portal del cliente, donde pueden seguir los proyectos de los que forman parte, abrir tickets de soporte y descargar los documentos que usted comparte con ellos."
+      },
+      {
+        "q": "¿Cómo se mantiene segura mi información?",
+        "a": "Los registros de cada organización se mantienen separados de los de cualquier otra organización. Las cuentas se pueden proteger con autenticación en dos factores basada en aplicación, y las contraseñas guardadas en App Vault se almacenan cifradas."
+      },
+      {
+        "q": "¿Funciona NexCRM con Google Workspace?",
+        "a": "Sí. Conecte Gmail para enviar correos desde sus registros, sincronice Google Calendar y cree Google Docs y Sheets directamente desde un contacto, una oportunidad o un proyecto."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Listo para reunir a su equipo?",
+    "subtitle": "Cree su espacio de trabajo en minutos. Sin tarjeta de crédito."
+  },
+  "footer": {
+    "tagline": "Ventas, proyectos, soporte, finanzas y HR para equipos en crecimiento, en un solo espacio de trabajo.",
+    "product": "Producto",
+    "company": "Empresa",
+    "operatorLine": "NexCRM es un producto de Example Company.",
+    "privacyPolicy": "Política de privacidad",
+    "terms": "Términos",
+    "contact": "Contacto",
+    "partners": "Socios"
+  },
+  "contact": {
+    "docTitle": "Contacte con nosotros",
+    "eyebrow": "Contacte con nosotros",
+    "title": "Hable con el equipo de NexCRM",
+    "subtitle": "¿Preguntas sobre NexCRM, precios, una demostración o su cuenta? Envíenos un mensaje y una persona real le responderá en un plazo de 2–3 días laborables.",
+    "formTitle": "Envíenos un mensaje",
+    "formSubtitle": "Complete el formulario y le responderemos por correo electrónico.",
+    "fields": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "company": "Empresa",
+      "topic": "Tema",
+      "message": "Mensaje"
+    },
+    "optional": "(Opcional)",
+    "topicPlaceholder": "¿De qué se trata?",
+    "messagePlaceholder": "Cuéntenos en qué necesita ayuda, o qué le gustaría saber…",
+    "messageHint": "Cuantos más detalles comparta, más rápido podremos ayudarle.",
+    "sending": "Enviando…",
+    "consent": "Al enviar este mensaje acepta nuestra",
+    "website": "Sitio web",
+    "sentTitle": "Mensaje enviado",
+    "sentBody": "Gracias{{namePart}}. Hemos recibido su mensaje y le responderemos a {{email}} en un plazo de 2–3 días laborables.",
+    "sentReference": "Su referencia es {{reference}}.",
+    "sendAnother": "Enviar otro mensaje",
+    "errors": {
+      "name": "Díganos su nombre.",
+      "email": "Introduzca su dirección de correo electrónico para que podamos responderle.",
+      "emailFormat": "Introduzca una dirección de correo electrónico válida.",
+      "topic": "Elija el tema que mejor se ajuste.",
+      "message": "Cuéntenos un poco más — al menos 10 caracteres.",
+      "general": "Su mensaje no se pudo enviar. Inténtelo de nuevo en un momento."
+    },
+    "email": {
+      "title": "Escríbanos por correo",
+      "body": "¿Prefiere su propia bandeja de entrada? Escríbanos directamente."
+    },
+    "help": {
+      "title": "Centro de ayuda",
+      "body": "Guías paso a paso para cada función, abiertas a todo el mundo.",
+      "link": "Explorar el Centro de ayuda"
+    },
+    "ticket": {
+      "title": "¿Ya es cliente?",
+      "bodyIn": "Abra un ticket de soporte desde su espacio de trabajo y sígalo con su equipo.",
+      "bodyOut": "Inicie sesión en su espacio de trabajo para abrir un ticket de soporte que su equipo pueda seguir.",
+      "linkIn": "Abrir un ticket",
+      "linkOut": "Iniciar sesión"
+    },
+    "hours": {
+      "title": "Cuándo respondemos",
+      "body": "Leemos cada mensaje y respondemos en un plazo de 2–3 días laborables."
+    }
+  },
+  "notFound": {
+    "docTitle": "Página no encontrada",
+    "title": "No pudimos encontrar esa página",
+    "body": "La página que busca no existe o puede haberse movido. Compruebe la dirección, o vuelva a la página de inicio.",
+    "backHome": "Volver al inicio",
+    "needHelp": "¿Necesita ayuda?",
+    "contactUs": "Contacte con nosotros"
+  },
+  "legal": {
+    "privacyTitle": "Política de privacidad",
+    "termsTitle": "Términos de servicio",
+    "lastUpdated": "Última actualización: diciembre de 2026"
+  }
+}

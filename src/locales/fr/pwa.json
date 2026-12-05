@@ -1,0 +1,8 @@
+{
+  "installTitle": "Installer NexCRM",
+  "installBody": "Ajoutez NexCRM à votre écran d'accueil pour y accéder rapidement, comme une application.",
+  "installButton": "Installer",
+  "iosInstruction": "Pour installer NexCRM, touchez le bouton Partager, puis choisissez « Ajouter à l'écran d'accueil ».",
+  "dismiss": "Plus tard",
+  "close": "Fermer"
+}

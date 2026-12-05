@@ -1,0 +1,224 @@
+{
+  "announcements": {
+    "empty": "अभी कोई घोषणा नहीं",
+    "title": "घोषणाएँ"
+  },
+  "attendance": {
+    "actionFailed": "कार्रवाई विफल",
+    "checkIn": "चेक इन करें",
+    "checkOut": "चेक आउट करें",
+    "complete": "पूर्ण",
+    "continue": "जारी रखें",
+    "currentlyWorking": "वर्तमान में काम कर रहे हैं",
+    "dayComplete": "दिन पूरा",
+    "in": "इन",
+    "markedLate": "देर से चिह्नित",
+    "notCheckedIn": "चेक इन नहीं किया",
+    "onBreak": "ब्रेक पर",
+    "out": "आउट",
+    "restDay": "आराम का दिन",
+    "timeLeft": "{{time}} बाकी",
+    "title": "मेरी उपस्थिति",
+    "unavailableMessage": "आपका खाता किसी कर्मचारी रिकॉर्ड से जुड़ा नहीं है।",
+    "unavailableTitle": "उपस्थिति उपलब्ध नहीं",
+    "workedToday": "आज काम किया"
+  },
+  "chart": {
+    "new": "नया",
+    "notEnoughData": "पर्याप्त डेटा नहीं",
+    "total": "कुल: {{value}}"
+  },
+  "events": {
+    "empty": "कोई आगामी कार्यक्रम नहीं",
+    "nextDays": "अगले {{count}} दिन",
+    "title": "आगामी कार्यक्रम"
+  },
+  "fallbacks": {
+    "system": "सिस्टम",
+    "unassigned": "असाइन नहीं किया गया",
+    "unknown": "अज्ञात"
+  },
+  "finance": {
+    "expenseRange": "खर्च (सीमा)",
+    "expenseSubtitle": "चयनित अवधि में विक्रेता भुगतान",
+    "expenseTitle": "खर्च",
+    "incomeRange": "आय (सीमा)",
+    "incomeSubtitle": "चयनित अवधि में क्लाइंट भुगतान",
+    "incomeTitle": "आय",
+    "invoice": "इनवॉइस",
+    "invoiceWithNumber": "इनवॉइस {{number}}",
+    "net": "शुद्ध",
+    "newInvoices": "नए इनवॉइस",
+    "noRecentPayments": "कोई हालिया भुगतान नहीं",
+    "outstanding": "बकाया",
+    "overdue_one": "{{count}} अतिदेय",
+    "overdue_other": "{{count}} अतिदेय",
+    "recentPayments": "हाल के क्लाइंट भुगतान",
+    "overdue_zero": "{{count}} अतिदेय",
+    "overdue_two": "{{count}} अतिदेय",
+    "overdue_few": "{{count}} अतिदेय",
+    "overdue_many": "{{count}} अतिदेय"
+  },
+  "followUps": {
+    "empty": "कोई लंबित फ़ॉलो-अप नहीं",
+    "subtitle": "करने योग्य अगले कदम",
+    "title": "लंबित फ़ॉलो-अप"
+  },
+  "goals": {
+    "empty": "कोई सक्रिय लक्ष्य नहीं",
+    "subtitle": "सक्रिय OKR",
+    "title": "लक्ष्य"
+  },
+  "header": {
+    "greeting": "वापसी पर स्वागत है, {{name}}"
+  },
+  "holidays": {
+    "date": "तारीख",
+    "description": "विवरण",
+    "empty": "कोई आगामी अवकाश नहीं",
+    "modalFallbackTitle": "अवकाश",
+    "next": "अगले {{count}}",
+    "noDescription": "कोई विवरण नहीं दिया गया।",
+    "recurringAnnually": "हर साल दोहराया जाता है",
+    "title": "आगामी अवकाश",
+    "yearly": "वार्षिक"
+  },
+  "hr": {
+    "active": "सक्रिय",
+    "onLeaveToday": "आज छुट्टी पर",
+    "todayAttendance": "आज की उपस्थिति",
+    "totalEmployees": "कुल कर्मचारी"
+  },
+  "kpis": {
+    "pendingTasks": "लंबित कार्य",
+    "tasksDueToday_one": "आज {{count}} देय है",
+    "tasksDueToday_other": "आज {{count}} देय हैं",
+    "totalProjects": "कुल प्रोजेक्ट",
+    "tasksDueToday_zero": "आज {{count}} देय हैं",
+    "tasksDueToday_two": "आज {{count}} देय हैं",
+    "tasksDueToday_few": "आज {{count}} देय हैं",
+    "tasksDueToday_many": "आज {{count}} देय हैं"
+  },
+  "leave": {
+    "away_one": "{{count}} बाहर है",
+    "away_other": "{{count}} बाहर हैं",
+    "everyoneIn": "सभी उपस्थित हैं",
+    "noOneOnLeave": "कोई छुट्टी पर नहीं है",
+    "noOneOnLeaveToday": "आज कोई छुट्टी पर नहीं है",
+    "onLeaveTodayTitle": "आज छुट्टी पर",
+    "panelSubtitle": "आज और आगामी",
+    "panelTitle": "छुट्टी",
+    "away_zero": "{{count}} बाहर हैं",
+    "away_two": "{{count}} बाहर हैं",
+    "away_few": "{{count}} बाहर हैं",
+    "away_many": "{{count}} बाहर हैं"
+  },
+  "loadingDashboard": "डैशबोर्ड लोड हो रहा है...",
+  "meetings": {
+    "emptyPinned": "मीटिंग लिंक को पास रखने के लिए उसे पिन करें",
+    "emptyUpcoming": "कोई आगामी बैठक नहीं",
+    "join": "शामिल हों",
+    "joinDescription": "इस बैठक का लिंक नए टैब में खोलें।",
+    "joinMeeting": "बैठक में शामिल हों",
+    "meetingFallback": "बैठक",
+    "nextScheduled": "अगली निर्धारित",
+    "pinDescription": "इस मीटिंग लिंक को अपने डैशबोर्ड पर एक क्लिक की दूरी पर रखें।",
+    "pinMeeting": "बैठक पिन करें",
+    "pinnedSubtitle": "आपके सहेजे गए लिंक",
+    "pinnedTitle": "पिन किए गए",
+    "recurringLink": "आवर्ती लिंक",
+    "unpinDescription": "इस मीटिंग लिंक को अपनी पिन सूची से हटाएँ।",
+    "unpinMeeting": "बैठक अनपिन करें",
+    "upcomingShortTitle": "आगामी",
+    "upcomingTitle": "आगामी बैठकें"
+  },
+  "pendingLeaves": {
+    "approve": "स्वीकृत करें",
+    "approveAnyway": "फिर भी स्वीकृत करें",
+    "approveAnywayTitle": "फिर भी स्वीकृत करें?",
+    "approveConfirmMessage": "क्या {{description}} स्वीकृत करें?",
+    "approveConfirmTitle": "छुट्टी अनुरोध स्वीकृत करें",
+    "approveFailed": "छुट्टी अनुरोध स्वीकृत करने में विफल",
+    "approveTooltipDescription": "इस छुट्टी अनुरोध को स्वीकृत करें।",
+    "approveTooltipTitle": "छुट्टी स्वीकृत करें",
+    "approvedToast": "छुट्टी अनुरोध स्वीकृत",
+    "describeGeneric": "यह {{type}} अनुरोध ({{span}})",
+    "describeWithEmployee": "{{employee}} का {{type}} अनुरोध ({{span}})",
+    "empty": "कोई लंबित छुट्टी अनुरोध नहीं",
+    "leaveTypeFallback": "छुट्टी",
+    "pending": "लंबित",
+    "reject": "अस्वीकार करें",
+    "rejectConfirmMessage": "क्या {{description}} अस्वीकार करें?",
+    "rejectConfirmTitle": "छुट्टी अनुरोध अस्वीकार करें",
+    "rejectFailed": "छुट्टी अनुरोध अस्वीकार करने में विफल",
+    "rejectTooltipDescription": "इस छुट्टी अनुरोध को अस्वीकार करें।",
+    "rejectTooltipTitle": "छुट्टी अस्वीकार करें",
+    "rejectedToast": "छुट्टी अनुरोध अस्वीकृत",
+    "subtitle": "स्वीकृति की प्रतीक्षा में",
+    "title": "लंबित छुट्टियाँ"
+  },
+  "pendingTasks": {
+    "empty": "कोई लंबित कार्य नहीं",
+    "noDueDate": "कोई नियत तारीख नहीं",
+    "subtitle": "नियत तारीख के अनुसार क्रमबद्ध"
+  },
+  "quickActions": {
+    "addContact": "नया संपर्क जोड़ें",
+    "addContactDescription": "अपने CRM में एक नया संपर्क जोड़ें",
+    "addDeal": "नई डील जोड़ें",
+    "addDealDescription": "नई डील को ट्रैक करना शुरू करें",
+    "addLead": "नई लीड जोड़ें",
+    "addLeadDescription": "नया लीड अवसर दर्ज करें",
+    "addProject": "नया प्रोजेक्ट जोड़ें",
+    "addProjectDescription": "एक नया प्रोजेक्ट बनाएँ",
+    "addTicket": "नया टिकट जोड़ें",
+    "addTicketDescription": "एक सहायता टिकट खोलें",
+    "title": "त्वरित कार्रवाइयाँ"
+  },
+  "relative": {
+    "inDays": "{{count}} दिन में",
+    "today": "आज",
+    "tomorrow": "कल"
+  },
+  "reviews": {
+    "empty": "कोई खुली समीक्षा नहीं",
+    "subtitle": "खुली समीक्षाएँ",
+    "title": "प्रदर्शन समीक्षाएँ"
+  },
+  "sections": {
+    "goalsReviews": "लक्ष्य और समीक्षाएँ"
+  },
+  "tabs": {
+    "finance": "वित्त",
+    "hr": "HR",
+    "overview": "अवलोकन"
+  },
+  "tickets": {
+    "allClear": "सब ठीक है",
+    "empty": "कोई खुला टिकट नहीं",
+    "priorities": {
+      "high": "उच्च",
+      "low": "निम्न",
+      "medium": "मध्यम",
+      "urgent": "अत्यावश्यक"
+    },
+    "title": "खुले टिकट",
+    "unresolved_one": "प्राथमिकता के अनुसार {{count}} अनसुलझा",
+    "unresolved_other": "प्राथमिकता के अनुसार {{count}} अनसुलझे",
+    "unresolved_zero": "प्राथमिकता के अनुसार {{count}} अनसुलझे",
+    "unresolved_two": "प्राथमिकता के अनुसार {{count}} अनसुलझे",
+    "unresolved_few": "प्राथमिकता के अनुसार {{count}} अनसुलझे",
+    "unresolved_many": "प्राथमिकता के अनुसार {{count}} अनसुलझे"
+  },
+  "timelines": {
+    "noActivity": "कोई हालिया गतिविधि नहीं",
+    "noProjectActivity": "कोई हालिया प्रोजेक्ट गतिविधि नहीं",
+    "onAProject": "किसी प्रोजेक्ट पर {{type}}",
+    "onProject": "{{project}} पर {{type}}",
+    "projectActivitySubtitle": "प्रोजेक्ट्स में हाल की घटनाएँ",
+    "projectActivityTitle": "प्रोजेक्ट गतिविधि टाइमलाइन",
+    "userActivitySubtitle": "आपकी हाल की कार्रवाइयाँ",
+    "userActivityTitle": "उपयोगकर्ता गतिविधि टाइमलाइन"
+  },
+  "title": "डैशबोर्ड"
+}

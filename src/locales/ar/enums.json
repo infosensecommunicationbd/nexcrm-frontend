@@ -1,0 +1,534 @@
+{
+  "leadStage": {
+    "new": "جديد",
+    "contacted": "تم التواصل",
+    "qualified": "مؤهل",
+    "proposal": "اقتراح",
+    "negotiation": "تفاوض",
+    "won": "تم الفوز",
+    "lost": "خاسر"
+  },
+  "leadSource": {
+    "website": "موقع إلكتروني",
+    "referral": "إحالة",
+    "social_media": "وسائل التواصل الاجتماعي",
+    "cold_call": "مكالمة باردة",
+    "email_campaign": "حملة بريد إلكتروني",
+    "other": "أخرى"
+  },
+  "leadNoteType": {
+    "general": "عام",
+    "follow_up": "متابعة",
+    "meeting": "اجتماع",
+    "call": "مكالمة",
+    "email": "بريد إلكتروني",
+    "other": "أخرى"
+  },
+  "dealStage": {
+    "discovery": "اكتشاف",
+    "proposal": "اقتراح",
+    "negotiation": "تفاوض",
+    "won": "تم الفوز",
+    "lost": "خاسر"
+  },
+  "dealPipeline": {
+    "default": "افتراضي",
+    "enterprise": "مؤسسات"
+  },
+  "dealLifecycle": {
+    "open": "مفتوح",
+    "won": "تم الفوز",
+    "in_progress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "paid": "مدفوع",
+    "closed": "مغلق"
+  },
+  "dealPriority": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "مرتفعة",
+    "urgent": "عاجل",
+    "critical": "حرج"
+  },
+  "companyIndustry": {
+    "Technology": "تقنية",
+    "Finance": "تمويل",
+    "Healthcare": "رعاية صحية",
+    "Education": "تعليم",
+    "Retail": "تجزئة",
+    "Manufacturing": "تصنيع",
+    "Other": "أخرى"
+  },
+  "companyType": {
+    "Sole Proprietorship": "ملكية فردية",
+    "Partnership": "شراكة",
+    "LLC": "شركة ذات مسؤولية محدودة (LLC)",
+    "Corporation": "شركة مساهمة",
+    "Public": "عام",
+    "Private": "خاص",
+    "Non-Profit": "غير ربحي",
+    "Government": "حكومي",
+    "Self-Employed": "عمل حر",
+    "Other": "أخرى"
+  },
+  "companyEmployeeCount": {
+    "1-10": "1-10",
+    "11-50": "11-50",
+    "51-200": "51-200",
+    "201-500": "201-500",
+    "501-1000": "501-1000",
+    "1001-5000": "1001-5000",
+    "5000+": "5000+"
+  },
+  "leadStatus": {
+    "new": "جديد",
+    "open": "مفتوح",
+    "in_progress": "قيد التنفيذ",
+    "open_deal": "صفقة مفتوحة",
+    "unqualified": "غير مؤهل",
+    "attempted": "تمت محاولة الاتصال",
+    "connected": "تم الاتصال",
+    "bad_timing": "توقيت غير مناسب"
+  },
+  "lifecycleStage": {
+    "subscriber": "مشترك",
+    "lead": "عميل محتمل",
+    "mql": "عميل محتمل مؤهل تسويقيًا",
+    "sql": "عميل محتمل مؤهل للمبيعات",
+    "opportunity": "فرصة",
+    "customer": "عميل",
+    "evangelist": "مروّج",
+    "other": "أخرى"
+  },
+  "activityFilter": {
+    "empty": "الكل",
+    "note": "ملاحظات",
+    "email": "رسائل بريد إلكتروني",
+    "call": "مكالمات",
+    "meeting": "اجتماعات",
+    "task": "مهام"
+  },
+  "callOutcome": {
+    "connected": "تم الاتصال",
+    "left_voicemail": "ترك بريدًا صوتيًا",
+    "no_answer": "لا رد",
+    "busy": "مشغول",
+    "wrong_number": "رقم خاطئ"
+  },
+  "projectStatus": {
+    "draft": "مسودة",
+    "not_started": "لم يبدأ",
+    "planning": "التخطيط",
+    "in_progress": "قيد التنفيذ",
+    "on_hold": "قيد الانتظار",
+    "review": "مراجعة",
+    "completed": "مكتمل",
+    "cancelled": "ملغي"
+  },
+  "projectPriority": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "مرتفعة",
+    "urgent": "عاجل"
+  },
+  "projectVisibility": {
+    "internal": "داخلي فقط",
+    "shared_with_client": "مشترك مع العميل",
+    "restricted": "وصول مقيد للفريق"
+  },
+  "projectClientPermission": {
+    "view_only": "عرض فقط",
+    "view_comment": "عرض + تعليق",
+    "view_comment_chat": "عرض + تعليق + محادثة",
+    "view_comment_chat_tasks": "عرض + تعليق + محادثة + إنشاء مهام",
+    "full_collaboration": "تعاون كامل"
+  },
+  "projectContentVisibility": {
+    "internal": "داخلي",
+    "shared_with_client": "مشترك مع العميل"
+  },
+  "projectUpdateVisibility": {
+    "internal": "داخلي فقط",
+    "client_visible": "مرئي للعميل"
+  },
+  "milestoneStatus": {
+    "pending": "قيد الانتظار",
+    "in_progress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "overdue": "متأخر"
+  },
+  "taskStatus": {
+    "todo": "للتنفيذ",
+    "pending": "قيد الانتظار",
+    "due": "مستحق",
+    "completed": "مكتمل",
+    "failed": "فشل",
+    "cancelled": "ملغي"
+  },
+  "taskPriority": {
+    "high": "مرتفعة",
+    "medium": "متوسطة",
+    "low": "منخفضة",
+    "none": "لا شيء"
+  },
+  "taskVisibility": {
+    "internal": "داخلي فقط",
+    "shared_with_client": "مشترك مع العميل"
+  },
+  "taskRecurrence": {
+    "daily": "يومي",
+    "weekly": "أسبوعي",
+    "monthly": "شهري",
+    "quarterly": "ربع سنوي",
+    "semiannual": "6 أشهر",
+    "yearly": "سنوي"
+  },
+  "ticketStatus": {
+    "open": "مفتوح",
+    "in_progress": "قيد التنفيذ",
+    "waiting_on_client": "بانتظار العميل",
+    "resolved": "تم الحل",
+    "closed": "مغلق"
+  },
+  "ticketPriority": {
+    "low": "منخفضة",
+    "medium": "متوسطة",
+    "high": "مرتفعة",
+    "urgent": "عاجل"
+  },
+  "ticketVisibilityScope": {
+    "internal_only": "داخلي فقط",
+    "assigned_client_only": "العميل المعيّن فقط",
+    "company_all_clients": "جميع عملاء الشركة"
+  },
+  "hrEmployeeStatus": {
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "on_leave": "في إجازة",
+    "probation": "فترة اختبار",
+    "invited": "مدعو",
+    "inviteExpired": "انتهت الدعوة"
+  },
+  "leaveStatus": {
+    "pending": "قيد الانتظار",
+    "approved": "معتمد",
+    "rejected": "مرفوض",
+    "cancelled": "ملغي"
+  },
+  "leaveDuration": {
+    "full_day": "يوم كامل",
+    "multiple": "أيام متعددة",
+    "first_half": "النصف الأول",
+    "second_half": "النصف الثاني"
+  },
+  "leaveType": {
+    "Sick Leave": "إجازة مرضية",
+    "Casual Leave": "إجازة عارضة",
+    "Annual Leave": "إجازة سنوية",
+    "Maternity Leave": "إجازة أمومة",
+    "Paternity Leave": "إجازة أبوة",
+    "Unpaid Leave": "إجازة بدون أجر"
+  },
+  "attendanceStatus": {
+    "present": "حاضر",
+    "absent": "غائب",
+    "half_day": "نصف يوم",
+    "late": "متأخر",
+    "on_leave": "في إجازة",
+    "day_off": "يوم إجازة",
+    "holiday": "عطلة"
+  },
+  "attendanceSource": {
+    "office": "المكتب",
+    "home": "المنزل",
+    "remote": "عن بُعد"
+  },
+  "shiftType": {
+    "day_off": "يوم إجازة",
+    "general": "وردية عامة",
+    "morning": "وردية صباحية",
+    "evening": "وردية مسائية",
+    "night": "وردية ليلية"
+  },
+  "goalStatus": {
+    "Not Started": "لم يبدأ",
+    "In Progress": "قيد التنفيذ",
+    "On Track": "على المسار الصحيح",
+    "At Risk": "معرّض للخطر",
+    "Completed": "مكتمل",
+    "Not met": "غير مستوفى",
+    "Cancelled": "ملغي",
+    "On Hold": "معلّق",
+    "Failed": "فشل"
+  },
+  "goalMetricType": {
+    "percentage": "نسبة مئوية",
+    "checklist": "قائمة المعالم",
+    "yes_no": "نعم / لا",
+    "key_results": "نتائج رئيسية",
+    "linked": "مشروع / مهام مرتبطة"
+  },
+  "goalVisibility": {
+    "Private": "خاص",
+    "Team visible": "مرئي للفريق"
+  },
+  "goalReminder": {
+    "empty": "بدون تذكير",
+    "Weekly": "أسبوعي",
+    "Bi-weekly": "كل أسبوعين",
+    "Monthly": "شهري",
+    "Custom": "تاريخ مخصص"
+  },
+  "goalKeyResultStatus": {
+    "Not Started": "لم يبدأ",
+    "In Progress": "قيد التنفيذ",
+    "Completed": "مكتمل"
+  },
+  "goalType": {
+    "Monthly": "شهري",
+    "Quarterly": "ربع سنوي",
+    "Annual": "سنوي"
+  },
+  "goalPriority": {
+    "Low": "منخفضة",
+    "Medium": "متوسطة",
+    "High": "مرتفعة",
+    "Critical": "حرج"
+  },
+  "goalCategory": {
+    "Performance": "الأداء",
+    "Professional Development": "التطوير المهني",
+    "Learning & Growth": "التعلم والنمو",
+    "Team Collaboration": "تعاون الفريق",
+    "Company Alignment": "التوافق مع الشركة"
+  },
+  "goalApproval": {
+    "Pending": "قيد الانتظار",
+    "Approved": "معتمد",
+    "Rejected": "مرفوض",
+    "Accepted": "مقبول"
+  },
+  "incentiveType": {
+    "Bonus": "مكافأة",
+    "Commission": "عمولة",
+    "Performance Award": "جائزة أداء",
+    "Spot Bonus": "مكافأة فورية",
+    "Referral Bonus": "مكافأة إحالة",
+    "Sales Incentive": "حافز مبيعات",
+    "Other": "أخرى"
+  },
+  "incentiveStatus": {
+    "Pending": "قيد الانتظار",
+    "Approved": "معتمد",
+    "Rejected": "مرفوض",
+    "Paid": "مدفوع"
+  },
+  "reviewType": {
+    "Annual Review": "مراجعة سنوية",
+    "Mid-Year Review": "مراجعة منتصف العام",
+    "Probation Review": "مراجعة فترة الاختبار",
+    "360° Review": "تقييم 360°",
+    "Performance Improvement Plan": "خطة تحسين الأداء"
+  },
+  "reviewStatus": {
+    "Pending": "قيد الانتظار",
+    "In Progress": "قيد التنفيذ",
+    "Completed": "مكتمل",
+    "Overdue": "متأخر",
+    "Cancelled": "ملغي"
+  },
+  "reviewBehavior": {
+    "Outstanding": "متميز",
+    "Strong": "قوي",
+    "Solid": "قوي",
+    "Developing": "قيد التطوير",
+    "Needs work": "يحتاج إلى تحسين"
+  },
+  "reviewPromotion": {
+    "empty": "غير مُقيّم",
+    "Yes": "نعم",
+    "No": "لا"
+  },
+  "goalReviewAchieved": {
+    "Achieved": "تم تحقيقه",
+    "Partially achieved": "تم تحقيقه جزئيًا",
+    "Not achieved": "لم يتم تحقيقه"
+  },
+  "quoteStatus": {
+    "draft": "مسودة",
+    "sent": "تم الإرسال",
+    "viewed": "تمت المشاهدة",
+    "accepted": "مقبول",
+    "declined": "مرفوض",
+    "expired": "منتهي الصلاحية",
+    "converted": "تم التحويل"
+  },
+  "discountType": {
+    "percent": "خصم %",
+    "fixed": "خصم مبلغ"
+  },
+  "subscriptionStatus": {
+    "active": "نشط",
+    "paused": "متوقف مؤقتًا",
+    "cancelled": "ملغي",
+    "expired": "منتهي الصلاحية"
+  },
+  "billingCycle": {
+    "weekly": "أسبوعي",
+    "monthly": "شهري",
+    "quarterly": "ربع سنوي",
+    "yearly": "سنوي"
+  },
+  "campaignType": {
+    "email": "بريد إلكتروني",
+    "social": "اجتماعي",
+    "ads": "إعلانات",
+    "event": "فعالية",
+    "content": "محتوى",
+    "webinar": "ندوة عبر الإنترنت",
+    "other": "أخرى"
+  },
+  "campaignStatus": {
+    "draft": "مسودة",
+    "scheduled": "مجدول",
+    "active": "نشط",
+    "paused": "متوقف مؤقتًا",
+    "completed": "مكتمل",
+    "cancelled": "ملغي"
+  },
+  "adPlatform": {
+    "google": "Google",
+    "meta": "Meta",
+    "linkedin": "LinkedIn",
+    "tiktok": "TikTok",
+    "x": "X",
+    "other": "أخرى"
+  },
+  "adStatus": {
+    "draft": "مسودة",
+    "active": "نشط",
+    "paused": "متوقف مؤقتًا",
+    "completed": "مكتمل"
+  },
+  "socialChannel": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "youtube": "YouTube",
+    "email": "بريد إلكتروني",
+    "other": "أخرى"
+  },
+  "socialPostStatus": {
+    "draft": "مسودة",
+    "scheduled": "مجدول",
+    "published": "منشور"
+  },
+  "formStatus": {
+    "active": "نشط",
+    "inactive": "غير نشط"
+  },
+  "currency": {
+    "USD": "USD — دولار أمريكي",
+    "EUR": "EUR — يورو",
+    "GBP": "GBP — جنيه إسترليني",
+    "CAD": "CAD — دولار كندي",
+    "AUD": "AUD — دولار أسترالي",
+    "AED": "AED — درهم إماراتي",
+    "INR": "INR — روبية هندية",
+    "SGD": "SGD — دولار سنغافوري",
+    "JPY": "JPY — ين ياباني",
+    "CNY": "CNY — يوان صيني"
+  },
+  "projectClientFeature": {
+    "updates": "تحديثات",
+    "files": "ملفات",
+    "chat": "محادثة",
+    "tasks": "مهام",
+    "milestones": "معالم",
+    "notes": "ملاحظات",
+    "comments": "تعليقات"
+  },
+  "projectClientFeatureInteract": {
+    "files": "رفع",
+    "chat": "نشر",
+    "tasks": "إنشاء",
+    "comments": "إضافة"
+  },
+  "invoiceStatus": {
+    "draft": "مسودة",
+    "sent": "تم الإرسال",
+    "overdue": "متأخر",
+    "partially_paid": "مدفوع جزئيًا",
+    "paid": "مدفوع",
+    "cancelled": "ملغي"
+  },
+  "vendorCostStatus": {
+    "unpaid": "غير مدفوع",
+    "partially_paid": "مدفوع جزئيًا",
+    "paid": "مدفوع",
+    "cancelled": "ملغي"
+  },
+  "poStatus": {
+    "draft": "مسودة",
+    "active": "نشط",
+    "in_progress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "cancelled": "ملغي",
+    "superseded": "تم استبداله"
+  },
+  "expenseStatus": {
+    "pending": "قيد الانتظار",
+    "approved": "معتمد",
+    "reimbursed": "تم التعويض",
+    "rejected": "مرفوض"
+  },
+  "paymentMethod": {
+    "bank_transfer": "تحويل بنكي",
+    "cheque": "شيك",
+    "cash": "نقدًا",
+    "credit_card": "بطاقة ائتمان",
+    "other": "أخرى"
+  },
+  "projectHealth": {
+    "healthy": "سليم",
+    "at_risk": "معرّض للخطر",
+    "critical": "حرج",
+    "not_started": "لم يبدأ"
+  },
+  "projectHealthStrings": {
+    "noRiskFactors": "لا توجد عوامل خطر",
+    "score": "النتيجة {{score}}/100"
+  },
+  "clientFeatureLevel": {
+    "interactWith": "تفاعل ({{action}})",
+    "none": "مخفي",
+    "view": "عرض",
+    "interact": "تفاعل"
+  },
+  "maritalStatus": {
+    "single": "أعزب",
+    "married": "متزوج",
+    "divorced": "مطلّق",
+    "widowed": "أرمل/أرملة",
+    "widower": "أرمل"
+  },
+  "shiftTypeShort": {
+    "general": "GS",
+    "morning": "MS",
+    "evening": "ES",
+    "night": "NS",
+    "day_off": "إجازة"
+  },
+  "reviewRating": {
+    "5": "يفوق التوقعات",
+    "4": "يفوق التوقعات",
+    "3": "يلبي التوقعات",
+    "2": "يحتاج إلى دعم",
+    "1": "معرّض للخطر",
+    "0": "يلبي التوقعات"
+  },
+  "common": {
+    "all": "الكل"
+  }
+}

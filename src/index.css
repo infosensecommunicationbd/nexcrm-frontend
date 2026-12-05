@@ -1,0 +1,522 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Help Center / Markdown content — hierarchical ordered-list numbering.
+   Nested <ol> render as 1, 1.1, 1.1.1 via CSS counters (counters(...) joins
+   every nesting level with "."). Applied to the .md-content wrapper used by
+   the shared Markdown renderer. */
+@layer components {
+  .md-content ol {
+    list-style: none;
+    counter-reset: md-counter;
+    padding-left: 1.5rem;
+  }
+  .md-content ol > li {
+    counter-increment: md-counter;
+    position: relative;
+  }
+  .md-content ol > li::before {
+    content: counters(md-counter, ".") ". ";
+    font-weight: 600;
+    color: theme('colors.slate.900');
+    margin-right: 0.25rem;
+  }
+  .md-content ul {
+    list-style: disc;
+    padding-left: 1.5rem;
+  }
+}
+
+:root {
+  --nexcrm-primary-color: theme('colors.primary.600');
+  --nexcrm-primary-color-light: theme('colors.primary.400');
+  --nexcrm-primary-row-glow: color-mix(in srgb, var(--nexcrm-primary-color) 6%, white);
+  --nexcrm-primary-row-glow-strong: color-mix(in srgb, var(--nexcrm-primary-color) 8%, white);
+  --nexcrm-primary-soft-bg: color-mix(in srgb, var(--nexcrm-primary-color) 8%, transparent);
+  --nexcrm-primary-soft-border: color-mix(in srgb, var(--nexcrm-primary-color) 20%, transparent);
+  --nexcrm-primary-text-glow: color-mix(in srgb, var(--nexcrm-primary-color) 28%, transparent);
+  --nexcrm-primary-button-glow: color-mix(in srgb, var(--nexcrm-primary-color) 35%, transparent);
+}
+
+/* Secondary panel slide-in animation */
+@keyframes slide-in-left {
+  from { transform: translateX(-12px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+.animate-slide-in-left {
+  animation: slide-in-left 0.15s ease-out;
+}
+
+/* RTL: the secondary panel opens from the right-hand rail, so it slides in
+ * from the opposite side. */
+@keyframes slide-in-right {
+  from { transform: translateX(12px); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+[dir="rtl"] .animate-slide-in-left {
+  animation-name: slide-in-right;
+}
+
+/* DataTable `refreshing` — 2px indeterminate bar (a third-width segment sweeps
+ * across the primary-100 track). Colours come from Tailwind on the element. */
+@keyframes crm-refresh-bar {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(300%); }
+}
+.crm-refresh-bar {
+  animation: crm-refresh-bar 1.1s ease-in-out infinite;
+}
+
+/* ── Scrollbars ──────────────────────────────────────────────────────────────
+ * One minimal scrollbar everywhere — vertical and horizontal identical: a 6px
+ * channel with a rounded ~4px dim, translucent thumb floating in a transparent
+ * track so it blends into the UI; the thumb darkens on hover so it stays easy to
+ * grab. The full 6px channel remains the drag target even though only ~4px shows.
+ *
+ * Styled with ::-webkit-scrollbar (Chromium / Edge / Safari — the app's primary
+ * targets). IMPORTANT: do NOT set the standard `scrollbar-color` / `scrollbar-width`
+ * properties globally. In Chromium those *disable* the ::-webkit-scrollbar
+ * pseudo-elements, and because `scrollbar-color` is **inherited**, setting it on
+ * `html`/`*` cascades to every element and forces inner scroll containers back to
+ * the full-width native scrollbar (the bug that made bars look chunky). Firefox
+ * (no ::-webkit support) gets an equivalent thin style via the @supports fallback.
+ */
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(148, 163, 184, 0.5);
+  background-clip: padding-box;
+  /* 1px transparent inset → ~4px visible thumb centered in the 6px channel */
+  border: 1px solid transparent;
+  border-radius: 9999px;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.8);
+}
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+.thin-scrollbar {
+  /* alias kept for explicit tagging; global rules above already apply */
+}
+
+/* Firefox fallback — standard properties only where ::-webkit-scrollbar is
+   unsupported, so they never disable the webkit styling in Chromium. */
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.5) transparent;
+  }
+}
+
+/* Board scrollbars intentionally share the global scrollbar style for a
+   consistent look across the platform — no per-surface overrides (setting
+   scrollbar-color/width here would disable the global webkit styling). */
+
+.nexcrm-deal-chevron-board {
+  --deal-column-gap: 6px;
+  /* Transparent so the column gaps + the area past the last column show the
+     white card frame (HubSpot keeps these clean), instead of a grey panel. */
+  background-color: transparent;
+}
+
+.nexcrm-deal-chevron-row {
+  gap: var(--deal-column-gap);
+}
+
+/* ── Expanded column header (HubSpot-style flat rectangle) ── */
+.nexcrm-deal-chevron-header {
+  position: relative;
+  overflow: visible;
+  width: 100%;
+  margin-left: 0;
+  min-height: 44px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #f3f5fa;
+  color: #111827;
+  cursor: default;
+  clip-path: none;
+  font-weight: 500;
+  transition: none;
+  will-change: auto;
+}
+
+.nexcrm-deal-chevron-header:hover {
+  filter: none;
+}
+
+.nexcrm-deal-chevron-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+.nexcrm-deal-chevron-header button {
+  cursor: pointer;
+}
+
+/* Stage name label inside expanded header */
+.nexcrm-deal-chevron-header .truncate {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+}
+
+/* Count is plain text right next to stage name (e.g. "Won 8") */
+.nexcrm-board-count-badge {
+  display: inline-flex;
+  align-items: center;
+  border: 0;
+  border-radius: 0;
+  background-color: transparent;
+  padding: 0;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* Collapse arrow on expanded header — hidden until header hover */
+.nexcrm-board-header-collapse {
+  background-color: transparent;
+  color: #9ca3af;
+  opacity: 1;
+  transition: opacity 150ms ease, color 150ms ease;
+}
+
+.nexcrm-deal-chevron-header-expanded:hover .nexcrm-board-header-collapse,
+.nexcrm-board-header-collapse:focus-visible {
+  opacity: 1;
+}
+
+.nexcrm-board-header-collapse:hover,
+.nexcrm-board-header-collapse:focus-visible {
+  background-color: transparent;
+  color: #374151;
+}
+
+/* Flat header bar — each expanded stage header is a clean rounded bar sitting above
+   its column (the chevron/carve was removed). */
+.nexcrm-deal-chevron-header-first.nexcrm-deal-chevron-header-last,
+.nexcrm-deal-chevron-header-first:not(.nexcrm-deal-chevron-header-last),
+.nexcrm-deal-chevron-header:not(.nexcrm-deal-chevron-header-first):not(.nexcrm-deal-chevron-header-last),
+.nexcrm-deal-chevron-header-last:not(.nexcrm-deal-chevron-header-first) {
+  width: 100%;
+  margin-left: 0;
+}
+
+.nexcrm-deal-chevron-header-expanded {
+  height: 44px;
+  padding: 0 14px;
+  clip-path: none;
+}
+
+/* ── Collapsed column ── */
+.nexcrm-deal-collapsed-column {
+  width: 36px;
+}
+
+.nexcrm-deal-chevron-header-collapsed {
+  position: relative;
+  min-height: 34rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  border-radius: 8px;
+  border: none;
+  border-right: 1px solid #e0e3e7;
+  background-color: #f3f5fa;
+  padding: 12px 0 0 0;
+  width: 36px;
+  cursor: default;
+  transition: background-color 150ms ease;
+}
+
+/* Remove the chevron triangle pseudo-element (HubSpot uses flat rectangles) */
+.nexcrm-deal-chevron-header-collapsed::after {
+  content: none;
+  display: none;
+}
+
+/* Expand arrow at the very top of collapsed column */
+.nexcrm-board-collapsed-expand {
+  position: relative;
+  z-index: 3;
+  background-color: transparent;
+  color: #9ca3af;
+  padding: 4px;
+  border-radius: 4px;
+  transition: color 150ms ease;
+}
+
+.nexcrm-board-collapsed-expand:hover,
+.nexcrm-board-collapsed-expand:focus-visible {
+  background-color: transparent;
+  color: #374151;
+}
+
+/* Wrapper for the rotated stage name label */
+.nexcrm-deal-collapsed-label-wrap {
+  flex: 0 0 auto;
+  width: 100%;
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Rotated stage name — reads top-to-bottom going DOWN (HubSpot style) */
+.nexcrm-board-collapsed-label {
+  white-space: nowrap;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Rotated deal count — same vertical orientation, sits below the name */
+.nexcrm-board-collapsed-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  margin-top: 8px;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ── Expanded column body & footer ── */
+.nexcrm-deal-column-body {
+  background-color: #f3f5fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.nexcrm-deal-column-scroll {
+  padding: 6px;
+}
+
+.nexcrm-deal-column-scroll > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 8px;
+}
+
+.nexcrm-deal-column-footer {
+  background-color: #f3f5fa;
+  border-top: 1px solid #e5e7eb;
+  padding: 6px 10px;
+  color: #6b7280;
+  font-size: 11px;
+}
+
+.nexcrm-deal-column-footer .font-semibold {
+  color: #374151;
+}
+
+@media (max-width: 1199px) {
+  .nexcrm-deal-chevron-board {
+    --deal-column-gap: 8px;
+  }
+}
+
+@media (max-width: 899px) {
+  .nexcrm-deal-chevron-board {
+    --deal-column-gap: 8px;
+  }
+}
+
+.nexcrm-tooltip {
+  position: fixed;
+  z-index: 120;
+  max-width: 220px;
+  border-radius: 6px;
+  background: var(--nexcrm-primary-color);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  color: white;
+  opacity: 0;
+  pointer-events: none;
+  padding: 8px 12px;
+  transform: translateY(4px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.nexcrm-tooltip-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nexcrm-tooltip-bottom {
+  transform: translateY(-4px);
+}
+
+.nexcrm-tooltip-bottom.nexcrm-tooltip-visible {
+  transform: translateY(0);
+}
+
+.nexcrm-tooltip::after {
+  position: absolute;
+  left: var(--tooltip-arrow-left);
+  content: '';
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+}
+
+.nexcrm-tooltip-top::after {
+  top: 100%;
+  border-top: 5px solid var(--nexcrm-primary-color);
+}
+
+.nexcrm-tooltip-bottom::after {
+  bottom: 100%;
+  border-bottom: 5px solid var(--nexcrm-primary-color);
+}
+
+.nexcrm-tooltip-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.nexcrm-tooltip-description {
+  margin-top: 3px;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.nexcrm-tooltip-shortcut {
+  margin-top: 7px;
+  display: inline-flex;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 2px 7px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.crm-table-row {
+  will-change: background-color, opacity;
+  opacity: 1;
+}
+
+.crm-data-table tbody:hover .crm-table-row:not(:hover):not(.crm-table-row-selected) {
+  opacity: 0.85;
+}
+
+.crm-table-row:hover,
+.crm-table-row:focus-within,
+.crm-table-row.crm-table-row-selected {
+  background-color: var(--nexcrm-primary-row-glow);
+}
+
+.crm-table-row:hover > td:first-child,
+.crm-table-row:focus-within > td:first-child,
+.crm-table-row.crm-table-row-selected > td:first-child {
+  box-shadow: inset 3px 0 0 var(--nexcrm-primary-color);
+}
+
+.crm-glow-text {
+  transition: color 150ms ease, text-shadow 150ms ease, text-decoration-color 150ms ease;
+}
+
+.crm-table-row:hover .crm-glow-text,
+.crm-table-row:focus-within .crm-glow-text {
+  color: var(--nexcrm-primary-color-light);
+  text-shadow: 0 0 8px var(--nexcrm-primary-text-glow);
+}
+
+.crm-table-row:hover .crm-glow-name,
+.crm-table-row:hover .crm-glow-email,
+.crm-table-row:hover .crm-glow-company,
+.crm-table-row:focus-within .crm-glow-name,
+.crm-table-row:focus-within .crm-glow-email,
+.crm-table-row:focus-within .crm-glow-company {
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
+.crm-glow-phone {
+  cursor: default;
+}
+
+.crm-table-row:hover .contact-avatar,
+.crm-table-row:focus-within .contact-avatar,
+.crm-table-row:hover .crm-contact-avatar,
+.crm-table-row:focus-within .crm-contact-avatar {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--nexcrm-primary-color) 40%, transparent);
+  transition: box-shadow 150ms ease;
+}
+
+.crm-hover-actions {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-4px);
+  transition: opacity 150ms ease, transform 150ms ease;
+  flex-shrink: 0;
+}
+
+.crm-table-row:hover .crm-hover-actions,
+.crm-table-row:focus-within .crm-hover-actions {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.crm-hover-action-button {
+  border: 1px solid var(--nexcrm-primary-soft-border);
+  background: var(--nexcrm-primary-soft-bg);
+  color: var(--nexcrm-primary-color-light);
+  transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease, color 150ms ease;
+}
+
+.crm-hover-action-button:hover,
+.crm-hover-action-button:focus-visible {
+  border-color: var(--nexcrm-primary-color);
+  background: var(--nexcrm-primary-color);
+  color: white;
+  box-shadow: 0 2px 8px var(--nexcrm-primary-button-glow);
+}
+
+/* Hide the native number-input stepper arrows on opt-in inputs (e.g. the
+   invoice/quote line-item Qty/Price/Tax cells). In narrow, right-aligned cells
+   the value otherwise renders underneath the spinner buttons and overlaps them.
+   Apply the `.no-spinner` class to the <input type="number">. */
+.no-spinner::-webkit-outer-spin-button,
+.no-spinner::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.no-spinner {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue',
+    Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

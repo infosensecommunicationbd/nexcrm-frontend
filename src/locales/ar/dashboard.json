@@ -1,0 +1,224 @@
+{
+  "announcements": {
+    "empty": "لا توجد إعلانات بعد",
+    "title": "الإعلانات"
+  },
+  "attendance": {
+    "actionFailed": "فشل الإجراء",
+    "checkIn": "تسجيل الحضور",
+    "checkOut": "تسجيل الانصراف",
+    "complete": "اكتمل",
+    "continue": "متابعة",
+    "currentlyWorking": "تعمل حاليًا",
+    "dayComplete": "اكتمل اليوم",
+    "in": "حضور",
+    "markedLate": "تم تسجيله كمتأخر",
+    "notCheckedIn": "لم يتم تسجيل الحضور",
+    "onBreak": "في استراحة",
+    "out": "انصراف",
+    "restDay": "يوم راحة",
+    "timeLeft": "تبقّى {{time}}",
+    "title": "حضوري",
+    "unavailableMessage": "حسابك غير مرتبط بسجل موظف.",
+    "unavailableTitle": "الحضور غير متاح",
+    "workedToday": "عملت اليوم"
+  },
+  "chart": {
+    "new": "جديد",
+    "notEnoughData": "لا توجد بيانات كافية",
+    "total": "المجموع: {{value}}"
+  },
+  "events": {
+    "empty": "لا توجد أحداث قادمة",
+    "nextDays": "الأيام {{count}} القادمة",
+    "title": "الأحداث القادمة"
+  },
+  "fallbacks": {
+    "system": "النظام",
+    "unassigned": "غير مُسند",
+    "unknown": "غير معروف"
+  },
+  "finance": {
+    "expenseRange": "المصروفات (النطاق)",
+    "expenseSubtitle": "مدفوعات المورّدين خلال الفترة المحددة",
+    "expenseTitle": "المصروفات",
+    "incomeRange": "الدخل (النطاق)",
+    "incomeSubtitle": "مدفوعات العملاء خلال الفترة المحددة",
+    "incomeTitle": "الدخل",
+    "invoice": "فاتورة",
+    "invoiceWithNumber": "الفاتورة {{number}}",
+    "net": "الصافي",
+    "newInvoices": "فواتير جديدة",
+    "noRecentPayments": "لا توجد مدفوعات حديثة",
+    "outstanding": "المستحق",
+    "overdue_one": "{{count}} متأخرة",
+    "overdue_other": "{{count}} متأخرة",
+    "recentPayments": "مدفوعات العملاء الأخيرة",
+    "overdue_zero": "{{count}} متأخرة",
+    "overdue_two": "{{count}} متأخرة",
+    "overdue_few": "{{count}} متأخرة",
+    "overdue_many": "{{count}} متأخرة"
+  },
+  "followUps": {
+    "empty": "لا توجد متابعات معلّقة",
+    "subtitle": "الإجراءات التالية التي يجب اتخاذها",
+    "title": "المتابعات المعلّقة"
+  },
+  "goals": {
+    "empty": "لا توجد أهداف نشطة",
+    "subtitle": "الأهداف والنتائج الرئيسية النشطة",
+    "title": "الأهداف"
+  },
+  "header": {
+    "greeting": "مرحبًا بعودتك، {{name}}"
+  },
+  "holidays": {
+    "date": "التاريخ",
+    "description": "الوصف",
+    "empty": "لا توجد عطلات قادمة",
+    "modalFallbackTitle": "عطلة",
+    "next": "الـ {{count}} التالية",
+    "noDescription": "لم يتم تقديم أي وصف.",
+    "recurringAnnually": "تتكرر سنويًا",
+    "title": "العطلات القادمة",
+    "yearly": "سنويًا"
+  },
+  "hr": {
+    "active": "نشط",
+    "onLeaveToday": "في إجازة اليوم",
+    "todayAttendance": "حضور اليوم",
+    "totalEmployees": "إجمالي الموظفين"
+  },
+  "kpis": {
+    "pendingTasks": "المهام المعلّقة",
+    "tasksDueToday_one": "{{count}} مستحقة اليوم",
+    "tasksDueToday_other": "{{count}} مستحقة اليوم",
+    "totalProjects": "إجمالي المشاريع",
+    "tasksDueToday_zero": "{{count}} مستحقة اليوم",
+    "tasksDueToday_two": "{{count}} مستحقة اليوم",
+    "tasksDueToday_few": "{{count}} مستحقة اليوم",
+    "tasksDueToday_many": "{{count}} مستحقة اليوم"
+  },
+  "leave": {
+    "away_one": "{{count}} غائب",
+    "away_other": "{{count}} غائب",
+    "everyoneIn": "الجميع حاضرون",
+    "noOneOnLeave": "لا أحد في إجازة",
+    "noOneOnLeaveToday": "لا أحد في إجازة اليوم",
+    "onLeaveTodayTitle": "في إجازة اليوم",
+    "panelSubtitle": "اليوم والقادم",
+    "panelTitle": "الإجازات",
+    "away_zero": "{{count}} غائب",
+    "away_two": "{{count}} غائب",
+    "away_few": "{{count}} غائب",
+    "away_many": "{{count}} غائب"
+  },
+  "loadingDashboard": "جارٍ تحميل لوحة التحكم...",
+  "meetings": {
+    "emptyPinned": "ثبّت رابط اجتماع ليكون في متناول يدك",
+    "emptyUpcoming": "لا توجد اجتماعات قادمة",
+    "join": "انضمام",
+    "joinDescription": "فتح رابط هذا الاجتماع في علامة تبويب جديدة.",
+    "joinMeeting": "الانضمام إلى الاجتماع",
+    "meetingFallback": "اجتماع",
+    "nextScheduled": "المجدول التالي",
+    "pinDescription": "احتفظ برابط هذا الاجتماع على بُعد نقرة واحدة في لوحة التحكم الخاصة بك.",
+    "pinMeeting": "تثبيت الاجتماع",
+    "pinnedSubtitle": "روابطك المحفوظة",
+    "pinnedTitle": "المثبّتة",
+    "recurringLink": "رابط متكرر",
+    "unpinDescription": "إزالة رابط هذا الاجتماع من قائمتك المثبّتة.",
+    "unpinMeeting": "إلغاء تثبيت الاجتماع",
+    "upcomingShortTitle": "القادمة",
+    "upcomingTitle": "الاجتماعات القادمة"
+  },
+  "pendingLeaves": {
+    "approve": "موافقة",
+    "approveAnyway": "الموافقة على أي حال",
+    "approveAnywayTitle": "الموافقة على أي حال؟",
+    "approveConfirmMessage": "الموافقة على {{description}}؟",
+    "approveConfirmTitle": "الموافقة على طلب الإجازة",
+    "approveFailed": "فشل في الموافقة على طلب الإجازة",
+    "approveTooltipDescription": "الموافقة على طلب الإجازة هذا.",
+    "approveTooltipTitle": "الموافقة على الإجازة",
+    "approvedToast": "تمت الموافقة على طلب الإجازة",
+    "describeGeneric": "طلب {{type}} هذا ({{span}})",
+    "describeWithEmployee": "طلب {{type}} الخاص بـ {{employee}} ({{span}})",
+    "empty": "لا توجد طلبات إجازة معلّقة",
+    "leaveTypeFallback": "إجازة",
+    "pending": "معلّق",
+    "reject": "رفض",
+    "rejectConfirmMessage": "رفض {{description}}؟",
+    "rejectConfirmTitle": "رفض طلب الإجازة",
+    "rejectFailed": "فشل في رفض طلب الإجازة",
+    "rejectTooltipDescription": "رفض طلب الإجازة هذا.",
+    "rejectTooltipTitle": "رفض الإجازة",
+    "rejectedToast": "تم رفض طلب الإجازة",
+    "subtitle": "بانتظار الموافقة",
+    "title": "الإجازات المعلّقة"
+  },
+  "pendingTasks": {
+    "empty": "لا توجد مهام معلّقة",
+    "noDueDate": "لا يوجد تاريخ استحقاق",
+    "subtitle": "مرتّبة حسب تاريخ الاستحقاق"
+  },
+  "quickActions": {
+    "addContact": "إضافة جهة اتصال جديدة",
+    "addContactDescription": "إضافة جهة اتصال جديدة إلى إدارة علاقات العملاء الخاصة بك",
+    "addDeal": "إضافة صفقة جديدة",
+    "addDealDescription": "بدء تتبّع صفقة جديدة",
+    "addLead": "إضافة عميل محتمل جديد",
+    "addLeadDescription": "تسجيل فرصة عميل محتمل جديدة",
+    "addProject": "إضافة مشروع جديد",
+    "addProjectDescription": "إنشاء مشروع جديد",
+    "addTicket": "إضافة تذكرة جديدة",
+    "addTicketDescription": "فتح تذكرة دعم",
+    "title": "إجراءات سريعة"
+  },
+  "relative": {
+    "inDays": "خلال {{count}} يوم",
+    "today": "اليوم",
+    "tomorrow": "غدًا"
+  },
+  "reviews": {
+    "empty": "لا توجد مراجعات مفتوحة",
+    "subtitle": "المراجعات المفتوحة",
+    "title": "مراجعات الأداء"
+  },
+  "sections": {
+    "goalsReviews": "الأهداف والمراجعات"
+  },
+  "tabs": {
+    "finance": "المالية",
+    "hr": "HR",
+    "overview": "نظرة عامة"
+  },
+  "tickets": {
+    "allClear": "كل شيء على ما يرام",
+    "empty": "لا توجد تذاكر مفتوحة",
+    "priorities": {
+      "high": "عالية",
+      "low": "منخفضة",
+      "medium": "متوسطة",
+      "urgent": "عاجلة"
+    },
+    "title": "التذاكر المفتوحة",
+    "unresolved_one": "{{count}} غير محلولة حسب الأولوية",
+    "unresolved_other": "{{count}} غير محلولة حسب الأولوية",
+    "unresolved_zero": "{{count}} غير محلولة حسب الأولوية",
+    "unresolved_two": "{{count}} غير محلولة حسب الأولوية",
+    "unresolved_few": "{{count}} غير محلولة حسب الأولوية",
+    "unresolved_many": "{{count}} غير محلولة حسب الأولوية"
+  },
+  "timelines": {
+    "noActivity": "لا يوجد نشاط حديث",
+    "noProjectActivity": "لا يوجد نشاط حديث في المشاريع",
+    "onAProject": "{{type}} في مشروع",
+    "onProject": "{{type}} في {{project}}",
+    "projectActivitySubtitle": "الأحداث الأخيرة عبر المشاريع",
+    "projectActivityTitle": "الخط الزمني لنشاط المشاريع",
+    "userActivitySubtitle": "إجراءاتك الأخيرة",
+    "userActivityTitle": "الخط الزمني لنشاط المستخدم"
+  },
+  "title": "لوحة التحكم"
+}

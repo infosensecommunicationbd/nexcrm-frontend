@@ -1,0 +1,57 @@
+{
+  "title": "Agency",
+  "subtitle": "Run every client workspace from one place: link a client, switch in to help, and see the whole book of business at a glance.",
+  "enterpriseOnly": "Agency multi-account is an Enterprise feature. If a client agency manages you, their invitations still appear below.",
+  "enableTitle": "Turn this workspace into an agency",
+  "enableText": "Agency mode lets you invite client workspaces, switch into them with their permission, and roll up their pipelines here.",
+  "enableButton": "Enable agency mode",
+  "enabled": "Agency mode is on.",
+  "stats": {
+    "workspaces": "Client workspaces",
+    "users": "Total users",
+    "pipeline": "Open pipeline",
+    "won": "Won value"
+  },
+  "clientsTitle": "Client workspaces",
+  "noClients": "No linked clients yet — invite your first client below.",
+  "clientMeta": "{{users}} users · {{deals}} open deals",
+  "pipelineOpen": "Open pipeline",
+  "won": "Won",
+  "enter": "Enter workspace",
+  "revoke": "Revoke",
+  "revoked": "Agency link revoked.",
+  "revokeConfirm": {
+    "title": "Revoke this link?",
+    "message": "Your team will immediately lose access to {{name}}."
+  },
+  "inviteTitle": "Invite a client workspace",
+  "inviteText": "Enter the email of an admin at the client's workspace. They accept, and your owner + admins can switch in. They can revoke access at any time.",
+  "invitePlaceholder": "client-admin@theircompany.com",
+  "inviteButton": "Send invitation",
+  "inviteSent": "Invitation sent.",
+  "pending": "Pending",
+  "incomingTitle": "Agency invitations for you",
+  "incomingText": "An agency would like to manage one of your workspaces. Accepting lets their team switch in to help — you can remove them at any time below.",
+  "accept": "Accept",
+  "decline": "Decline",
+  "accepted": "Workspace linked.",
+  "declined": "Invitation declined.",
+  "noLinkable": "You are not an admin of any workspace that can be linked.",
+  "managedByTitle": "Agencies managing this workspace",
+  "managedByText": "These agencies can switch into this workspace. Removing one ends their access immediately.",
+  "linkedOn": "linked {{date}}",
+  "unlink": "Remove agency",
+  "unlinked": "Agency access removed.",
+  "unlinkConfirm": {
+    "title": "Remove this agency?",
+    "message": "{{name}} will immediately lose access to this workspace."
+  },
+  "acceptTitle": "Agency invitation",
+  "acceptText": "{{name}} would like to manage one of your NexCRM workspaces. If you accept, their team can switch in to help manage it — every switch-in is logged, and you can revoke access at any time.",
+  "acceptPickWorkspace": "Workspace to link",
+  "acceptNotFound": "This invitation isn't open for your account — it may have been accepted, declined, or sent to a different email.",
+  "banner": {
+    "viewing": "Viewing {{child}} as an agency for {{parent}}",
+    "return": "Return to {{parent}}"
+  }
+}

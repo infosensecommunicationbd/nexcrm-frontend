@@ -1,0 +1,8 @@
+{
+  "installTitle": "Install NexCRM",
+  "installBody": "Add NexCRM to your home screen for quick access, just like an app.",
+  "installButton": "Install",
+  "iosInstruction": "To install NexCRM, tap the Share button, then choose \"Add to Home Screen\".",
+  "dismiss": "Not now",
+  "close": "Close"
+}

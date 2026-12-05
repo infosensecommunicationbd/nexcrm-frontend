@@ -1,0 +1,57 @@
+{
+  "title": "Agencia",
+  "subtitle": "Gestione todos los espacios de trabajo de sus clientes desde un solo lugar: vincule un cliente, entre para ayudar y vea todo el negocio de un vistazo.",
+  "enterpriseOnly": "Las cuentas múltiples de agencia son una función Enterprise. Si una agencia cliente le gestiona, sus invitaciones seguirán apareciendo abajo.",
+  "enableTitle": "Convierta este espacio en una agencia",
+  "enableText": "El modo agencia le permite invitar espacios de clientes, entrar en ellos con su permiso y consolidar sus pipelines aquí.",
+  "enableButton": "Activar modo agencia",
+  "enabled": "El modo agencia está activado.",
+  "stats": {
+    "workspaces": "Espacios de clientes",
+    "users": "Usuarios totales",
+    "pipeline": "Pipeline abierto",
+    "won": "Valor ganado"
+  },
+  "clientsTitle": "Espacios de clientes",
+  "noClients": "Aún no hay clientes vinculados: invite al primero abajo.",
+  "clientMeta": "{{users}} usuarios · {{deals}} negocios abiertos",
+  "pipelineOpen": "Pipeline abierto",
+  "won": "Ganado",
+  "enter": "Entrar al espacio",
+  "revoke": "Revocar",
+  "revoked": "Vínculo de agencia revocado.",
+  "revokeConfirm": {
+    "title": "¿Revocar este vínculo?",
+    "message": "Su equipo perderá inmediatamente el acceso a {{name}}."
+  },
+  "inviteTitle": "Invitar un espacio de cliente",
+  "inviteText": "Ingrese el correo de un administrador del espacio del cliente. Cuando acepte, su propietario y administradores podrán entrar. El cliente puede revocar el acceso en cualquier momento.",
+  "invitePlaceholder": "admin@empresa-del-cliente.com",
+  "inviteButton": "Enviar invitación",
+  "inviteSent": "Invitación enviada.",
+  "pending": "Pendiente",
+  "incomingTitle": "Invitaciones de agencia para usted",
+  "incomingText": "Una agencia quiere gestionar uno de sus espacios. Aceptar permite que su equipo entre para ayudar; puede retirarla en cualquier momento abajo.",
+  "accept": "Aceptar",
+  "decline": "Rechazar",
+  "accepted": "Espacio vinculado.",
+  "declined": "Invitación rechazada.",
+  "noLinkable": "No es administrador de ningún espacio que pueda vincularse.",
+  "managedByTitle": "Agencias que gestionan este espacio",
+  "managedByText": "Estas agencias pueden entrar en este espacio. Retirar una pone fin a su acceso de inmediato.",
+  "linkedOn": "vinculado el {{date}}",
+  "unlink": "Retirar agencia",
+  "unlinked": "Acceso de la agencia retirado.",
+  "unlinkConfirm": {
+    "title": "¿Retirar esta agencia?",
+    "message": "{{name}} perderá inmediatamente el acceso a este espacio."
+  },
+  "acceptTitle": "Invitación de agencia",
+  "acceptText": "{{name}} quiere gestionar uno de sus espacios de NexCRM. Si acepta, su equipo podrá entrar para ayudar a gestionarlo; cada entrada queda registrada y puede revocar el acceso en cualquier momento.",
+  "acceptPickWorkspace": "Espacio a vincular",
+  "acceptNotFound": "Esta invitación no está abierta para su cuenta: puede haber sido aceptada, rechazada o enviada a otro correo.",
+  "banner": {
+    "viewing": "Viendo {{child}} como agencia de {{parent}}",
+    "return": "Volver a {{parent}}"
+  }
+}

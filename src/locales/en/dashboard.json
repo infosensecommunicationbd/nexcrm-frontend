@@ -1,0 +1,224 @@
+{
+  "announcements": {
+    "empty": "No announcements yet",
+    "title": "Announcements"
+  },
+  "attendance": {
+    "actionFailed": "Action failed",
+    "checkIn": "Check In",
+    "checkOut": "Check Out",
+    "complete": "Complete",
+    "continue": "Continue",
+    "currentlyWorking": "Currently working",
+    "dayComplete": "Day complete",
+    "in": "In",
+    "markedLate": "Marked late",
+    "notCheckedIn": "Not checked in",
+    "onBreak": "On break",
+    "out": "Out",
+    "restDay": "Rest day",
+    "timeLeft": "{{time}} left",
+    "title": "My Attendance",
+    "unavailableMessage": "Your account isn't linked to an employee record.",
+    "unavailableTitle": "Attendance unavailable",
+    "workedToday": "Worked Today"
+  },
+  "chart": {
+    "new": "New",
+    "notEnoughData": "Not enough data",
+    "total": "Total: {{value}}"
+  },
+  "events": {
+    "empty": "No upcoming events",
+    "nextDays": "Next {{count}} days",
+    "title": "Upcoming Events"
+  },
+  "fallbacks": {
+    "system": "System",
+    "unassigned": "Unassigned",
+    "unknown": "Unknown"
+  },
+  "finance": {
+    "expenseRange": "Expense (Range)",
+    "expenseSubtitle": "Vendor payments over selected period",
+    "expenseTitle": "Expense",
+    "incomeRange": "Income (Range)",
+    "incomeSubtitle": "Client payments over selected period",
+    "incomeTitle": "Income",
+    "invoice": "Invoice",
+    "invoiceWithNumber": "Invoice {{number}}",
+    "net": "Net",
+    "newInvoices": "New Invoices",
+    "noRecentPayments": "No recent payments",
+    "outstanding": "Outstanding",
+    "overdue_one": "{{count}} overdue",
+    "overdue_other": "{{count}} overdue",
+    "recentPayments": "Recent Client Payments",
+    "overdue_zero": "{{count}} overdue",
+    "overdue_two": "{{count}} overdue",
+    "overdue_few": "{{count}} overdue",
+    "overdue_many": "{{count}} overdue"
+  },
+  "followUps": {
+    "empty": "No pending follow-ups",
+    "subtitle": "Next actions to take",
+    "title": "Pending Follow-ups"
+  },
+  "goals": {
+    "empty": "No active goals",
+    "subtitle": "Active OKRs",
+    "title": "Goals"
+  },
+  "header": {
+    "greeting": "Welcome back, {{name}}"
+  },
+  "holidays": {
+    "date": "Date",
+    "description": "Description",
+    "empty": "No upcoming holidays",
+    "modalFallbackTitle": "Holiday",
+    "next": "Next {{count}}",
+    "noDescription": "No description provided.",
+    "recurringAnnually": "Recurring annually",
+    "title": "Upcoming Holidays",
+    "yearly": "yearly"
+  },
+  "hr": {
+    "active": "Active",
+    "onLeaveToday": "On Leave Today",
+    "todayAttendance": "Today Attendance",
+    "totalEmployees": "Total Employees"
+  },
+  "kpis": {
+    "pendingTasks": "Pending Tasks",
+    "tasksDueToday_one": "{{count}} due today",
+    "tasksDueToday_other": "{{count}} due today",
+    "totalProjects": "Total Projects",
+    "tasksDueToday_zero": "{{count}} due today",
+    "tasksDueToday_two": "{{count}} due today",
+    "tasksDueToday_few": "{{count}} due today",
+    "tasksDueToday_many": "{{count}} due today"
+  },
+  "leave": {
+    "away_one": "{{count}} away",
+    "away_other": "{{count}} away",
+    "everyoneIn": "Everyone is in",
+    "noOneOnLeave": "No one on leave",
+    "noOneOnLeaveToday": "No one is on leave today",
+    "onLeaveTodayTitle": "On Leave Today",
+    "panelSubtitle": "Today & upcoming",
+    "panelTitle": "Leave",
+    "away_zero": "{{count}} away",
+    "away_two": "{{count}} away",
+    "away_few": "{{count}} away",
+    "away_many": "{{count}} away"
+  },
+  "loadingDashboard": "Loading dashboard...",
+  "meetings": {
+    "emptyPinned": "Pin a meeting link to keep it handy",
+    "emptyUpcoming": "No upcoming meetings",
+    "join": "Join",
+    "joinDescription": "Open this meeting's link in a new tab.",
+    "joinMeeting": "Join Meeting",
+    "meetingFallback": "Meeting",
+    "nextScheduled": "Next scheduled",
+    "pinDescription": "Keep this meeting link one click away on your dashboard.",
+    "pinMeeting": "Pin Meeting",
+    "pinnedSubtitle": "Your saved links",
+    "pinnedTitle": "Pinned",
+    "recurringLink": "Recurring link",
+    "unpinDescription": "Remove this meeting link from your pinned list.",
+    "unpinMeeting": "Unpin Meeting",
+    "upcomingShortTitle": "Upcoming",
+    "upcomingTitle": "Upcoming Meetings"
+  },
+  "pendingLeaves": {
+    "approve": "Approve",
+    "approveAnyway": "Approve Anyway",
+    "approveAnywayTitle": "Approve Anyway?",
+    "approveConfirmMessage": "Approve {{description}}?",
+    "approveConfirmTitle": "Approve Leave Request",
+    "approveFailed": "Failed to approve leave request",
+    "approveTooltipDescription": "Approve this leave request.",
+    "approveTooltipTitle": "Approve Leave",
+    "approvedToast": "Leave request approved",
+    "describeGeneric": "this {{type}} request ({{span}})",
+    "describeWithEmployee": "{{employee}}'s {{type}} request ({{span}})",
+    "empty": "No pending leave requests",
+    "leaveTypeFallback": "leave",
+    "pending": "Pending",
+    "reject": "Reject",
+    "rejectConfirmMessage": "Reject {{description}}?",
+    "rejectConfirmTitle": "Reject Leave Request",
+    "rejectFailed": "Failed to reject leave request",
+    "rejectTooltipDescription": "Reject this leave request.",
+    "rejectTooltipTitle": "Reject Leave",
+    "rejectedToast": "Leave request rejected",
+    "subtitle": "Awaiting approval",
+    "title": "Pending Leaves"
+  },
+  "pendingTasks": {
+    "empty": "No pending tasks",
+    "noDueDate": "No due date",
+    "subtitle": "Ordered by due date"
+  },
+  "quickActions": {
+    "addContact": "Add New Contact",
+    "addContactDescription": "Add a new contact to your CRM",
+    "addDeal": "Add New Deal",
+    "addDealDescription": "Start tracking a new deal",
+    "addLead": "Add New Lead",
+    "addLeadDescription": "Capture a new lead opportunity",
+    "addProject": "Add New Project",
+    "addProjectDescription": "Create a new project",
+    "addTicket": "Add New Ticket",
+    "addTicketDescription": "Open a support ticket",
+    "title": "Quick Actions"
+  },
+  "relative": {
+    "inDays": "in {{count}}d",
+    "today": "Today",
+    "tomorrow": "Tomorrow"
+  },
+  "reviews": {
+    "empty": "No open reviews",
+    "subtitle": "Open reviews",
+    "title": "Performance Reviews"
+  },
+  "sections": {
+    "goalsReviews": "Goals & Reviews"
+  },
+  "tabs": {
+    "finance": "Finance",
+    "hr": "HR",
+    "overview": "Overview"
+  },
+  "tickets": {
+    "allClear": "All clear",
+    "empty": "No open tickets",
+    "priorities": {
+      "high": "high",
+      "low": "low",
+      "medium": "medium",
+      "urgent": "urgent"
+    },
+    "title": "Open Tickets",
+    "unresolved_one": "{{count}} unresolved by priority",
+    "unresolved_other": "{{count}} unresolved by priority",
+    "unresolved_zero": "{{count}} unresolved by priority",
+    "unresolved_two": "{{count}} unresolved by priority",
+    "unresolved_few": "{{count}} unresolved by priority",
+    "unresolved_many": "{{count}} unresolved by priority"
+  },
+  "timelines": {
+    "noActivity": "No recent activity",
+    "noProjectActivity": "No recent project activity",
+    "onAProject": "{{type}} on a project",
+    "onProject": "{{type}} on {{project}}",
+    "projectActivitySubtitle": "Recent events across projects",
+    "projectActivityTitle": "Project Activity Timeline",
+    "userActivitySubtitle": "Your recent actions",
+    "userActivityTitle": "User Activity Timeline"
+  },
+  "title": "Dashboard"
+}

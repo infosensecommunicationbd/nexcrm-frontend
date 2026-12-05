@@ -1,0 +1,160 @@
+{
+  "action": {
+    "done": "Terminé.",
+    "failedToExecute": "Échec de l'exécution de l'action.",
+    "noFields": "Aucun champ proposé.",
+    "proposedAction": "Action proposée : {{label}}",
+    "record": "enregistrement",
+    "viewRecord": "Voir {{entity}}",
+    "working": "En cours…"
+  },
+  "assistant": {
+    "actionCancelled": "Action annulée.",
+    "clearConfirm": "Effacer",
+    "clearConversation": "Effacer la conversation",
+    "clearMessage": "Cela supprime toute la conversation de cet appareil. L'assistant repartira de zéro.",
+    "clearTitle": "Effacer la conversation",
+    "placeholder": "Posez-moi une question...",
+    "subtitle": "Assistant",
+    "title": "Assistant IA",
+    "unreachable": "Impossible de joindre le service d'IA.",
+    "welcome": "Posez-moi vos questions. Je peux vous aider avec vos contacts, vos affaires, vos tâches et bien plus."
+  },
+  "fields": {
+    "all_day": "Toute la journée",
+    "amount": "Montant",
+    "assigned_to": "ID de la personne assignée",
+    "attendees": "Participants",
+    "audience": "Audience",
+    "award_date": "Date de la distinction",
+    "award_name": "Nom de la distinction",
+    "category": "Catégorie",
+    "company_id": "ID de l'entreprise",
+    "company_name": "Entreprise",
+    "contact_id": "ID du contact",
+    "cost_amount": "Montant du coût",
+    "cost_date": "Date du coût",
+    "date": "Date",
+    "deal_id": "Affaire",
+    "department_id": "Service",
+    "description": "Description",
+    "designation_id": "Fonction",
+    "due_date": "Date d'échéance",
+    "duration_type": "Durée",
+    "email": "E-mail",
+    "employee_id": "Employé",
+    "end_date": "Date de fin",
+    "end_time": "Heure de fin",
+    "event_type": "Type d'événement",
+    "expires_at": "Expire",
+    "first_name": "Prénom",
+    "followable_id": "ID de l'enregistrement lié",
+    "followable_type": "Lié à",
+    "invoice_date": "Date de la facture",
+    "invoice_id": "Facture",
+    "invoice_number": "N° de facture",
+    "is_pinned": "Épinglé",
+    "is_recurring": "Récurrent",
+    "last_name": "Nom",
+    "leave_type": "Type de congé",
+    "location": "Lieu",
+    "manager_id": "ID du responsable",
+    "meeting_date": "Date de la réunion",
+    "meeting_url": "URL de la réunion",
+    "name": "Nom",
+    "notes": "Notes",
+    "parent_id": "ID parent",
+    "payment_date": "Date de paiement",
+    "payment_method": "Mode de paiement",
+    "payment_reference": "Référence",
+    "phone": "Téléphone",
+    "position": "Poste",
+    "priority": "Priorité",
+    "project_id": "ID du projet",
+    "publish_date": "Date de publication",
+    "reason": "Motif",
+    "role": "Rôle",
+    "scope": "Portée",
+    "severity": "Gravité",
+    "source": "Source",
+    "stage": "Étape",
+    "start_date": "Date de début",
+    "start_time": "Heure de début",
+    "status": "Statut",
+    "summary": "Résumé",
+    "title": "Titre",
+    "type": "Type",
+    "user_id": "ID utilisateur",
+    "vendor_name": "Fournisseur",
+    "vendor_po_number": "N° de bon de commande fournisseur",
+    "visibility_scope": "Visibilité"
+  },
+  "help": {
+    "canDoTitle": "Ce que l'assistant peut faire",
+    "gettingStarted": "Pour commencer",
+    "intro": "L'assistant IA est actif dans tout NexCRM. Ouvrez-le depuis n'importe quelle page pour discuter, obtenir des analyses ou rédiger des enregistrements.",
+    "openAssistant": "Ouvrir l'assistant",
+    "pageTitle": "Aide IA",
+    "steps": [
+      {
+        "description": "Ouvrez le panneau d'IA ci-dessous, ou cliquez sur le bouton Assistant dans la barre supérieure depuis n'importe où dans l'application.",
+        "title": "Ouvrir l'assistant"
+      },
+      {
+        "description": "Posez des questions sur vos données CRM ou décrivez un enregistrement à créer — l'assistant propose une action que vous confirmez avant tout enregistrement.",
+        "title": "Demander ou ordonner"
+      },
+      {
+        "description": "Sur la plupart des pages de détail (contacts, affaires, projets, tickets et plus), utilisez le bouton Résumer avec l'IA pour obtenir un aperçu instantané dans le panneau.",
+        "title": "Résumer n'importe quel enregistrement"
+      }
+    ],
+    "tools": [
+      {
+        "description": "Générez des e-mails professionnels, des propositions et des messages de suivi.",
+        "title": "Assistant de rédaction IA"
+      },
+      {
+        "description": "Obtenez des analyses intelligentes sur vos contacts, prospects et affaires.",
+        "title": "Assistant CRM IA"
+      },
+      {
+        "description": "Rédigez des réponses rapides et précises aux tickets d'assistance.",
+        "title": "Aide aux réponses d'assistance IA"
+      },
+      {
+        "description": "Générez des résumés d'affaires et des rapports d'analyse du pipeline.",
+        "title": "Aide aux résumés de ventes IA"
+      }
+    ],
+    "tryIt": "Essayer"
+  },
+  "summarize": {
+    "button": "Résumer",
+    "withAi": "Résumer avec l'IA"
+  },
+  "tools": {
+    "add_project_member": "Ajouter un membre au projet",
+    "create_announcement": "Publier une annonce",
+    "create_client": "Créer un client",
+    "create_client_payment": "Enregistrer un paiement client",
+    "create_company": "Créer une entreprise",
+    "create_contact": "Créer un contact",
+    "create_deal": "Créer une affaire",
+    "create_department": "Créer un service",
+    "create_designation": "Créer une fonction",
+    "create_employee": "Créer un employé",
+    "create_event": "Créer un événement",
+    "create_follow_up": "Ajouter un suivi",
+    "create_goal": "Créer un objectif",
+    "create_holiday": "Créer un jour férié",
+    "create_invoice": "Créer une facture",
+    "create_lead": "Créer un prospect",
+    "create_leave_request": "Envoyer une demande de congé",
+    "create_meeting": "Planifier une réunion",
+    "create_project": "Créer un projet",
+    "create_task": "Créer une tâche",
+    "create_ticket": "Créer un ticket",
+    "create_vendor_cost": "Enregistrer un coût fournisseur"
+  }
+}

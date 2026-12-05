@@ -1,0 +1,224 @@
+{
+  "announcements": {
+    "empty": "暂无公告",
+    "title": "公告"
+  },
+  "attendance": {
+    "actionFailed": "操作失败",
+    "checkIn": "签到",
+    "checkOut": "签退",
+    "complete": "已完成",
+    "continue": "继续",
+    "currentlyWorking": "正在工作中",
+    "dayComplete": "今日已完成",
+    "in": "签到",
+    "markedLate": "已标记迟到",
+    "notCheckedIn": "未签到",
+    "onBreak": "休息中",
+    "out": "签退",
+    "restDay": "休息日",
+    "timeLeft": "剩余 {{time}}",
+    "title": "我的考勤",
+    "unavailableMessage": "您的账户未关联员工记录。",
+    "unavailableTitle": "考勤不可用",
+    "workedToday": "今日已工作"
+  },
+  "chart": {
+    "new": "新增",
+    "notEnoughData": "数据不足",
+    "total": "总计：{{value}}"
+  },
+  "events": {
+    "empty": "暂无即将举行的活动",
+    "nextDays": "未来 {{count}} 天",
+    "title": "即将举行的活动"
+  },
+  "fallbacks": {
+    "system": "系统",
+    "unassigned": "未分配",
+    "unknown": "未知"
+  },
+  "finance": {
+    "expenseRange": "支出（范围）",
+    "expenseSubtitle": "所选期间的供应商付款",
+    "expenseTitle": "支出",
+    "incomeRange": "收入（范围）",
+    "incomeSubtitle": "所选期间的客户付款",
+    "incomeTitle": "收入",
+    "invoice": "发票",
+    "invoiceWithNumber": "发票 {{number}}",
+    "net": "净额",
+    "newInvoices": "新发票",
+    "noRecentPayments": "暂无近期付款",
+    "outstanding": "未结清",
+    "overdue_one": "{{count}} 项逾期",
+    "overdue_other": "{{count}} 项逾期",
+    "recentPayments": "近期客户付款",
+    "overdue_zero": "{{count}} 项逾期",
+    "overdue_two": "{{count}} 项逾期",
+    "overdue_few": "{{count}} 项逾期",
+    "overdue_many": "{{count}} 项逾期"
+  },
+  "followUps": {
+    "empty": "暂无待处理的跟进",
+    "subtitle": "下一步要采取的行动",
+    "title": "待处理的跟进"
+  },
+  "goals": {
+    "empty": "暂无进行中的目标",
+    "subtitle": "进行中的 OKR",
+    "title": "目标"
+  },
+  "header": {
+    "greeting": "欢迎回来，{{name}}"
+  },
+  "holidays": {
+    "date": "日期",
+    "description": "描述",
+    "empty": "暂无即将到来的节假日",
+    "modalFallbackTitle": "节假日",
+    "next": "接下来 {{count}} 个",
+    "noDescription": "未提供描述。",
+    "recurringAnnually": "每年重复",
+    "title": "即将到来的节假日",
+    "yearly": "每年"
+  },
+  "hr": {
+    "active": "在职",
+    "onLeaveToday": "今日休假",
+    "todayAttendance": "今日考勤",
+    "totalEmployees": "员工总数"
+  },
+  "kpis": {
+    "pendingTasks": "待处理任务",
+    "tasksDueToday_one": "{{count}} 项今日到期",
+    "tasksDueToday_other": "{{count}} 项今日到期",
+    "totalProjects": "项目总数",
+    "tasksDueToday_zero": "{{count}} 项今日到期",
+    "tasksDueToday_two": "{{count}} 项今日到期",
+    "tasksDueToday_few": "{{count}} 项今日到期",
+    "tasksDueToday_many": "{{count}} 项今日到期"
+  },
+  "leave": {
+    "away_one": "{{count}} 人不在",
+    "away_other": "{{count}} 人不在",
+    "everyoneIn": "所有人都在",
+    "noOneOnLeave": "无人休假",
+    "noOneOnLeaveToday": "今日无人休假",
+    "onLeaveTodayTitle": "今日休假",
+    "panelSubtitle": "今日及即将到来",
+    "panelTitle": "休假",
+    "away_zero": "{{count}} 人不在",
+    "away_two": "{{count}} 人不在",
+    "away_few": "{{count}} 人不在",
+    "away_many": "{{count}} 人不在"
+  },
+  "loadingDashboard": "正在加载仪表板...",
+  "meetings": {
+    "emptyPinned": "固定一个会议链接以便随时使用",
+    "emptyUpcoming": "暂无即将举行的会议",
+    "join": "加入",
+    "joinDescription": "在新标签页中打开此会议的链接。",
+    "joinMeeting": "加入会议",
+    "meetingFallback": "会议",
+    "nextScheduled": "下一次已安排",
+    "pinDescription": "将此会议链接固定在仪表板上，一键即可访问。",
+    "pinMeeting": "固定会议",
+    "pinnedSubtitle": "您保存的链接",
+    "pinnedTitle": "已固定",
+    "recurringLink": "重复链接",
+    "unpinDescription": "从固定列表中移除此会议链接。",
+    "unpinMeeting": "取消固定会议",
+    "upcomingShortTitle": "即将举行",
+    "upcomingTitle": "即将举行的会议"
+  },
+  "pendingLeaves": {
+    "approve": "批准",
+    "approveAnyway": "仍然批准",
+    "approveAnywayTitle": "仍然批准？",
+    "approveConfirmMessage": "批准 {{description}}？",
+    "approveConfirmTitle": "批准休假申请",
+    "approveFailed": "批准休假申请失败",
+    "approveTooltipDescription": "批准此休假申请。",
+    "approveTooltipTitle": "批准休假",
+    "approvedToast": "休假申请已批准",
+    "describeGeneric": "此 {{type}} 申请（{{span}}）",
+    "describeWithEmployee": "{{employee}} 的 {{type}} 申请（{{span}}）",
+    "empty": "暂无待批准的休假申请",
+    "leaveTypeFallback": "休假",
+    "pending": "待处理",
+    "reject": "拒绝",
+    "rejectConfirmMessage": "拒绝 {{description}}？",
+    "rejectConfirmTitle": "拒绝休假申请",
+    "rejectFailed": "拒绝休假申请失败",
+    "rejectTooltipDescription": "拒绝此休假申请。",
+    "rejectTooltipTitle": "拒绝休假",
+    "rejectedToast": "休假申请已拒绝",
+    "subtitle": "等待批准",
+    "title": "待批准的休假"
+  },
+  "pendingTasks": {
+    "empty": "暂无待处理任务",
+    "noDueDate": "无截止日期",
+    "subtitle": "按截止日期排序"
+  },
+  "quickActions": {
+    "addContact": "添加新联系人",
+    "addContactDescription": "向您的 CRM 添加新联系人",
+    "addDeal": "添加新交易",
+    "addDealDescription": "开始跟踪一笔新交易",
+    "addLead": "添加新潜在客户",
+    "addLeadDescription": "捕获新的潜在客户机会",
+    "addProject": "添加新项目",
+    "addProjectDescription": "创建一个新项目",
+    "addTicket": "添加新工单",
+    "addTicketDescription": "打开一张支持工单",
+    "title": "快捷操作"
+  },
+  "relative": {
+    "inDays": "{{count}} 天后",
+    "today": "今天",
+    "tomorrow": "明天"
+  },
+  "reviews": {
+    "empty": "暂无未关闭的评审",
+    "subtitle": "未关闭的评审",
+    "title": "绩效评审"
+  },
+  "sections": {
+    "goalsReviews": "目标与评审"
+  },
+  "tabs": {
+    "finance": "财务",
+    "hr": "HR",
+    "overview": "概览"
+  },
+  "tickets": {
+    "allClear": "一切正常",
+    "empty": "暂无未关闭的工单",
+    "priorities": {
+      "high": "高",
+      "low": "低",
+      "medium": "中",
+      "urgent": "紧急"
+    },
+    "title": "未关闭的工单",
+    "unresolved_one": "按优先级 {{count}} 项未解决",
+    "unresolved_other": "按优先级 {{count}} 项未解决",
+    "unresolved_zero": "按优先级 {{count}} 项未解决",
+    "unresolved_two": "按优先级 {{count}} 项未解决",
+    "unresolved_few": "按优先级 {{count}} 项未解决",
+    "unresolved_many": "按优先级 {{count}} 项未解决"
+  },
+  "timelines": {
+    "noActivity": "暂无近期活动",
+    "noProjectActivity": "暂无近期项目活动",
+    "onAProject": "项目上的 {{type}}",
+    "onProject": "{{project}} 上的 {{type}}",
+    "projectActivitySubtitle": "各项目的近期事件",
+    "projectActivityTitle": "项目活动时间线",
+    "userActivitySubtitle": "您的近期操作",
+    "userActivityTitle": "用户活动时间线"
+  },
+  "title": "仪表板"
+}

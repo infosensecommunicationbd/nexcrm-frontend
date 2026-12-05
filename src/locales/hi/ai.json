@@ -1,0 +1,160 @@
+{
+  "action": {
+    "done": "हो गया।",
+    "failedToExecute": "कार्रवाई निष्पादित करने में विफल।",
+    "noFields": "कोई फ़ील्ड प्रस्तावित नहीं है।",
+    "proposedAction": "प्रस्तावित कार्रवाई: {{label}}",
+    "record": "रिकॉर्ड",
+    "viewRecord": "{{entity}} देखें",
+    "working": "कार्य प्रगति पर है…"
+  },
+  "assistant": {
+    "actionCancelled": "कार्रवाई रद्द की गई।",
+    "clearConfirm": "साफ़ करें",
+    "clearConversation": "बातचीत साफ़ करें",
+    "clearMessage": "इससे इस डिवाइस से पूरी चैट हट जाएगी। सहायक नए सिरे से शुरू होगा।",
+    "clearTitle": "बातचीत साफ़ करें",
+    "placeholder": "मुझसे कुछ भी पूछें...",
+    "subtitle": "सहायक",
+    "title": "AI सहायक",
+    "unreachable": "AI सेवा तक नहीं पहुँचा जा सका।",
+    "welcome": "मुझसे कुछ भी पूछें। मैं आपके संपर्कों, सौदों, कार्यों आदि में मदद कर सकता हूँ।"
+  },
+  "fields": {
+    "all_day": "पूरे दिन",
+    "amount": "राशि",
+    "assigned_to": "सौंपी गई व्यक्ति ID",
+    "attendees": "प्रतिभागी",
+    "audience": "दर्शक",
+    "award_date": "पुरस्कार तिथि",
+    "award_name": "पुरस्कार का नाम",
+    "category": "श्रेणी",
+    "company_id": "कंपनी ID",
+    "company_name": "कंपनी",
+    "contact_id": "संपर्क ID",
+    "cost_amount": "लागत राशि",
+    "cost_date": "लागत तिथि",
+    "date": "तिथि",
+    "deal_id": "सौदा",
+    "department_id": "विभाग",
+    "description": "विवरण",
+    "designation_id": "पदनाम",
+    "due_date": "नियत तिथि",
+    "duration_type": "अवधि",
+    "email": "ईमेल",
+    "employee_id": "कर्मचारी",
+    "end_date": "समाप्ति तिथि",
+    "end_time": "समाप्ति समय",
+    "event_type": "इवेंट प्रकार",
+    "expires_at": "समाप्ति",
+    "first_name": "पहला नाम",
+    "followable_id": "लिंक किया गया रिकॉर्ड ID",
+    "followable_type": "इससे लिंक",
+    "invoice_date": "चालान तिथि",
+    "invoice_id": "चालान",
+    "invoice_number": "चालान #",
+    "is_pinned": "पिन किया गया",
+    "is_recurring": "आवर्ती",
+    "last_name": "अंतिम नाम",
+    "leave_type": "छुट्टी का प्रकार",
+    "location": "स्थान",
+    "manager_id": "प्रबंधक ID",
+    "meeting_date": "बैठक तिथि",
+    "meeting_url": "बैठक URL",
+    "name": "नाम",
+    "notes": "टिप्पणियाँ",
+    "parent_id": "मूल ID",
+    "payment_date": "भुगतान तिथि",
+    "payment_method": "भुगतान विधि",
+    "payment_reference": "संदर्भ",
+    "phone": "फ़ोन",
+    "position": "पद",
+    "priority": "प्राथमिकता",
+    "project_id": "प्रोजेक्ट ID",
+    "publish_date": "प्रकाशन तिथि",
+    "reason": "कारण",
+    "role": "भूमिका",
+    "scope": "दायरा",
+    "severity": "गंभीरता",
+    "source": "स्रोत",
+    "stage": "चरण",
+    "start_date": "प्रारंभ तिथि",
+    "start_time": "प्रारंभ समय",
+    "status": "स्थिति",
+    "summary": "सारांश",
+    "title": "शीर्षक",
+    "type": "प्रकार",
+    "user_id": "उपयोगकर्ता ID",
+    "vendor_name": "विक्रेता",
+    "vendor_po_number": "विक्रेता PO#",
+    "visibility_scope": "दृश्यता"
+  },
+  "help": {
+    "canDoTitle": "सहायक क्या कर सकता है",
+    "gettingStarted": "शुरुआत करें",
+    "intro": "AI सहायक पूरे NexCRM में लाइव है। चैट करने, अंतर्दृष्टि पाने या रिकॉर्ड तैयार करने के लिए इसे किसी भी पेज से खोलें।",
+    "openAssistant": "सहायक खोलें",
+    "pageTitle": "AI सहायता",
+    "steps": [
+      {
+        "description": "नीचे AI पैनल खोलें, या ऐप में कहीं से भी शीर्ष बार में सहायक बटन पर क्लिक करें।",
+        "title": "सहायक खोलें"
+      },
+      {
+        "description": "अपने CRM डेटा के बारे में प्रश्न पूछें, या बनाने के लिए रिकॉर्ड का वर्णन करें — सहायक एक कार्रवाई प्रस्तावित करता है जिसे आप कुछ भी सहेजे जाने से पहले पुष्ट करते हैं।",
+        "title": "पूछें या निर्देश दें"
+      },
+      {
+        "description": "अधिकांश रिकॉर्ड विवरण पेजों (संपर्क, सौदे, प्रोजेक्ट, टिकट आदि) पर, पैनल में तुरंत अवलोकन पाने के लिए AI से सारांश बटन का उपयोग करें।",
+        "title": "किसी भी रिकॉर्ड का सारांश बनाएँ"
+      }
+    ],
+    "tools": [
+      {
+        "description": "पेशेवर ईमेल, प्रस्ताव और अनुवर्ती संदेश बनाएँ।",
+        "title": "AI लेखन सहायक"
+      },
+      {
+        "description": "अपने संपर्कों, लीड और सौदों के बारे में बुद्धिमान अंतर्दृष्टि प्राप्त करें।",
+        "title": "AI CRM सहायक"
+      },
+      {
+        "description": "सहायता टिकटों के लिए त्वरित और सटीक उत्तर तैयार करें।",
+        "title": "AI सहायता उत्तर सहायक"
+      },
+      {
+        "description": "सौदा सारांश और पाइपलाइन विश्लेषण रिपोर्ट बनाएँ।",
+        "title": "AI बिक्री सारांश सहायक"
+      }
+    ],
+    "tryIt": "आज़माएँ"
+  },
+  "summarize": {
+    "button": "सारांश बनाएँ",
+    "withAi": "AI से सारांश बनाएँ"
+  },
+  "tools": {
+    "add_project_member": "प्रोजेक्ट सदस्य जोड़ें",
+    "create_announcement": "घोषणा पोस्ट करें",
+    "create_client": "क्लाइंट बनाएँ",
+    "create_client_payment": "क्लाइंट भुगतान दर्ज करें",
+    "create_company": "कंपनी बनाएँ",
+    "create_contact": "संपर्क बनाएँ",
+    "create_deal": "सौदा बनाएँ",
+    "create_department": "विभाग बनाएँ",
+    "create_designation": "पदनाम बनाएँ",
+    "create_employee": "कर्मचारी बनाएँ",
+    "create_event": "इवेंट बनाएँ",
+    "create_follow_up": "फ़ॉलो-अप जोड़ें",
+    "create_goal": "लक्ष्य बनाएँ",
+    "create_holiday": "अवकाश बनाएँ",
+    "create_invoice": "चालान बनाएँ",
+    "create_lead": "लीड बनाएँ",
+    "create_leave_request": "छुट्टी का अनुरोध सबमिट करें",
+    "create_meeting": "बैठक शेड्यूल करें",
+    "create_project": "प्रोजेक्ट बनाएँ",
+    "create_task": "कार्य बनाएँ",
+    "create_ticket": "टिकट बनाएँ",
+    "create_vendor_cost": "विक्रेता लागत दर्ज करें"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "board": {
+    "addTask": "Añadir tarea",
+    "collapseColumn": "Contraer columna",
+    "columnOptions": "Opciones de columna",
+    "deleteSectionMessage": "¿Eliminar la sección «{{name}}»? Las tareas que contiene pasarán a «Sin sección».",
+    "dropHere": "Suelte los registros aquí",
+    "noSection": "Sin sección",
+    "noTasksYet": "Aún no hay tareas",
+    "selectCard": "Seleccionar tarjeta"
+  },
+  "calendar": {
+    "month": "Mes",
+    "next": "Siguiente",
+    "prev": "Anterior",
+    "selectMonth": "Seleccionar mes",
+    "selectYear": "Seleccionar año",
+    "today": "Hoy",
+    "week": "Semana"
+  },
+  "cards": {
+    "assignedAgent": "Agente asignado",
+    "closeDate": "Fecha de cierre",
+    "closePreview": "Cerrar vista previa",
+    "dealValue": "Valor del trato",
+    "editContact": "Editar contacto",
+    "editDeal": "Editar trato",
+    "feature": "Función",
+    "linkedDeal": "Trato vinculado",
+    "noNotes": "No hay notas disponibles.",
+    "notesPreview": "Vista previa de notas",
+    "openFullRecord": "Abrir registro completo",
+    "pipeline": "Pipeline",
+    "previewDeal": "Vista previa del trato",
+    "sendEmail": "Enviar correo",
+    "summarizeWithAi": "Resumir con IA",
+    "totalValue": "Valor total",
+    "untitledTask": "Tarea sin título",
+    "weightedAmount": "Importe ponderado"
+  },
+  "gantt": {
+    "balanced": "Equilibrado",
+    "clickRemoveDependency": "Haga clic para eliminar la dependencia",
+    "colorBy": "Color por",
+    "colorByPriority": "Color por prioridad",
+    "colorByStatus": "Color por estado",
+    "criticalPath": "Ruta crítica",
+    "criticalPathHint": "Resaltar la ruta crítica (cadena sin holgura)",
+    "dependencies": "Dependencias",
+    "dependenciesHint": "Mostrar u ocultar las flechas de dependencia",
+    "dragLinkHint": "Arrastre sobre otra tarea para vincularla (esta termina → esa empieza)",
+    "emptyDescription": "Añada tareas con fechas de inicio y vencimiento para verlas en la cronología.",
+    "exportFailed": "No se pudo exportar la cronología. Inténtelo de nuevo.",
+    "groupBy": "Agrupar por",
+    "groupByAssignee": "Agrupar por asignado",
+    "groupByAssigneeHint": "Agrupar la cronología por asignado",
+    "groupByProject": "Agrupar por proyecto",
+    "groupBySection": "Agrupar por sección",
+    "noGrouping": "Sin agrupación",
+    "noScheduledTasks": "Aún no hay tareas.",
+    "pdfDocument": "Documento PDF",
+    "pngImage": "Imagen PNG",
+    "workloadEmpty": "No hay tareas programadas para medir la carga de trabajo."
+  },
+  "list": {
+    "addSection": "Añadir sección",
+    "addTask": "Añadir tarea",
+    "clearDate": "Borrar fecha",
+    "nextPeriod": "Periodo siguiente",
+    "nothingHere": "Aún no hay nada aquí.",
+    "previousPeriod": "Periodo anterior",
+    "sectionName": "Nombre de la sección",
+    "sectionOptions": "Opciones de sección",
+    "taskActions": "Acciones de la tarea"
+  },
+  "names": {
+    "board": "Tablero",
+    "calendar": "Calendario",
+    "gantt": "Gantt",
+    "list": "Lista",
+    "report": "Informe",
+    "table": "Tabla"
+  },
+  "quickAdd": {
+    "addTask": "Añadir tarea",
+    "taskTitle": "Título de la tarea"
+  },
+  "report": {
+    "adjustFilters": "Ajuste la búsqueda o los filtros actuales para completar esta vista.",
+    "count": "Cantidad",
+    "largestSegment": "Segmento mayor",
+    "noRecords": "Ningún registro coincide con este informe.",
+    "ofTotal": "% del total",
+    "pageOf": "Página {{page}} de {{total}}",
+    "stage": "Etapa",
+    "summarized": "Datos resumidos",
+    "totalRecords": "Total de registros",
+    "unsummarized": "Conjunto de datos sin resumir"
+  },
+  "settings": {
+    "moreActions": "Más acciones",
+    "title": "Ajustes de vista"
+  },
+  "table": {
+    "totalAmount": "Importe total",
+    "weightedAmount": "Importe ponderado"
+  }
+}

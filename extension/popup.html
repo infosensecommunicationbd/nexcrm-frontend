@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexCRM Vault</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+
+  <!-- ============ LOGIN SCREEN ============ -->
+  <section id="login-screen">
+    <div class="auth-brand">
+      <img src="assets/nexcrm-logo.png" alt="NexCRM" />
+      <p class="auth-tagline">Customer Relationship Management</p>
+    </div>
+    <div class="auth-card">
+      <h1>Connect Your Account</h1>
+      <p class="login-sub">Sign in with your NexCRM account to access your vault.</p>
+
+      <div id="login-msg" class="msg hidden"></div>
+
+    <form id="login-form">
+      <div class="field">
+        <label for="login-email">Email</label>
+        <input class="input" type="email" id="login-email" autocomplete="username" required />
+      </div>
+      <div class="field">
+        <label for="login-password">Password</label>
+        <div class="input-with-btn">
+          <input class="input" type="password" id="login-password" autocomplete="current-password" required />
+          <button class="btn btn-secondary btn-icon" type="button" id="login-reveal" aria-label="Show password"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" id="login-submit">Connect Account</button>
+    </form>
+
+      <p class="login-foot">
+        No account yet? <a href="https://nexcrm.net" target="_blank" rel="noopener">Visit nexcrm.net</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ TWO-FACTOR CHALLENGE ============ -->
+  <section id="twofa-screen" class="hidden">
+    <div class="auth-card">
+    <div class="twofa-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M9 12.75 11.25 15 15 9.75m-3-7.04A11.96 11.96 0 0 1 3.6 6 12 12 0 0 0 3 9.75c0 5.59 3.82 10.29 9 11.62 5.18-1.33 9-6.03 9-11.62 0-1.31-.21-2.57-.6-3.75h-.15c-3.2 0-6.1-1.25-8.25-3.29Z"/></svg>
+    </div>
+    <h1>Two-factor authentication</h1>
+    <p class="login-sub" id="twofa-sub">Open your authenticator app and enter the 6-digit code.</p>
+
+    <div id="twofa-msg" class="msg hidden"></div>
+
+    <form id="twofa-form">
+      <div id="twofa-otp" class="otp-row" role="group" aria-label="Verification code"></div>
+
+      <div id="twofa-backup-field" class="field hidden">
+        <label for="twofa-backup">Backup code</label>
+        <input class="input" id="twofa-backup" type="text" inputmode="text" autocomplete="one-time-code" placeholder="XXXXX-XXXXX" maxlength="20" />
+      </div>
+
+      <p id="twofa-resend-row" class="twofa-resend hidden">
+        Didn't get it? <button type="button" id="twofa-resend" class="linkbtn">Resend code</button>
+      </p>
+
+      <label class="twofa-trust" id="twofa-trust-row">
+        <input type="checkbox" id="twofa-remember" />
+        <span>Trust this device for 30 days</span>
+      </label>
+
+      <button class="btn btn-primary btn-block" type="submit" id="twofa-submit">Verify and continue</button>
+    </form>
+
+    <div class="twofa-links" id="twofa-links">
+      <button type="button" id="twofa-another" class="linkbtn">Try another way</button>
+      <div class="twofa-back-wrap">
+        <button type="button" id="twofa-back" class="linkbtn linkbtn-muted">Back to sign in</button>
+      </div>
+    </div>
+
+    <div id="twofa-chooser" class="twofa-chooser hidden">
+      <h2>Try another way</h2>
+      <p class="login-sub">Choose how you'd like to verify it's you.</p>
+      <button type="button" class="chooser-row" data-method="totp">
+        <span class="chooser-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></span>
+        <span class="chooser-tx"><span class="chooser-t">Authenticator app</span><span class="chooser-d">Enter the code from your authenticator app.</span></span>
+      </button>
+      <button type="button" class="chooser-row" data-method="backup">
+        <span class="chooser-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><path d="M6 4h12v16l-6-4-6 4z"/></svg></span>
+        <span class="chooser-tx"><span class="chooser-t">Backup code</span><span class="chooser-d">Use one of your saved one-time codes.</span></span>
+      </button>
+      <button type="button" class="chooser-row" data-method="email">
+        <span class="chooser-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="18" height="18"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+        <span class="chooser-tx"><span class="chooser-t">Email a code</span><span class="chooser-d">Get a one-time code at your email.</span></span>
+      </button>
+      <button type="button" id="twofa-chooser-back" class="linkbtn linkbtn-muted twofa-chooser-back">Back</button>
+    </div>
+    </div>
+  </section>
+
+  <!-- ============ APP SHELL ============ -->
+  <section id="app" class="hidden">
+    <div class="topbar">
+      <div class="title">
+        <img src="icons/icon-48.png" alt="" />
+        <span>NexCRM Vault</span>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-new" title="New Login" aria-label="New Login">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 5v14M5 12h14"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="panels">
+
+      <!-- ---- VAULT ---- -->
+      <div id="view-vault" class="panel-view">
+        <div class="search-wrap">
+          <input type="text" id="search" placeholder="Search vault" autocomplete="off" />
+        </div>
+
+        <!-- Folder filter. Hidden entirely when the org has no vault folders. -->
+        <div class="folder-wrap hidden" id="folder-wrap">
+          <select id="folder-filter" class="folder-select" aria-label="Filter by folder">
+            <option value="">All folders</option>
+            <option value="none">Unfiled</option>
+          </select>
+        </div>
+
+        <div id="suggestions-block" class="hidden">
+          <div class="section-label">Autofill Suggestions <span class="section-count" id="suggestions-count">0</span></div>
+          <ul class="item-list" id="suggestions-list"></ul>
+        </div>
+
+        <div class="section-label">All Items <span class="section-count" id="items-count"></span></div>
+        <div id="vault-loading" class="spinner"></div>
+        <ul class="item-list" id="items-list"></ul>
+        <div id="vault-empty" class="empty hidden">No logins saved yet. Sign in on a website and we'll offer to save it here.</div>
+        <div id="vault-error" class="empty hidden">
+          <div>Couldn't load your vault.</div>
+          <button class="btn btn-secondary" id="vault-retry" style="margin-top:10px;">Retry</button>
+        </div>
+      </div>
+
+      <!-- ---- DETAIL / EDIT ---- -->
+      <div id="view-detail" class="panel-view hidden">
+        <div class="panel">
+          <div class="detail-head">
+            <button class="icon-btn" id="detail-back" style="background:var(--bg);color:var(--navy)" aria-label="Back">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+            </button>
+            <span class="detail-title" id="detail-title">Login</span>
+          </div>
+
+          <div id="detail-msg" class="msg hidden"></div>
+
+          <div class="form-section">
+            <div class="section-head">Credentials</div>
+            <div class="field">
+              <label for="detail-name">Name</label>
+              <input class="input" id="detail-name" type="text" placeholder="e.g. Google" />
+            </div>
+            <div class="field hidden" id="detail-folder-field">
+              <label for="detail-folder">Folder</label>
+              <select id="detail-folder" class="input">
+                <option value="">No folder (Unfiled)</option>
+              </select>
+              <p class="field-hint">Everyone who can see the folder can see this login.</p>
+            </div>
+            <div class="field">
+              <label for="detail-username">Username</label>
+              <div class="input-with-btn">
+                <input class="input" id="detail-username" type="text" autocomplete="off" />
+                <button class="btn btn-secondary" id="detail-copy-user" title="Copy">Copy</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="detail-url">Website</label>
+              <div class="input-with-btn">
+                <input class="input" id="detail-url" type="text" placeholder="https://" autocomplete="off" />
+                <button class="btn btn-secondary" type="button" id="detail-open" title="Open website">Open</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="detail-password">Password</label>
+              <div class="input-with-btn">
+                <input class="input" id="detail-password" type="password" autocomplete="off" placeholder="••••••••" />
+                <button class="btn btn-secondary" id="detail-reveal" title="Reveal">Show</button>
+                <button class="btn btn-secondary" id="detail-copy-pass" title="Copy">Copy</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="detail-notes">Notes</label>
+              <textarea class="input" id="detail-notes" rows="2" autocomplete="off" placeholder="Recovery codes, seats, etc."></textarea>
+              <p class="field-hint">Encrypted at rest, shown via Reveal. 2FA backup codes have their own field in the web app.</p>
+            </div>
+          </div>
+
+          <!-- ---- Authenticator (2FA) ---- -->
+          <div class="form-section">
+            <div class="section-head">Two-factor (2FA)</div>
+            <div class="field totp-field">
+            <div id="detail-totp-block" class="totp-block">
+              <div class="totp-display">
+                <span class="totp-code" id="detail-totp-code">— — —</span>
+                <span class="totp-remaining" id="detail-totp-remaining"></span>
+                <div class="totp-display-actions">
+                  <button class="btn btn-secondary" id="detail-totp-show" title="Show 2FA code">Show</button>
+                  <button class="btn btn-secondary" id="detail-totp-copy" title="Copy 2FA code">Copy</button>
+                  <button class="btn btn-secondary" id="detail-totp-qr" title="View QR code">View QR</button>
+                </div>
+              </div>
+              <button class="btn btn-ghost totp-add-toggle" id="detail-totp-add" title="Add or replace 2FA">+ Add / Replace 2FA</button>
+              <div id="detail-totp-input" class="totp-input hidden">
+                <input class="input" id="detail-totp-uri" type="text" autocomplete="off" placeholder="otpauth://… or secret key" />
+                <div class="totp-input-actions">
+                  <button class="btn btn-secondary" id="detail-totp-scan" title="Scan a QR code on the current page">Scan Page</button>
+                  <button class="btn btn-secondary" id="detail-totp-upload" title="Upload a QR image">Upload Image</button>
+                  <button class="btn btn-primary" id="detail-totp-set" title="Use this 2FA secret">Use</button>
+                  <input type="file" accept="image/*" id="detail-totp-file" class="hidden" />
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <button class="btn btn-primary btn-block" id="detail-save">Save</button>
+            <button class="btn btn-secondary" id="detail-autofill" title="Autofill this login on the current tab">Autofill</button>
+          </div>
+          <button class="btn btn-danger btn-block hidden" id="detail-delete" style="margin-top:8px;">Delete</button>
+        </div>
+      </div>
+
+      <!-- ---- GENERATOR ---- -->
+      <div id="view-generator" class="panel-view hidden">
+        <div class="panel">
+          <div class="gen-output">
+            <code id="gen-value">—</code>
+            <button class="row-action" id="gen-regen" title="Regenerate">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5 19A9 9 0 0119 5"/></svg>
+            </button>
+            <button class="row-action" id="gen-copy" title="Copy">
+              <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            </button>
+          </div>
+
+          <div class="strength"><div id="gen-strength" class="strength-fill"></div></div>
+          <div class="gen-strength-label" id="gen-strength-label"></div>
+
+          <div class="gen-row">
+            <label for="gen-length">Length</label>
+            <div style="display:flex; align-items:center; gap:10px;">
+              <input type="range" id="gen-length" min="8" max="64" value="16" />
+              <span class="gen-len-val" id="gen-length-val">16</span>
+            </div>
+          </div>
+
+          <div class="gen-checks">
+            <label class="gen-check"><input type="checkbox" id="gen-upper" checked /> A–Z</label>
+            <label class="gen-check"><input type="checkbox" id="gen-lower" checked /> a–z</label>
+            <label class="gen-check"><input type="checkbox" id="gen-digits" checked /> 0–9</label>
+            <label class="gen-check"><input type="checkbox" id="gen-symbols" /> !@#$%</label>
+          </div>
+
+          <button class="btn btn-primary btn-block" id="gen-copy-btn">Copy Password</button>
+        </div>
+      </div>
+
+      <!-- ---- SETTINGS ---- -->
+      <div id="view-settings" class="panel-view hidden">
+        <div class="panel">
+          <div class="settings-card">
+            <h3>Account</h3>
+            <div class="kv"><span class="k">Email</span><span class="v" id="set-email">—</span></div>
+            <div class="kv"><span class="k">Organization</span><span class="v" id="set-org">—</span></div>
+            <button class="btn btn-danger btn-block" id="set-logout" style="margin-top:10px;">Log Out</button>
+          </div>
+
+          <div class="settings-card">
+            <h3>Saving</h3>
+            <label class="toggle-row">
+              <input type="checkbox" id="set-offer-save" checked />
+              <span>Ask to Save Passwords When I Sign In</span>
+            </label>
+            <p class="setting-hint">When on, the save prompt stays on the page until you close it.</p>
+          </div>
+
+          <div class="settings-card">
+            <h3>About</h3>
+            <div class="about-line">NexCRM Password Manager</div>
+            <div class="about-line">Version <span id="set-version">—</span></div>
+            <div class="about-line"><a href="https://nexcrm.net" target="_blank" rel="noopener" style="color:var(--navy);font-weight:600;">nexcrm.net</a></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- bottom tab bar -->
+    <nav class="tabbar">
+      <button class="tab active" data-tab="vault">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+        Vault
+      </button>
+      <button class="tab" data-tab="generator">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z"/></svg>
+        Generator
+      </button>
+      <button class="tab" data-tab="settings">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-2.82 1.17V21a2 2 0 11-4 0v-.09A1.65 1.65 0 007 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.36.14.65.43.79.79z"/></svg>
+        Settings
+      </button>
+    </nav>
+
+    <!-- ---- 2FA QR overlay ---- -->
+    <div id="totp-qr-overlay" class="qr-overlay hidden">
+      <div class="qr-card">
+        <canvas id="totp-qr-canvas"></canvas>
+        <div class="qr-caption">Scan with an authenticator app to add this 2FA secret.</div>
+        <div class="qr-actions">
+          <button class="btn btn-primary" id="totp-qr-download">Download</button>
+          <button class="btn btn-secondary" id="totp-qr-close">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---- Log out confirmation ---- -->
+    <div id="logout-overlay" class="qr-overlay hidden">
+      <div class="qr-card confirm-card">
+        <div class="confirm-title">Log out?</div>
+        <div class="confirm-msg">Are you sure you want to log out? You'll need to sign in again to access your vault.</div>
+        <div class="qr-actions">
+          <button class="btn btn-secondary" id="logout-cancel">Cancel</button>
+          <button class="btn btn-danger" id="logout-confirm">Log Out</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="lib/messages.js"></script>
+  <script src="lib/storage.js"></script>
+  <script src="lib/generator.js"></script>
+  <script src="lib/totp.js"></script>
+  <script src="lib/vendor/qrcode.js"></script>
+  <script src="lib/vendor/jsQR.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

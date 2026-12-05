@@ -1,0 +1,224 @@
+{
+  "announcements": {
+    "empty": "Aún no hay anuncios",
+    "title": "Anuncios"
+  },
+  "attendance": {
+    "actionFailed": "La acción falló",
+    "checkIn": "Fichar entrada",
+    "checkOut": "Fichar salida",
+    "complete": "Completar",
+    "continue": "Continuar",
+    "currentlyWorking": "Trabajando actualmente",
+    "dayComplete": "Día completado",
+    "in": "Entrada",
+    "markedLate": "Marcado como tarde",
+    "notCheckedIn": "Sin fichar",
+    "onBreak": "En pausa",
+    "out": "Salida",
+    "restDay": "Día de descanso",
+    "timeLeft": "Quedan {{time}}",
+    "title": "Mi asistencia",
+    "unavailableMessage": "Su cuenta no está vinculada a un registro de empleado.",
+    "unavailableTitle": "Asistencia no disponible",
+    "workedToday": "Trabajado hoy"
+  },
+  "chart": {
+    "new": "Nuevo",
+    "notEnoughData": "Datos insuficientes",
+    "total": "Total: {{value}}"
+  },
+  "events": {
+    "empty": "No hay eventos próximos",
+    "nextDays": "Próximos {{count}} días",
+    "title": "Eventos próximos"
+  },
+  "fallbacks": {
+    "system": "Sistema",
+    "unassigned": "Sin asignar",
+    "unknown": "Desconocido"
+  },
+  "finance": {
+    "expenseRange": "Gasto (intervalo)",
+    "expenseSubtitle": "Pagos a proveedores en el periodo seleccionado",
+    "expenseTitle": "Gasto",
+    "incomeRange": "Ingresos (intervalo)",
+    "incomeSubtitle": "Pagos de clientes en el periodo seleccionado",
+    "incomeTitle": "Ingresos",
+    "invoice": "Factura",
+    "invoiceWithNumber": "Factura {{number}}",
+    "net": "Neto",
+    "newInvoices": "Facturas nuevas",
+    "noRecentPayments": "No hay pagos recientes",
+    "outstanding": "Pendiente de pago",
+    "overdue_one": "{{count}} vencida",
+    "overdue_other": "{{count}} vencidas",
+    "recentPayments": "Pagos recientes de clientes",
+    "overdue_many": "{{count}} vencidas",
+    "overdue_zero": "{{count}} vencidas",
+    "overdue_two": "{{count}} vencidas",
+    "overdue_few": "{{count}} vencidas"
+  },
+  "followUps": {
+    "empty": "No hay seguimientos pendientes",
+    "subtitle": "Próximas acciones a realizar",
+    "title": "Seguimientos pendientes"
+  },
+  "goals": {
+    "empty": "No hay objetivos activos",
+    "subtitle": "OKR activos",
+    "title": "Objetivos"
+  },
+  "header": {
+    "greeting": "Bienvenido de nuevo, {{name}}"
+  },
+  "holidays": {
+    "date": "Fecha",
+    "description": "Descripción",
+    "empty": "No hay festivos próximos",
+    "modalFallbackTitle": "Festivo",
+    "next": "Próximos {{count}}",
+    "noDescription": "No se proporcionó ninguna descripción.",
+    "recurringAnnually": "Se repite anualmente",
+    "title": "Festivos próximos",
+    "yearly": "anual"
+  },
+  "hr": {
+    "active": "Activos",
+    "onLeaveToday": "De permiso hoy",
+    "todayAttendance": "Asistencia de hoy",
+    "totalEmployees": "Total de empleados"
+  },
+  "kpis": {
+    "pendingTasks": "Tareas pendientes",
+    "tasksDueToday_one": "{{count}} vence hoy",
+    "tasksDueToday_other": "{{count}} vencen hoy",
+    "totalProjects": "Total de proyectos",
+    "tasksDueToday_many": "{{count}} vencen hoy",
+    "tasksDueToday_zero": "{{count}} vencen hoy",
+    "tasksDueToday_two": "{{count}} vencen hoy",
+    "tasksDueToday_few": "{{count}} vencen hoy"
+  },
+  "leave": {
+    "away_one": "{{count}} ausente",
+    "away_other": "{{count}} ausentes",
+    "everyoneIn": "Todos están presentes",
+    "noOneOnLeave": "Nadie está de permiso",
+    "noOneOnLeaveToday": "Nadie está de permiso hoy",
+    "onLeaveTodayTitle": "De permiso hoy",
+    "panelSubtitle": "Hoy y próximos",
+    "panelTitle": "Permisos",
+    "away_many": "{{count}} ausentes",
+    "away_zero": "{{count}} ausentes",
+    "away_two": "{{count}} ausentes",
+    "away_few": "{{count}} ausentes"
+  },
+  "loadingDashboard": "Cargando el panel...",
+  "meetings": {
+    "emptyPinned": "Fije un enlace de reunión para tenerlo a mano",
+    "emptyUpcoming": "No hay reuniones próximas",
+    "join": "Unirse",
+    "joinDescription": "Abra el enlace de esta reunión en una pestaña nueva.",
+    "joinMeeting": "Unirse a la reunión",
+    "meetingFallback": "Reunión",
+    "nextScheduled": "Próxima programada",
+    "pinDescription": "Mantenga este enlace de reunión a un clic en su panel.",
+    "pinMeeting": "Fijar reunión",
+    "pinnedSubtitle": "Sus enlaces guardados",
+    "pinnedTitle": "Fijadas",
+    "recurringLink": "Enlace recurrente",
+    "unpinDescription": "Quite este enlace de reunión de su lista de fijadas.",
+    "unpinMeeting": "Desfijar reunión",
+    "upcomingShortTitle": "Próximas",
+    "upcomingTitle": "Reuniones próximas"
+  },
+  "pendingLeaves": {
+    "approve": "Aprobar",
+    "approveAnyway": "Aprobar de todos modos",
+    "approveAnywayTitle": "¿Aprobar de todos modos?",
+    "approveConfirmMessage": "¿Aprobar {{description}}?",
+    "approveConfirmTitle": "Aprobar solicitud de permiso",
+    "approveFailed": "No se pudo aprobar la solicitud de permiso",
+    "approveTooltipDescription": "Aprobar esta solicitud de permiso.",
+    "approveTooltipTitle": "Aprobar permiso",
+    "approvedToast": "Solicitud de permiso aprobada",
+    "describeGeneric": "esta solicitud de {{type}} ({{span}})",
+    "describeWithEmployee": "la solicitud de {{type}} de {{employee}} ({{span}})",
+    "empty": "No hay solicitudes de permiso pendientes",
+    "leaveTypeFallback": "permiso",
+    "pending": "Pendiente",
+    "reject": "Rechazar",
+    "rejectConfirmMessage": "¿Rechazar {{description}}?",
+    "rejectConfirmTitle": "Rechazar solicitud de permiso",
+    "rejectFailed": "No se pudo rechazar la solicitud de permiso",
+    "rejectTooltipDescription": "Rechazar esta solicitud de permiso.",
+    "rejectTooltipTitle": "Rechazar permiso",
+    "rejectedToast": "Solicitud de permiso rechazada",
+    "subtitle": "En espera de aprobación",
+    "title": "Permisos pendientes"
+  },
+  "pendingTasks": {
+    "empty": "No hay tareas pendientes",
+    "noDueDate": "Sin fecha de vencimiento",
+    "subtitle": "Ordenadas por fecha de vencimiento"
+  },
+  "quickActions": {
+    "addContact": "Añadir nuevo contacto",
+    "addContactDescription": "Añada un nuevo contacto a su CRM",
+    "addDeal": "Añadir nueva oportunidad",
+    "addDealDescription": "Empiece a hacer seguimiento de una nueva oportunidad",
+    "addLead": "Añadir nuevo cliente potencial",
+    "addLeadDescription": "Capture una nueva oportunidad de cliente potencial",
+    "addProject": "Añadir nuevo proyecto",
+    "addProjectDescription": "Cree un nuevo proyecto",
+    "addTicket": "Añadir nuevo ticket",
+    "addTicketDescription": "Abra un ticket de soporte",
+    "title": "Acciones rápidas"
+  },
+  "relative": {
+    "inDays": "en {{count}}d",
+    "today": "Hoy",
+    "tomorrow": "Mañana"
+  },
+  "reviews": {
+    "empty": "No hay evaluaciones abiertas",
+    "subtitle": "Evaluaciones abiertas",
+    "title": "Evaluaciones de rendimiento"
+  },
+  "sections": {
+    "goalsReviews": "Objetivos y evaluaciones"
+  },
+  "tabs": {
+    "finance": "Finanzas",
+    "hr": "HR",
+    "overview": "Resumen"
+  },
+  "tickets": {
+    "allClear": "Todo despejado",
+    "empty": "No hay tickets abiertos",
+    "priorities": {
+      "high": "alta",
+      "low": "baja",
+      "medium": "media",
+      "urgent": "urgente"
+    },
+    "title": "Tickets abiertos",
+    "unresolved_one": "{{count}} sin resolver por prioridad",
+    "unresolved_other": "{{count}} sin resolver por prioridad",
+    "unresolved_many": "{{count}} sin resolver por prioridad",
+    "unresolved_zero": "{{count}} sin resolver por prioridad",
+    "unresolved_two": "{{count}} sin resolver por prioridad",
+    "unresolved_few": "{{count}} sin resolver por prioridad"
+  },
+  "timelines": {
+    "noActivity": "No hay actividad reciente",
+    "noProjectActivity": "No hay actividad reciente en proyectos",
+    "onAProject": "{{type}} en un proyecto",
+    "onProject": "{{type}} en {{project}}",
+    "projectActivitySubtitle": "Eventos recientes en todos los proyectos",
+    "projectActivityTitle": "Cronología de actividad de proyectos",
+    "userActivitySubtitle": "Sus acciones recientes",
+    "userActivityTitle": "Cronología de actividad del usuario"
+  },
+  "title": "Panel"
+}

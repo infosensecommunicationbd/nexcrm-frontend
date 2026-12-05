@@ -1,0 +1,108 @@
+{
+  "board": {
+    "addTask": "Add task",
+    "collapseColumn": "Collapse column",
+    "columnOptions": "Column options",
+    "deleteSectionMessage": "Delete section \"{{name}}\"? Tasks inside will move to \"No Section\".",
+    "dropHere": "Drop records here",
+    "noSection": "No Section",
+    "noTasksYet": "No tasks yet",
+    "selectCard": "Select card"
+  },
+  "calendar": {
+    "month": "Month",
+    "next": "Next",
+    "prev": "Prev",
+    "selectMonth": "Select month",
+    "selectYear": "Select year",
+    "today": "Today",
+    "week": "Week"
+  },
+  "cards": {
+    "assignedAgent": "Assigned agent",
+    "closeDate": "Close date",
+    "closePreview": "Close preview",
+    "dealValue": "Deal value",
+    "editContact": "Edit contact",
+    "editDeal": "Edit Deal",
+    "feature": "Feature",
+    "linkedDeal": "Linked Deal",
+    "noNotes": "No notes available.",
+    "notesPreview": "Notes preview",
+    "openFullRecord": "Open Full Record",
+    "pipeline": "Pipeline",
+    "previewDeal": "Preview Deal",
+    "sendEmail": "Send email",
+    "summarizeWithAi": "Summarize with AI",
+    "totalValue": "Total value",
+    "untitledTask": "Untitled task",
+    "weightedAmount": "Weighted Amount"
+  },
+  "gantt": {
+    "balanced": "Balanced",
+    "clickRemoveDependency": "Click to remove dependency",
+    "colorBy": "Color by",
+    "colorByPriority": "Color by priority",
+    "colorByStatus": "Color by status",
+    "criticalPath": "Critical path",
+    "criticalPathHint": "Highlight the critical path (zero-slack chain)",
+    "dependencies": "Dependencies",
+    "dependenciesHint": "Show or hide dependency arrows",
+    "dragLinkHint": "Drag onto another task to link it (this finishes → that starts)",
+    "emptyDescription": "Add tasks with start and due dates to see them on the timeline.",
+    "exportFailed": "Could not export the timeline. Please try again.",
+    "groupBy": "Group by",
+    "groupByAssignee": "Group by assignee",
+    "groupByAssigneeHint": "Group the timeline by assignee",
+    "groupByProject": "Group by project",
+    "groupBySection": "Group by section",
+    "noGrouping": "No grouping",
+    "noScheduledTasks": "No tasks yet.",
+    "pdfDocument": "PDF document",
+    "pngImage": "PNG image",
+    "workloadEmpty": "No scheduled tasks to measure workload."
+  },
+  "list": {
+    "addSection": "Add section",
+    "addTask": "Add Task",
+    "clearDate": "Clear date",
+    "nextPeriod": "Next period",
+    "nothingHere": "Nothing here yet.",
+    "previousPeriod": "Previous period",
+    "sectionName": "Section name",
+    "sectionOptions": "Section options",
+    "taskActions": "Task actions"
+  },
+  "names": {
+    "board": "Board",
+    "calendar": "Calendar",
+    "gantt": "Gantt",
+    "list": "List",
+    "report": "Report",
+    "table": "Table"
+  },
+  "quickAdd": {
+    "addTask": "Add Task",
+    "taskTitle": "Task Title"
+  },
+  "report": {
+    "adjustFilters": "Adjust the current search or filters to populate this view.",
+    "count": "Count",
+    "largestSegment": "Largest segment",
+    "noRecords": "No records match this report.",
+    "ofTotal": "% of total",
+    "pageOf": "Page {{page}} of {{total}}",
+    "stage": "Stage",
+    "summarized": "Summarized Data",
+    "totalRecords": "Total records",
+    "unsummarized": "Unsummarized dataset"
+  },
+  "settings": {
+    "moreActions": "More actions",
+    "title": "View settings"
+  },
+  "table": {
+    "totalAmount": "Total amount",
+    "weightedAmount": "Weighted amount"
+  }
+}

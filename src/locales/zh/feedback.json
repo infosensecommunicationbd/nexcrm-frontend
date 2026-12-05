@@ -1,0 +1,12 @@
+{
+  "question": "NexCRM 用起来怎么样？",
+  "commentLabel": "有什么想告诉我们的吗？（可选）",
+  "commentPlaceholder": "告诉我们哪些做得好，或者哪些可以改进…",
+  "submit": "提交评分",
+  "sending": "提交中…",
+  "dismiss": "不用了",
+  "close": "关闭",
+  "thanksTitle": "谢谢！",
+  "thanksBody": "感谢您帮助我们改进 NexCRM。",
+  "error": "无法提交评分，请重试。"
+}

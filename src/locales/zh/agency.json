@@ -1,0 +1,57 @@
+{
+  "title": "代理机构",
+  "subtitle": "在一个地方管理所有客户工作区：关联客户、切换进入提供帮助，并一览整体业务。",
+  "enterpriseOnly": "代理机构多账户是 Enterprise 功能。如果有代理机构在管理您，他们的邀请仍会显示在下方。",
+  "enableTitle": "将此工作区设为代理机构",
+  "enableText": "代理模式让您可以邀请客户工作区、经其许可切换进入，并在此汇总他们的销售管道。",
+  "enableButton": "启用代理模式",
+  "enabled": "代理模式已开启。",
+  "stats": {
+    "workspaces": "客户工作区",
+    "users": "用户总数",
+    "pipeline": "开放管道",
+    "won": "赢单金额"
+  },
+  "clientsTitle": "客户工作区",
+  "noClients": "尚未关联客户——在下方邀请您的第一个客户。",
+  "clientMeta": "{{users}} 位用户 · {{deals}} 个开放商机",
+  "pipelineOpen": "开放管道",
+  "won": "赢单",
+  "enter": "进入工作区",
+  "revoke": "撤销",
+  "revoked": "代理关联已撤销。",
+  "revokeConfirm": {
+    "title": "撤销此关联？",
+    "message": "您的团队将立即失去对 {{name}} 的访问权限。"
+  },
+  "inviteTitle": "邀请客户工作区",
+  "inviteText": "输入客户工作区管理员的邮箱。对方接受后，您的所有者和管理员即可切换进入。客户可随时撤销访问。",
+  "invitePlaceholder": "client-admin@theircompany.com",
+  "inviteButton": "发送邀请",
+  "inviteSent": "邀请已发送。",
+  "pending": "待处理",
+  "incomingTitle": "给您的代理邀请",
+  "incomingText": "一家代理机构希望管理您的某个工作区。接受后他们的团队可切换进入提供帮助——您可以随时在下方移除他们。",
+  "accept": "接受",
+  "decline": "拒绝",
+  "accepted": "工作区已关联。",
+  "declined": "邀请已拒绝。",
+  "noLinkable": "您不是任何可关联工作区的管理员。",
+  "managedByTitle": "管理此工作区的代理机构",
+  "managedByText": "这些代理机构可以切换进入此工作区。移除某家会立即终止其访问。",
+  "linkedOn": "关联于 {{date}}",
+  "unlink": "移除代理机构",
+  "unlinked": "代理访问已移除。",
+  "unlinkConfirm": {
+    "title": "移除此代理机构？",
+    "message": "{{name}} 将立即失去对此工作区的访问权限。"
+  },
+  "acceptTitle": "代理邀请",
+  "acceptText": "{{name}} 希望管理您的一个 NexCRM 工作区。接受后，他们的团队可切换进入协助管理——每次切换都会记录，您可随时撤销访问。",
+  "acceptPickWorkspace": "要关联的工作区",
+  "acceptNotFound": "此邀请对您的账户未开放——可能已被接受、拒绝，或发送到了其他邮箱。",
+  "banner": {
+    "viewing": "正在以 {{parent}} 的代理身份查看 {{child}}",
+    "return": "返回 {{parent}}"
+  }
+}

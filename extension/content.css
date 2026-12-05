@@ -1,0 +1,16 @@
+/*
+ * content.css
+ * The injected save dialog lives inside a Shadow DOM (so page CSS cannot
+ * interfere), styled by inline rules in content.js. The host is anchored to the
+ * TOP-RIGHT of the viewport — right under the extension icon — like Chrome's own
+ * "Save password?" bubble. It only occupies the card's footprint, so the rest of
+ * the page stays interactive.
+ */
+#nexcrm-save-host {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 2147483647; /* max */
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,160 @@
+{
+  "action": {
+    "done": "تم.",
+    "failedToExecute": "فشل تنفيذ الإجراء.",
+    "noFields": "لم تُقترح أي حقول.",
+    "proposedAction": "الإجراء المقترح: {{label}}",
+    "record": "السجل",
+    "viewRecord": "عرض {{entity}}",
+    "working": "جارٍ العمل…"
+  },
+  "assistant": {
+    "actionCancelled": "تم إلغاء الإجراء.",
+    "clearConfirm": "مسح",
+    "clearConversation": "مسح المحادثة",
+    "clearMessage": "يؤدي هذا إلى إزالة المحادثة بأكملها من هذا الجهاز. سيبدأ المساعد من جديد.",
+    "clearTitle": "مسح المحادثة",
+    "placeholder": "اسألني أي شيء...",
+    "subtitle": "المساعد",
+    "title": "مساعد الذكاء الاصطناعي",
+    "unreachable": "تعذّر الوصول إلى خدمة الذكاء الاصطناعي.",
+    "welcome": "اسألني أي شيء. يمكنني مساعدتك في جهات الاتصال والصفقات والمهام والمزيد."
+  },
+  "fields": {
+    "all_day": "طوال اليوم",
+    "amount": "المبلغ",
+    "assigned_to": "معرّف المكلّف",
+    "attendees": "الحضور",
+    "audience": "الجمهور",
+    "award_date": "تاريخ الجائزة",
+    "award_name": "اسم الجائزة",
+    "category": "الفئة",
+    "company_id": "معرّف الشركة",
+    "company_name": "الشركة",
+    "contact_id": "معرّف جهة الاتصال",
+    "cost_amount": "مبلغ التكلفة",
+    "cost_date": "تاريخ التكلفة",
+    "date": "التاريخ",
+    "deal_id": "الصفقة",
+    "department_id": "القسم",
+    "description": "الوصف",
+    "designation_id": "المسمى الوظيفي",
+    "due_date": "تاريخ الاستحقاق",
+    "duration_type": "المدة",
+    "email": "البريد الإلكتروني",
+    "employee_id": "الموظف",
+    "end_date": "تاريخ الانتهاء",
+    "end_time": "وقت الانتهاء",
+    "event_type": "نوع الحدث",
+    "expires_at": "ينتهي في",
+    "first_name": "الاسم الأول",
+    "followable_id": "معرّف السجل المرتبط",
+    "followable_type": "مرتبط بـ",
+    "invoice_date": "تاريخ الفاتورة",
+    "invoice_id": "الفاتورة",
+    "invoice_number": "رقم الفاتورة",
+    "is_pinned": "مثبّت",
+    "is_recurring": "متكرر",
+    "last_name": "اسم العائلة",
+    "leave_type": "نوع الإجازة",
+    "location": "الموقع",
+    "manager_id": "معرّف المدير",
+    "meeting_date": "تاريخ الاجتماع",
+    "meeting_url": "رابط الاجتماع",
+    "name": "الاسم",
+    "notes": "ملاحظات",
+    "parent_id": "المعرّف الأصلي",
+    "payment_date": "تاريخ الدفع",
+    "payment_method": "طريقة الدفع",
+    "payment_reference": "المرجع",
+    "phone": "الهاتف",
+    "position": "المنصب",
+    "priority": "الأولوية",
+    "project_id": "معرّف المشروع",
+    "publish_date": "تاريخ النشر",
+    "reason": "السبب",
+    "role": "الدور",
+    "scope": "النطاق",
+    "severity": "الخطورة",
+    "source": "المصدر",
+    "stage": "المرحلة",
+    "start_date": "تاريخ البدء",
+    "start_time": "وقت البدء",
+    "status": "الحالة",
+    "summary": "الملخص",
+    "title": "العنوان",
+    "type": "النوع",
+    "user_id": "معرّف المستخدم",
+    "vendor_name": "المورّد",
+    "vendor_po_number": "رقم طلب شراء المورّد",
+    "visibility_scope": "الرؤية"
+  },
+  "help": {
+    "canDoTitle": "ما يمكن للمساعد فعله",
+    "gettingStarted": "البدء",
+    "intro": "مساعد الذكاء الاصطناعي متاح في جميع أنحاء NexCRM. افتحه من أي صفحة للدردشة أو الحصول على رؤى أو صياغة السجلات.",
+    "openAssistant": "فتح المساعد",
+    "pageTitle": "مساعدة الذكاء الاصطناعي",
+    "steps": [
+      {
+        "description": "افتح لوحة الذكاء الاصطناعي أدناه، أو انقر على زر المساعد في الشريط العلوي من أي مكان في التطبيق.",
+        "title": "فتح المساعد"
+      },
+      {
+        "description": "اطرح أسئلة حول بيانات CRM الخاصة بك، أو صِف سجلاً لإنشائه — يقترح المساعد إجراءً تؤكده قبل حفظ أي شيء.",
+        "title": "اسأل أو وجّه"
+      },
+      {
+        "description": "في معظم صفحات تفاصيل السجلات (جهات الاتصال والصفقات والمشاريع والتذاكر والمزيد)، استخدم زر التلخيص بالذكاء الاصطناعي للحصول على نظرة عامة فورية في اللوحة.",
+        "title": "تلخيص أي سجل"
+      }
+    ],
+    "tools": [
+      {
+        "description": "إنشاء رسائل بريد إلكتروني ومقترحات ورسائل متابعة احترافية.",
+        "title": "مساعد الكتابة بالذكاء الاصطناعي"
+      },
+      {
+        "description": "الحصول على رؤى ذكية حول جهات الاتصال والعملاء المحتملين والصفقات.",
+        "title": "مساعد CRM بالذكاء الاصطناعي"
+      },
+      {
+        "description": "صياغة ردود سريعة ودقيقة على تذاكر الدعم.",
+        "title": "مساعد ردود الدعم بالذكاء الاصطناعي"
+      },
+      {
+        "description": "إنشاء ملخصات للصفقات وتقارير تحليل لخط الأنابيب.",
+        "title": "مساعد ملخصات المبيعات بالذكاء الاصطناعي"
+      }
+    ],
+    "tryIt": "جرّبه"
+  },
+  "summarize": {
+    "button": "تلخيص",
+    "withAi": "التلخيص بالذكاء الاصطناعي"
+  },
+  "tools": {
+    "add_project_member": "إضافة عضو إلى المشروع",
+    "create_announcement": "نشر إعلان",
+    "create_client": "إنشاء عميل",
+    "create_client_payment": "تسجيل دفعة عميل",
+    "create_company": "إنشاء شركة",
+    "create_contact": "إنشاء جهة اتصال",
+    "create_deal": "إنشاء صفقة",
+    "create_department": "إنشاء قسم",
+    "create_designation": "إنشاء مسمى وظيفي",
+    "create_employee": "إنشاء موظف",
+    "create_event": "إنشاء حدث",
+    "create_follow_up": "إضافة متابعة",
+    "create_goal": "إنشاء هدف",
+    "create_holiday": "إنشاء عطلة",
+    "create_invoice": "إنشاء فاتورة",
+    "create_lead": "إنشاء عميل محتمل",
+    "create_leave_request": "تقديم طلب إجازة",
+    "create_meeting": "جدولة اجتماع",
+    "create_project": "إنشاء مشروع",
+    "create_task": "إنشاء مهمة",
+    "create_ticket": "إنشاء تذكرة",
+    "create_vendor_cost": "تسجيل تكلفة مورّد"
+  }
+}

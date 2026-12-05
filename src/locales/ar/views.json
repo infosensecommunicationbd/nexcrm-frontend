@@ -1,0 +1,108 @@
+{
+  "board": {
+    "addTask": "إضافة مهمة",
+    "collapseColumn": "طي العمود",
+    "columnOptions": "خيارات العمود",
+    "deleteSectionMessage": "حذف القسم «{{name}}»؟ ستنتقل المهام التي بداخله إلى «بدون قسم».",
+    "dropHere": "أسقط السجلات هنا",
+    "noSection": "بدون قسم",
+    "noTasksYet": "لا توجد مهام بعد",
+    "selectCard": "اختيار البطاقة"
+  },
+  "calendar": {
+    "month": "الشهر",
+    "next": "التالي",
+    "prev": "السابق",
+    "selectMonth": "اختيار الشهر",
+    "selectYear": "اختيار السنة",
+    "today": "اليوم",
+    "week": "الأسبوع"
+  },
+  "cards": {
+    "assignedAgent": "الوكيل المُسند إليه",
+    "closeDate": "تاريخ الإغلاق",
+    "closePreview": "إغلاق المعاينة",
+    "dealValue": "قيمة الصفقة",
+    "editContact": "تعديل جهة الاتصال",
+    "editDeal": "تعديل الصفقة",
+    "feature": "الميزة",
+    "linkedDeal": "الصفقة المرتبطة",
+    "noNotes": "لا توجد ملاحظات متاحة.",
+    "notesPreview": "معاينة الملاحظات",
+    "openFullRecord": "فتح السجل كاملًا",
+    "pipeline": "خط الأنابيب",
+    "previewDeal": "معاينة الصفقة",
+    "sendEmail": "إرسال بريد إلكتروني",
+    "summarizeWithAi": "التلخيص بالذكاء الاصطناعي",
+    "totalValue": "القيمة الإجمالية",
+    "untitledTask": "مهمة بدون عنوان",
+    "weightedAmount": "المبلغ المرجّح"
+  },
+  "gantt": {
+    "balanced": "متوازن",
+    "clickRemoveDependency": "انقر لإزالة التبعية",
+    "colorBy": "التلوين حسب",
+    "colorByPriority": "التلوين حسب الأولوية",
+    "colorByStatus": "التلوين حسب الحالة",
+    "criticalPath": "المسار الحرج",
+    "criticalPathHint": "إبراز المسار الحرج (سلسلة بدون سماحية)",
+    "dependencies": "التبعيات",
+    "dependenciesHint": "إظهار أو إخفاء أسهم التبعية",
+    "dragLinkHint": "اسحب إلى مهمة أخرى لربطها (هذه تنتهي ← تلك تبدأ)",
+    "emptyDescription": "أضف مهام بتواريخ بدء واستحقاق لرؤيتها على الخط الزمني.",
+    "exportFailed": "تعذّر تصدير الخط الزمني. يرجى المحاولة مرة أخرى.",
+    "groupBy": "التجميع حسب",
+    "groupByAssignee": "التجميع حسب المُسند إليه",
+    "groupByAssigneeHint": "تجميع الخط الزمني حسب المُسند إليه",
+    "groupByProject": "التجميع حسب المشروع",
+    "groupBySection": "التجميع حسب القسم",
+    "noGrouping": "بدون تجميع",
+    "noScheduledTasks": "لا توجد مهام بعد.",
+    "pdfDocument": "مستند PDF",
+    "pngImage": "صورة PNG",
+    "workloadEmpty": "لا توجد مهام مجدولة لقياس عبء العمل."
+  },
+  "list": {
+    "addSection": "إضافة قسم",
+    "addTask": "إضافة مهمة",
+    "clearDate": "مسح التاريخ",
+    "nextPeriod": "الفترة التالية",
+    "nothingHere": "لا يوجد شيء هنا بعد.",
+    "previousPeriod": "الفترة السابقة",
+    "sectionName": "اسم القسم",
+    "sectionOptions": "خيارات القسم",
+    "taskActions": "إجراءات المهمة"
+  },
+  "names": {
+    "board": "اللوحة",
+    "calendar": "التقويم",
+    "gantt": "غانت",
+    "list": "القائمة",
+    "report": "التقرير",
+    "table": "الجدول"
+  },
+  "quickAdd": {
+    "addTask": "إضافة مهمة",
+    "taskTitle": "عنوان المهمة"
+  },
+  "report": {
+    "adjustFilters": "عدّل البحث الحالي أو عوامل التصفية لملء هذا العرض.",
+    "count": "العدد",
+    "largestSegment": "أكبر شريحة",
+    "noRecords": "لا توجد سجلات مطابقة لهذا التقرير.",
+    "ofTotal": "% من الإجمالي",
+    "pageOf": "الصفحة {{page}} من {{total}}",
+    "stage": "المرحلة",
+    "summarized": "البيانات الملخّصة",
+    "totalRecords": "إجمالي السجلات",
+    "unsummarized": "مجموعة بيانات غير ملخّصة"
+  },
+  "settings": {
+    "moreActions": "إجراءات إضافية",
+    "title": "إعدادات العرض"
+  },
+  "table": {
+    "totalAmount": "المبلغ الإجمالي",
+    "weightedAmount": "المبلغ المرجّح"
+  }
+}

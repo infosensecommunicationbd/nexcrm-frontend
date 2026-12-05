@@ -1,0 +1,160 @@
+{
+  "action": {
+    "done": "Done.",
+    "failedToExecute": "Failed to execute action.",
+    "noFields": "No fields proposed.",
+    "proposedAction": "Proposed action: {{label}}",
+    "record": "record",
+    "viewRecord": "View {{entity}}",
+    "working": "Working…"
+  },
+  "assistant": {
+    "actionCancelled": "Action cancelled.",
+    "clearConfirm": "Clear",
+    "clearConversation": "Clear conversation",
+    "clearMessage": "This removes the whole chat from this device. The assistant will start fresh.",
+    "clearTitle": "Clear conversation",
+    "placeholder": "Ask me anything...",
+    "subtitle": "Assistant",
+    "title": "AI Assistant",
+    "unreachable": "Could not reach the AI service.",
+    "welcome": "Ask me anything. I can help with your contacts, deals, tasks, and more."
+  },
+  "fields": {
+    "all_day": "All Day",
+    "amount": "Amount",
+    "assigned_to": "Assignee ID",
+    "attendees": "Attendees",
+    "audience": "Audience",
+    "award_date": "Award Date",
+    "award_name": "Award Name",
+    "category": "Category",
+    "company_id": "Company ID",
+    "company_name": "Company",
+    "contact_id": "Contact ID",
+    "cost_amount": "Cost Amount",
+    "cost_date": "Cost Date",
+    "date": "Date",
+    "deal_id": "Deal",
+    "department_id": "Department",
+    "description": "Description",
+    "designation_id": "Designation",
+    "due_date": "Due Date",
+    "duration_type": "Duration",
+    "email": "Email",
+    "employee_id": "Employee",
+    "end_date": "End Date",
+    "end_time": "End Time",
+    "event_type": "Event Type",
+    "expires_at": "Expires",
+    "first_name": "First Name",
+    "followable_id": "Linked Record ID",
+    "followable_type": "Linked To",
+    "invoice_date": "Invoice Date",
+    "invoice_id": "Invoice",
+    "invoice_number": "Invoice #",
+    "is_pinned": "Pinned",
+    "is_recurring": "Recurring",
+    "last_name": "Last Name",
+    "leave_type": "Leave Type",
+    "location": "Location",
+    "manager_id": "Manager ID",
+    "meeting_date": "Meeting Date",
+    "meeting_url": "Meeting URL",
+    "name": "Name",
+    "notes": "Notes",
+    "parent_id": "Parent ID",
+    "payment_date": "Payment Date",
+    "payment_method": "Payment Method",
+    "payment_reference": "Reference",
+    "phone": "Phone",
+    "position": "Position",
+    "priority": "Priority",
+    "project_id": "Project ID",
+    "publish_date": "Publish Date",
+    "reason": "Reason",
+    "role": "Role",
+    "scope": "Scope",
+    "severity": "Severity",
+    "source": "Source",
+    "stage": "Stage",
+    "start_date": "Start Date",
+    "start_time": "Start Time",
+    "status": "Status",
+    "summary": "Summary",
+    "title": "Title",
+    "type": "Type",
+    "user_id": "User ID",
+    "vendor_name": "Vendor",
+    "vendor_po_number": "Vendor PO#",
+    "visibility_scope": "Visibility"
+  },
+  "help": {
+    "canDoTitle": "What The Assistant Can Do",
+    "gettingStarted": "Getting Started",
+    "intro": "The AI assistant is live across NexCRM. Open it from any page to chat, get insights, or draft records.",
+    "openAssistant": "Open Assistant",
+    "pageTitle": "AI Help",
+    "steps": [
+      {
+        "description": "Launch the AI panel below, or click the Assistant button in the top bar from anywhere in the app.",
+        "title": "Open The Assistant"
+      },
+      {
+        "description": "Ask questions about your CRM data, or describe a record to create — the assistant proposes an action you confirm before anything is saved.",
+        "title": "Ask Or Instruct"
+      },
+      {
+        "description": "On most record detail pages (contacts, deals, projects, tickets and more), use the Summarize With AI button to get an instant overview in the panel.",
+        "title": "Summarize Any Record"
+      }
+    ],
+    "tools": [
+      {
+        "description": "Generate professional emails, proposals, and follow-up messages.",
+        "title": "AI Writing Assistant"
+      },
+      {
+        "description": "Get intelligent insights about your contacts, leads, and deals.",
+        "title": "AI CRM Assistant"
+      },
+      {
+        "description": "Draft quick and accurate responses to support tickets.",
+        "title": "AI Support Reply Helper"
+      },
+      {
+        "description": "Generate deal summaries and pipeline analysis reports.",
+        "title": "AI Sales Summary Helper"
+      }
+    ],
+    "tryIt": "Try It"
+  },
+  "summarize": {
+    "button": "Summarize",
+    "withAi": "Summarize with AI"
+  },
+  "tools": {
+    "add_project_member": "Add Project Member",
+    "create_announcement": "Post Announcement",
+    "create_client": "Create Client",
+    "create_client_payment": "Record Client Payment",
+    "create_company": "Create Company",
+    "create_contact": "Create Contact",
+    "create_deal": "Create Deal",
+    "create_department": "Create Department",
+    "create_designation": "Create Designation",
+    "create_employee": "Create Employee",
+    "create_event": "Create Event",
+    "create_follow_up": "Add Follow-Up",
+    "create_goal": "Create Goal",
+    "create_holiday": "Create Holiday",
+    "create_invoice": "Create Invoice",
+    "create_lead": "Create Lead",
+    "create_leave_request": "Submit Leave Request",
+    "create_meeting": "Schedule Meeting",
+    "create_project": "Create Project",
+    "create_task": "Create Task",
+    "create_ticket": "Create Ticket",
+    "create_vendor_cost": "Record Vendor Cost"
+  }
+}

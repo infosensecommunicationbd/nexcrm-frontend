@@ -1,0 +1,151 @@
+{
+  "lastUpdated": "Dernière mise à jour : décembre 2026",
+  "privacy": {
+    "intro1": "NexCRM, exploité par Example Company (« nous », « notre », « nos »), respecte votre vie privée. Cette Politique de confidentialité explique quelles informations nous collectons lorsque vous utilisez la plateforme et les sites web NexCRM (le « Service »), comment nous les utilisons et les partageons, combien de temps nous les conservons, ainsi que les droits et choix dont vous disposez. En utilisant le Service, vous acceptez les pratiques décrites ici.",
+    "intro2": "NexCRM est un outil professionnel. Lorsque votre employeur ou votre organisation (« Organisation ») vous donne accès, l'Organisation est le responsable du traitement des données de son espace de travail et NexCRM agit comme sous-traitant pour son compte. Pour toute question sur les données que votre Organisation contrôle, veuillez contacter l'administrateur de votre Organisation.",
+    "s1": {
+      "autoItems": [
+        "Données d'utilisation — pages visitées, fonctionnalités utilisées, actions effectuées et horodatages.",
+        "Données d'appareil et de journal — adresse IP, type de navigateur et d'appareil, système d'exploitation et localisation approximative déduite de l'IP.",
+        "Cookies et technologies similaires — voir « Cookies et suivi » ci-dessous."
+      ],
+      "autoLabel": "Informations collectées automatiquement :",
+      "thirdParties": "Informations provenant de tiers : si vous connectez une intégration (par exemple Google, Gmail ou un prestataire de paiement), nous recevons les données que vous autorisez ce service à partager.",
+      "title": "1. Informations que nous collectons",
+      "youProvideItems": [
+        "Coordonnées du compte — nom, e-mail, téléphone, mot de passe, rôle, fonction et informations sur l'organisation fournis lors de l'inscription ou dans les paramètres.",
+        "Contenu que vous créez — contacts, entreprises, prospects, affaires, projets, tâches, tickets, employés, présence, fichiers, messages et autres enregistrements.",
+        "Assistance et retours — messages, notes et pièces jointes que vous envoyez à notre équipe.",
+        "Informations de facturation — choix du forfait et, pour les forfaits payants, informations de paiement traitées par notre prestataire de paiement (nous ne conservons pas les numéros de carte complets)."
+      ],
+      "youProvideLabel": "Informations que vous fournissez :"
+    },
+    "s10": {
+      "body": "Le Service est destiné à un usage professionnel et ne s'adresse pas aux enfants de moins de 16 ans. Nous ne collectons pas sciemment de données personnelles d'enfants. Si vous pensez qu'un enfant nous a fourni des données, veuillez nous contacter afin que nous puissions les supprimer.",
+      "title": "10. Confidentialité des enfants"
+    },
+    "s11": {
+      "body": "Le Service peut contenir des liens vers des sites et services tiers, ou s'y intégrer, qui ont leurs propres pratiques en matière de confidentialité. Nous ne sommes pas responsables de leur contenu ni de leurs politiques ; veuillez les consulter séparément.",
+      "title": "11. Liens et services tiers"
+    },
+    "s12": {
+      "behavesItems": [
+        "Elle reste inactive sur chaque page tant que vous n'êtes pas connectée à l'extension et qu'un vrai formulaire de connexion n'est pas présent. Elle ne lit ni ne transmet le contenu général des pages, et ne capture un identifiant et un mot de passe que lorsque vous les envoyez vous-même, afin de vous proposer d'enregistrer cette connexion dans votre coffre.",
+        "Aucun secret du coffre n'est stocké sur votre appareil. Les mots de passe sont récupérés depuis l'API uniquement au moment où vous en copiez, révélez ou remplissez automatiquement un, sont conservés en mémoire, puis supprimés. Chaque révélation est consignée dans la piste d'audit de votre organisation.",
+        "Votre jeton de session API et vos paramètres sont conservés dans le stockage d'extension du navigateur afin que vous n'ayez pas à vous connecter sur chaque page. La déconnexion révoque le jeton et efface ce stockage ; la désinstallation de l'extension le supprime.",
+        "Après que vous avez copié un mot de passe, l'extension l'efface de votre presse-papiers environ 20 secondes plus tard. Pour éviter de détruire autre chose que vous auriez copié entre-temps, elle compare d'abord le presse-papiers à la valeur copiée et le laisse intact s'ils diffèrent. Le contenu du presse-papiers n'est jamais transmis ni conservé."
+      ],
+      "behavesLabel": "Comment l'extension se comporte :",
+      "closing": "Les données traitées par l'extension sont utilisées uniquement pour fournir ces fonctionnalités. Nous ne les vendons pas, ne les transférons pas à des tiers en dehors des usages décrits dans cette politique, ne les utilisons pour rien d'étranger à la finalité unique de l'extension, ni pour déterminer la solvabilité ou à des fins de prêt. Les sections ci-dessus sur la sécurité, la conservation, vos droits et la manière de nous contacter s'y appliquent intégralement.",
+      "handlesItems": [
+        "Informations d'authentification — l'e-mail et le mot de passe que vous utilisez pour vous connecter à NexCRM, ainsi que les identifiants stockés dans votre coffre (mots de passe, clés à deux facteurs, codes de récupération et notes associées). Ils sont envoyés uniquement à l'API NexCRM pour votre propre compte.",
+        "Informations d'identification personnelle — l'adresse e-mail du compte avec lequel vous vous connectez, utilisée pour vous authentifier.",
+        "Adresse web de la page où vous vous trouvez — lorsque vous placez le curseur dans un champ de connexion d'un site, l'extension envoie l'adresse de cette page à l'API NexCRM afin qu'elle puisse renvoyer les identifiants correspondant à ce site. Elle est utilisée uniquement pour cette recherche. Nous ne créons, ne conservons ni n'analysons aucun historique des pages que vous visitez."
+      ],
+      "handlesLabel": "Ce que l'extension traite :",
+      "intro": "L'extension de navigateur NexCRM Password Manager est le compagnon du Coffre d'applications intégré au Service. Elle nécessite un compte NexCRM et existe dans un seul but : permettre à une utilisatrice connectée d'utiliser ses propres identifiants enregistrés dans le navigateur — les consulter et les copier, remplir automatiquement un formulaire de connexion, saisir le code à deux facteurs rotatif, générer un mot de passe et enregistrer une nouvelle connexion dans son coffre.",
+      "title": "12. Extension de navigateur NexCRM Password Manager"
+    },
+    "s13": {
+      "body": "Nous pouvons mettre à jour cette Politique de confidentialité de temps à autre. Les modifications importantes seront communiquées via le Service ou par e-mail, et la date de « Dernière mise à jour » ci-dessus changera. La poursuite de l'utilisation après une mise à jour vaut acceptation de la politique révisée.",
+      "title": "13. Modifications de cette politique"
+    },
+    "s14": {
+      "bodyAfterEmail": "et nous vous répondrons dès que possible.",
+      "bodyBeforeEmail": "Des questions ou des demandes concernant cette politique ? Écrivez à",
+      "title": "14. Nous contacter"
+    },
+    "s2": {
+      "items": [
+        "Pour fournir, maintenir et améliorer le Service et développer de nouvelles fonctionnalités.",
+        "Pour authentifier les utilisateurs, sécuriser les comptes et prévenir la fraude ou les abus.",
+        "Pour envoyer des messages liés au service (vérification, réinitialisation de mot de passe, facturation et avis importants).",
+        "Pour envoyer des mises à jour produit et des conseils facultatifs — vous pouvez vous en désinscrire à tout moment.",
+        "Pour fournir une assistance client et répondre à vos demandes.",
+        "Pour respecter nos obligations légales et faire appliquer nos Conditions."
+      ],
+      "title": "2. Comment nous utilisons les informations"
+    },
+    "s3": {
+      "body": "Lorsque le RGPD ou des lois similaires s'appliquent, nous traitons les données personnelles sur la base de : l'exécution d'un contrat (pour fournir le Service), nos intérêts légitimes (pour sécuriser et améliorer le Service), votre consentement (pour les communications facultatives) et le respect d'obligations légales.",
+      "title": "3. Bases légales du traitement"
+    },
+    "s4": {
+      "items": [
+        "Au sein de votre Organisation — avec d'autres utilisateurs autorisés, selon leurs rôles et autorisations.",
+        "Avec des prestataires de services (sous-traitants ultérieurs) — hébergement, envoi d'e-mails et traitement des paiements — qui agissent selon nos instructions et sous obligations de confidentialité.",
+        "Pour des raisons légales — pour nous conformer à la loi, répondre à des demandes légitimes ou protéger les droits, la sécurité et les biens de NexCRM, de nos utilisateurs ou du public.",
+        "Dans le cadre d'un transfert d'entreprise — dans le cadre d'une fusion, d'une acquisition ou d'une vente d'actifs, avec notification aux utilisateurs concernés."
+      ],
+      "lead": "Nous ne vendons pas vos données personnelles. Nous les partageons uniquement :",
+      "title": "4. Comment nous partageons les informations"
+    },
+    "s5": {
+      "body": "Nous utilisons des cookies strictement nécessaires et le stockage local pour vous garder connectée et mémoriser vos préférences. Nous pouvons utiliser des analyses limitées pour comprendre l'utilisation et améliorer le Service. Vous pouvez contrôler les cookies via votre navigateur ; la désactivation des cookies nécessaires peut affecter des fonctionnalités essentielles, comme le maintien de la connexion.",
+      "title": "5. Cookies et suivi"
+    },
+    "s6": {
+      "body": "Nous conservons les données personnelles aussi longtemps que votre compte est actif et selon les besoins de la fourniture du Service. Le contenu de l'espace de travail est conservé pour votre Organisation jusqu'à sa suppression par un administrateur ou la fermeture du compte. Après la résiliation, vous pouvez exporter vos données pendant 30 jours, après quoi nous les supprimons ou les anonymisons, sauf lorsque la conservation est exigée par la loi (par exemple, les documents de facturation).",
+      "title": "6. Conservation des données"
+    },
+    "s7": {
+      "body": "Nous protégeons les données par des mesures standard du secteur, notamment le chiffrement en transit (HTTPS/TLS), les mots de passe hachés, les contrôles d'accès basés sur les rôles et l'isolation des locataires, de sorte que les données de chaque Organisation sont séparées. Aucune méthode de transmission ou de stockage n'est sûre à 100 %, mais nous nous efforçons de protéger vos informations et de corriger rapidement toute vulnérabilité que nous découvrons.",
+      "title": "7. Sécurité des données"
+    },
+    "s8": {
+      "body": "NexCRM peut traiter et stocker des données dans des pays autres que le vôtre. Lorsque cela est requis, nous utilisons des garanties appropriées (telles que les clauses contractuelles types) pour les transferts transfrontaliers.",
+      "title": "8. Transferts internationaux de données"
+    },
+    "s9": {
+      "bodyAfterEmail": "pour exercer ces droits. Si NexCRM traite des données pour le compte de votre Organisation, nous lui transmettrons votre demande. Vous pouvez également avoir le droit de déposer une plainte auprès de votre autorité locale de protection des données.",
+      "bodyBeforeEmail": "Vous pouvez gérer une grande partie de vos informations dans les Paramètres, ou écrire à",
+      "items": [
+        "Accéder aux données personnelles que nous détenons à votre sujet et en demander une copie (portabilité).",
+        "Corriger des données inexactes ou compléter des données incomplètes.",
+        "Supprimer vos données, ou demander la limitation de certains traitements ou vous y opposer.",
+        "Retirer votre consentement aux communications facultatives à tout moment."
+      ],
+      "lead": "Selon votre lieu de résidence, vous pouvez avoir le droit de :",
+      "title": "9. Vos droits et vos choix"
+    }
+  },
+  "privacyTitle": "Politique de confidentialité",
+  "terms": {
+    "contact": {
+      "bodyAfterEmail": ".",
+      "bodyBeforeEmail": "Des questions ? Écrivez à",
+      "title": "Contact"
+    },
+    "intro1": "En utilisant NexCRM, vous acceptez les présentes Conditions. Veuillez les lire attentivement.",
+    "intro2": "NexCRM est exploité par Example Company (« nous », « notre », « nos »).",
+    "s1": {
+      "body": "Vous êtes responsable de la sécurité de vos identifiants de connexion et de toute activité effectuée sous votre compte.",
+      "title": "1. Compte"
+    },
+    "s2": {
+      "body": "N'utilisez pas NexCRM à des fins illégales, abusives ou frauduleuses. Ne tentez pas de perturber le service.",
+      "title": "2. Utilisation acceptable"
+    },
+    "s3": {
+      "body": "Les forfaits payants se renouvellent automatiquement. Annulez à tout moment depuis Facturation et abonnement. Les remboursements sont à notre discrétion.",
+      "title": "3. Abonnement et paiement"
+    },
+    "s4": {
+      "body": "Vous êtes propriétaire des données que vous saisissez dans NexCRM. Nous les traitons pour votre compte. Vous pouvez les exporter à tout moment.",
+      "title": "4. Propriété des données"
+    },
+    "s5": {
+      "body": "Chaque partie peut résilier l'accord. Lors de la résiliation, vous pouvez exporter vos données pendant 30 jours.",
+      "title": "5. Résiliation"
+    },
+    "s6": {
+      "body": "Le service est fourni « tel quel ». La responsabilité est plafonnée aux frais payés au cours des 12 mois précédents.",
+      "title": "6. Responsabilité"
+    },
+    "s7": {
+      "body": "Les présentes Conditions sont régies et interprétées conformément aux lois de l'État de Californie, sans égard à ses principes de conflit de lois.",
+      "title": "7. Droit applicable"
+    }
+  },
+  "termsTitle": "Conditions d'utilisation"
+}

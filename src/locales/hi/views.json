@@ -1,0 +1,108 @@
+{
+  "board": {
+    "addTask": "कार्य जोड़ें",
+    "collapseColumn": "कॉलम संक्षिप्त करें",
+    "columnOptions": "कॉलम विकल्प",
+    "deleteSectionMessage": "अनुभाग \"{{name}}\" हटाएँ? इसके कार्य \"कोई अनुभाग नहीं\" में चले जाएँगे।",
+    "dropHere": "रिकॉर्ड यहाँ छोड़ें",
+    "noSection": "कोई अनुभाग नहीं",
+    "noTasksYet": "अभी तक कोई कार्य नहीं",
+    "selectCard": "कार्ड चुनें"
+  },
+  "calendar": {
+    "month": "महीना",
+    "next": "अगला",
+    "prev": "पिछला",
+    "selectMonth": "महीना चुनें",
+    "selectYear": "वर्ष चुनें",
+    "today": "आज",
+    "week": "सप्ताह"
+  },
+  "cards": {
+    "assignedAgent": "सौंंपा गया एजेंट",
+    "closeDate": "बंद करने की तारीख",
+    "closePreview": "पूर्वावलोकन बंद करें",
+    "dealValue": "सौदे का मूल्य",
+    "editContact": "संपर्क संपादित करें",
+    "editDeal": "सौदा संपादित करें",
+    "feature": "सुविधा",
+    "linkedDeal": "लिंक किया गया सौदा",
+    "noNotes": "कोई नोट उपलब्ध नहीं है।",
+    "notesPreview": "नोट्स पूर्वावलोकन",
+    "openFullRecord": "पूरा रिकॉर्ड खोलें",
+    "pipeline": "पाइपलाइन",
+    "previewDeal": "सौदे का पूर्वावलोकन",
+    "sendEmail": "ईमेल भेजें",
+    "summarizeWithAi": "AI से सारांश बनाएँ",
+    "totalValue": "कुल मूल्य",
+    "untitledTask": "बिना शीर्षक कार्य",
+    "weightedAmount": "भारित राशि"
+  },
+  "gantt": {
+    "balanced": "संतुलित",
+    "clickRemoveDependency": "निर्भरता हटाने के लिए क्लिक करें",
+    "colorBy": "रंग आधार",
+    "colorByPriority": "प्राथमिकता के अनुसार रंग",
+    "colorByStatus": "स्थिति के अनुसार रंग",
+    "criticalPath": "महत्वपूर्ण पथ",
+    "criticalPathHint": "महत्वपूर्ण पथ (शून्य-स्लैक शृंखला) हाइलाइट करें",
+    "dependencies": "निर्भरताएँ",
+    "dependenciesHint": "निर्भरता तीर दिखाएँ या छिपाएँ",
+    "dragLinkHint": "लिंक करने के लिए दूसरे कार्य पर खींचें (यह समाप्त होता है → वह शुरू होता है)",
+    "emptyDescription": "टाइमलाइन पर देखने के लिए प्रारंभ और नियत तारीखों वाले कार्य जोड़ें।",
+    "exportFailed": "टाइमलाइन निर्यात नहीं हो सकी। कृपया फिर से प्रयास करें।",
+    "groupBy": "समूह आधार",
+    "groupByAssignee": "सौंंपे गए व्यक्ति के अनुसार समूह",
+    "groupByAssigneeHint": "टाइमलाइन को सौंपे गए व्यक्ति के अनुसार समूहित करें",
+    "groupByProject": "प्रोजेक्ट के अनुसार समूह",
+    "groupBySection": "अनुभाग के अनुसार समूह",
+    "noGrouping": "कोई समूहीकरण नहीं",
+    "noScheduledTasks": "अभी तक कोई कार्य नहीं।",
+    "pdfDocument": "PDF दस्तावेज़",
+    "pngImage": "PNG छवि",
+    "workloadEmpty": "कार्यभार मापने के लिए कोई निर्धारित कार्य नहीं है।"
+  },
+  "list": {
+    "addSection": "अनुभाग जोड़ें",
+    "addTask": "कार्य जोड़ें",
+    "clearDate": "तारीख साफ़ करें",
+    "nextPeriod": "अगली अवधि",
+    "nothingHere": "यहाँ अभी कुछ नहीं है।",
+    "previousPeriod": "पिछली अवधि",
+    "sectionName": "अनुभाग का नाम",
+    "sectionOptions": "अनुभाग विकल्प",
+    "taskActions": "कार्य कार्रवाइयाँ"
+  },
+  "names": {
+    "board": "बोर्ड",
+    "calendar": "कैलेंडर",
+    "gantt": "गैंट",
+    "list": "सूची",
+    "report": "रिपोर्ट",
+    "table": "तालिका"
+  },
+  "quickAdd": {
+    "addTask": "कार्य जोड़ें",
+    "taskTitle": "कार्य शीर्षक"
+  },
+  "report": {
+    "adjustFilters": "इस दृश्य को भरने के लिए वर्तमान खोज या फ़िल्टर समायोजित करें।",
+    "count": "गिनती",
+    "largestSegment": "सबसे बड़ा खंड",
+    "noRecords": "कोई रिकॉर्ड इस रिपोर्ट से मेल नहीं खाता।",
+    "ofTotal": "कुल का %",
+    "pageOf": "पृष्ठ {{page}} / {{total}}",
+    "stage": "चरण",
+    "summarized": "सारांशित डेटा",
+    "totalRecords": "कुल रिकॉर्ड",
+    "unsummarized": "असारांशित डेटासेट"
+  },
+  "settings": {
+    "moreActions": "और कार्रवाइयाँ",
+    "title": "दृश्य सेटिंग"
+  },
+  "table": {
+    "totalAmount": "कुल राशि",
+    "weightedAmount": "भारित राशि"
+  }
+}

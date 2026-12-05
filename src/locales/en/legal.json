@@ -1,0 +1,151 @@
+{
+  "lastUpdated": "Last updated December 2026",
+  "privacy": {
+    "intro1": "NexCRM, operated by Example Company (\"we\", \"our\", \"us\"), respects your privacy. This Privacy Policy explains what information we collect when you use the NexCRM platform and websites (the \"Service\"), how we use and share it, how long we keep it, and the rights and choices available to you. By using the Service you agree to the practices described here.",
+    "intro2": "NexCRM is a business tool. When your employer or organization (\"Organization\") provides you access, the Organization is the controller of the data in its workspace and NexCRM acts as a processor on its behalf. For questions about data your Organization controls, please contact your Organization's administrator.",
+    "s1": {
+      "autoItems": [
+        "Usage data — pages visited, features used, actions performed, and timestamps.",
+        "Device & log data — IP address, browser and device type, operating system, and approximate location derived from IP.",
+        "Cookies and similar technologies — see \"Cookies & Tracking\" below."
+      ],
+      "autoLabel": "Information collected automatically:",
+      "thirdParties": "Information from third parties: if you connect an integration (for example Google, Gmail, or a payment provider), we receive the data you authorize that service to share.",
+      "title": "1. Information We Collect",
+      "youProvideItems": [
+        "Account details — name, email, phone, password, role, designation, and organization details supplied at sign-up or in settings.",
+        "Content you create — contacts, companies, leads, deals, projects, tasks, tickets, employees, attendance, files, messages, and other records.",
+        "Support and feedback — messages, ratings, and attachments you send to our team.",
+        "Billing details — plan selection and, for paid plans, payment information handled by our payment processor (we do not store full card numbers)."
+      ],
+      "youProvideLabel": "Information you provide:"
+    },
+    "s10": {
+      "body": "The Service is intended for business use and is not directed to children under 16. We do not knowingly collect personal data from children. If you believe a child has provided us data, please contact us so we can remove it.",
+      "title": "10. Children's Privacy"
+    },
+    "s11": {
+      "body": "The Service may link to or integrate with third-party sites and services that have their own privacy practices. We are not responsible for their content or policies; please review them separately.",
+      "title": "11. Third-Party Links & Services"
+    },
+    "s12": {
+      "behavesItems": [
+        "It stays inactive on every page until you are signed in to the extension and a real login form is present. It does not read or transmit general page content, and it captures a username and password only when you submit them yourself, in order to offer to save that login to your vault.",
+        "No vault secret is stored on your device. Passwords are fetched from the API only at the moment you copy, reveal, or autofill one, are held in memory, and are then discarded. Each reveal is recorded in your organization's audit trail.",
+        "Your API session token and your settings are kept in the browser's extension storage so you are not asked to sign in on every page. Signing out revokes the token and clears that storage; uninstalling the extension removes it.",
+        "After you copy a password, the extension clears it from your clipboard about 20 seconds later. To avoid destroying something else you copied in the meantime, it first compares the clipboard with the value it copied and leaves it untouched if they differ. Clipboard contents are never transmitted or retained."
+      ],
+      "behavesLabel": "How the extension behaves:",
+      "closing": "Data handled by the extension is used solely to deliver these features. We do not sell it, transfer it to third parties outside the uses described in this policy, use it for anything unrelated to the extension's single purpose, or use it to determine creditworthiness or for lending purposes. The sections above on security, retention, your rights, and contacting us apply to it in full.",
+      "handlesItems": [
+        "Authentication information — the email and password you use to sign in to NexCRM, and the credentials stored in your vault (passwords, two-factor keys, recovery codes, and related notes). These are sent only to the NexCRM API for your own account.",
+        "Personally identifiable information — the email address of the account you sign in with, used to authenticate you.",
+        "Web address of the page you are on — when you focus a login field on a site, the extension sends that page's address to the NexCRM API so it can return the credentials that match that site. It is used for that lookup only. We do not build, store, or analyze a history of the pages you visit."
+      ],
+      "handlesLabel": "What the extension handles:",
+      "intro": "The NexCRM Password Manager browser extension is the companion to the App Vault inside the Service. It requires a NexCRM account and exists for a single purpose: to let a signed-in user use their own saved credentials in the browser — viewing and copying them, autofilling a login form, filling the rotating two-factor code, generating a password, and saving a new login to their vault.",
+      "title": "12. NexCRM Password Manager Browser Extension"
+    },
+    "s13": {
+      "body": "We may update this Privacy Policy from time to time. Material changes will be communicated through the Service or by email, and the \"Last updated\" date above will change. Continued use after an update constitutes acceptance of the revised policy.",
+      "title": "13. Changes to This Policy"
+    },
+    "s14": {
+      "bodyAfterEmail": "and we'll respond as soon as we can.",
+      "bodyBeforeEmail": "Questions or requests about this policy? Email",
+      "title": "14. Contact Us"
+    },
+    "s2": {
+      "items": [
+        "To provide, maintain, and improve the Service and develop new features.",
+        "To authenticate users, secure accounts, and prevent fraud or abuse.",
+        "To send service-related messages (verification, password resets, billing, and important notices).",
+        "To send optional product updates and tips — you can opt out of these at any time.",
+        "To provide customer support and respond to your requests.",
+        "To comply with legal obligations and enforce our Terms."
+      ],
+      "title": "2. How We Use Information"
+    },
+    "s3": {
+      "body": "Where the GDPR or similar laws apply, we process personal data on the basis of: performance of a contract (to deliver the Service), our legitimate interests (to secure and improve the Service), your consent (for optional communications), and compliance with legal obligations.",
+      "title": "3. Legal Bases for Processing"
+    },
+    "s4": {
+      "items": [
+        "Within your Organization — with other authorized users, according to their roles and permissions.",
+        "With service providers (sub-processors) — hosting, email delivery, and payment processing — who act on our instructions under confidentiality obligations.",
+        "For legal reasons — to comply with the law, respond to lawful requests, or protect the rights, safety, and property of NexCRM, our users, or the public.",
+        "In a business transfer — as part of a merger, acquisition, or sale of assets, with notice to affected users."
+      ],
+      "lead": "We do not sell your personal data. We share it only:",
+      "title": "4. How We Share Information"
+    },
+    "s5": {
+      "body": "We use strictly necessary cookies and local storage to keep you signed in and remember preferences. We may use limited analytics to understand usage and improve the Service. You can control cookies through your browser; disabling necessary cookies may affect core functionality such as staying logged in.",
+      "title": "5. Cookies & Tracking"
+    },
+    "s6": {
+      "body": "We keep personal data for as long as your account is active and as needed to provide the Service. Workspace content is retained for your Organization until it is deleted by an administrator or the account is closed. After termination you may export your data for 30 days, after which we delete or anonymize it, except where retention is required by law (for example, billing records).",
+      "title": "6. Data Retention"
+    },
+    "s7": {
+      "body": "We protect data with industry-standard measures including encryption in transit (HTTPS/TLS), hashed passwords, role-based access controls, and tenant isolation so each Organization's data is separated. No method of transmission or storage is 100% secure, but we work to protect your information and to promptly address any vulnerabilities we discover.",
+      "title": "7. Data Security"
+    },
+    "s8": {
+      "body": "NexCRM may process and store data in countries other than your own. Where required, we use appropriate safeguards (such as standard contractual clauses) for cross-border transfers.",
+      "title": "8. International Data Transfers"
+    },
+    "s9": {
+      "bodyAfterEmail": "to exercise these rights. If NexCRM processes data on behalf of your Organization, we will refer your request to them. You may also have the right to lodge a complaint with your local data protection authority.",
+      "bodyBeforeEmail": "You can manage much of your information in Settings, or email",
+      "items": [
+        "Access the personal data we hold about you and request a copy (portability).",
+        "Correct inaccurate data or complete incomplete data.",
+        "Delete your data, or request restriction of or object to certain processing.",
+        "Withdraw consent for optional communications at any time."
+      ],
+      "lead": "Depending on your location, you may have the right to:",
+      "title": "9. Your Rights & Choices"
+    }
+  },
+  "privacyTitle": "Privacy Policy",
+  "terms": {
+    "contact": {
+      "bodyAfterEmail": ".",
+      "bodyBeforeEmail": "Questions? Email",
+      "title": "Contact"
+    },
+    "intro1": "By using NexCRM you agree to these Terms. Please read them carefully.",
+    "intro2": "NexCRM is operated by Example Company (\"we\", \"our\", \"us\"), a California limited liability company based in San Diego, California.",
+    "s1": {
+      "body": "You're responsible for keeping your login credentials secure and for all activity under your account.",
+      "title": "1. Account"
+    },
+    "s2": {
+      "body": "Don't use NexCRM for unlawful, abusive, or fraudulent purposes. Don't attempt to disrupt the service.",
+      "title": "2. Acceptable Use"
+    },
+    "s3": {
+      "body": "Paid plans renew automatically. Cancel any time from Billing & Subscription. Refunds are at our discretion.",
+      "title": "3. Subscription & Payment"
+    },
+    "s4": {
+      "body": "You own the data you put into NexCRM. We process it on your behalf. You can export it at any time.",
+      "title": "4. Data Ownership"
+    },
+    "s5": {
+      "body": "Either party may terminate the agreement. On termination you can export your data for 30 days.",
+      "title": "5. Termination"
+    },
+    "s6": {
+      "body": "Service is provided \"as is\". Liability is capped at fees paid in the prior 12 months.",
+      "title": "6. Liability"
+    },
+    "s7": {
+      "body": "These Terms are governed by and construed in accordance with the laws of the State of California, without regard to its conflict-of-laws principles.",
+      "title": "7. Governing Law"
+    }
+  },
+  "termsTitle": "Terms of Service"
+}

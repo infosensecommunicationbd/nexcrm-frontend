@@ -1,0 +1,160 @@
+{
+  "action": {
+    "done": "完成。",
+    "failedToExecute": "执行操作失败。",
+    "noFields": "未提出任何字段。",
+    "proposedAction": "建议的操作：{{label}}",
+    "record": "记录",
+    "viewRecord": "查看{{entity}}",
+    "working": "处理中…"
+  },
+  "assistant": {
+    "actionCancelled": "操作已取消。",
+    "clearConfirm": "清除",
+    "clearConversation": "清除对话",
+    "clearMessage": "这将从此设备中删除整个聊天记录。助手将重新开始。",
+    "clearTitle": "清除对话",
+    "placeholder": "向我提问...",
+    "subtitle": "助手",
+    "title": "AI 助手",
+    "unreachable": "无法连接到 AI 服务。",
+    "welcome": "向我提问吧。我可以帮助您处理联系人、交易、任务等。"
+  },
+  "fields": {
+    "all_day": "全天",
+    "amount": "金额",
+    "assigned_to": "负责人 ID",
+    "attendees": "参与者",
+    "audience": "受众",
+    "award_date": "获奖日期",
+    "award_name": "奖项名称",
+    "category": "类别",
+    "company_id": "公司 ID",
+    "company_name": "公司",
+    "contact_id": "联系人 ID",
+    "cost_amount": "成本金额",
+    "cost_date": "成本日期",
+    "date": "日期",
+    "deal_id": "交易",
+    "department_id": "部门",
+    "description": "描述",
+    "designation_id": "职位",
+    "due_date": "到期日期",
+    "duration_type": "时长",
+    "email": "电子邮箱",
+    "employee_id": "员工",
+    "end_date": "结束日期",
+    "end_time": "结束时间",
+    "event_type": "事件类型",
+    "expires_at": "到期",
+    "first_name": "名",
+    "followable_id": "关联记录 ID",
+    "followable_type": "关联到",
+    "invoice_date": "发票日期",
+    "invoice_id": "发票",
+    "invoice_number": "发票编号",
+    "is_pinned": "已置顶",
+    "is_recurring": "重复",
+    "last_name": "姓",
+    "leave_type": "休假类型",
+    "location": "地点",
+    "manager_id": "经理 ID",
+    "meeting_date": "会议日期",
+    "meeting_url": "会议链接",
+    "name": "姓名",
+    "notes": "备注",
+    "parent_id": "父级 ID",
+    "payment_date": "付款日期",
+    "payment_method": "付款方式",
+    "payment_reference": "参考编号",
+    "phone": "电话",
+    "position": "职位",
+    "priority": "优先级",
+    "project_id": "项目 ID",
+    "publish_date": "发布日期",
+    "reason": "原因",
+    "role": "角色",
+    "scope": "范围",
+    "severity": "严重程度",
+    "source": "来源",
+    "stage": "阶段",
+    "start_date": "开始日期",
+    "start_time": "开始时间",
+    "status": "状态",
+    "summary": "摘要",
+    "title": "标题",
+    "type": "类型",
+    "user_id": "用户 ID",
+    "vendor_name": "供应商",
+    "vendor_po_number": "供应商采购订单号",
+    "visibility_scope": "可见范围"
+  },
+  "help": {
+    "canDoTitle": "助手能做什么",
+    "gettingStarted": "入门指南",
+    "intro": "AI 助手已在整个 NexCRM 中上线。从任何页面打开它，即可聊天、获取洞察或起草记录。",
+    "openAssistant": "打开助手",
+    "pageTitle": "AI 帮助",
+    "steps": [
+      {
+        "description": "打开下方的 AI 面板，或从应用中的任何位置点击顶部栏的助手按钮。",
+        "title": "打开助手"
+      },
+      {
+        "description": "询问有关 CRM 数据的问题，或描述要创建的记录——助手会提出一项操作，供您确认后才保存。",
+        "title": "提问或指示"
+      },
+      {
+        "description": "在大多数记录详情页（联系人、交易、项目、工单等）上，使用“使用 AI 摘要”按钮在面板中即时获取概览。",
+        "title": "摘要任何记录"
+      }
+    ],
+    "tools": [
+      {
+        "description": "生成专业的电子邮件、提案和跟进消息。",
+        "title": "AI 写作助手"
+      },
+      {
+        "description": "获取有关联系人、潜在客户和交易的智能洞察。",
+        "title": "AI CRM 助手"
+      },
+      {
+        "description": "快速准确地起草支持工单回复。",
+        "title": "AI 支持回复助手"
+      },
+      {
+        "description": "生成交易摘要和管道分析报告。",
+        "title": "AI 销售摘要助手"
+      }
+    ],
+    "tryIt": "试一试"
+  },
+  "summarize": {
+    "button": "摘要",
+    "withAi": "使用 AI 摘要"
+  },
+  "tools": {
+    "add_project_member": "添加项目成员",
+    "create_announcement": "发布公告",
+    "create_client": "创建客户",
+    "create_client_payment": "记录客户付款",
+    "create_company": "创建公司",
+    "create_contact": "创建联系人",
+    "create_deal": "创建交易",
+    "create_department": "创建部门",
+    "create_designation": "创建职位",
+    "create_employee": "创建员工",
+    "create_event": "创建事件",
+    "create_follow_up": "添加跟进",
+    "create_goal": "创建目标",
+    "create_holiday": "创建假期",
+    "create_invoice": "创建发票",
+    "create_lead": "创建潜在客户",
+    "create_leave_request": "提交休假申请",
+    "create_meeting": "安排会议",
+    "create_project": "创建项目",
+    "create_task": "创建任务",
+    "create_ticket": "创建工单",
+    "create_vendor_cost": "记录供应商成本"
+  }
+}

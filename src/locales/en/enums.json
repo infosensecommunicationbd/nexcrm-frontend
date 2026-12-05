@@ -1,0 +1,534 @@
+{
+  "leadStage": {
+    "new": "New",
+    "contacted": "Contacted",
+    "qualified": "Qualified",
+    "proposal": "Proposal",
+    "negotiation": "Negotiation",
+    "won": "Won",
+    "lost": "Lost"
+  },
+  "leadSource": {
+    "website": "Website",
+    "referral": "Referral",
+    "social_media": "Social Media",
+    "cold_call": "Cold Call",
+    "email_campaign": "Email Campaign",
+    "other": "Other"
+  },
+  "leadNoteType": {
+    "general": "General",
+    "follow_up": "Follow Up",
+    "meeting": "Meeting",
+    "call": "Call",
+    "email": "Email",
+    "other": "Other"
+  },
+  "dealStage": {
+    "discovery": "Discovery",
+    "proposal": "Proposal",
+    "negotiation": "Negotiation",
+    "won": "Won",
+    "lost": "Lost"
+  },
+  "dealPipeline": {
+    "default": "Default",
+    "enterprise": "Enterprise"
+  },
+  "dealLifecycle": {
+    "open": "Open",
+    "won": "Won",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "paid": "Paid",
+    "closed": "Closed"
+  },
+  "dealPriority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent",
+    "critical": "Critical"
+  },
+  "companyIndustry": {
+    "Technology": "Technology",
+    "Finance": "Finance",
+    "Healthcare": "Healthcare",
+    "Education": "Education",
+    "Retail": "Retail",
+    "Manufacturing": "Manufacturing",
+    "Other": "Other"
+  },
+  "companyType": {
+    "Sole Proprietorship": "Sole Proprietorship",
+    "Partnership": "Partnership",
+    "LLC": "Limited Liability Company (LLC)",
+    "Corporation": "Corporation",
+    "Public": "Public",
+    "Private": "Private",
+    "Non-Profit": "Non-Profit",
+    "Government": "Government",
+    "Self-Employed": "Self-Employed",
+    "Other": "Other"
+  },
+  "companyEmployeeCount": {
+    "1-10": "1-10",
+    "11-50": "11-50",
+    "51-200": "51-200",
+    "201-500": "201-500",
+    "501-1000": "501-1000",
+    "1001-5000": "1001-5000",
+    "5000+": "5000+"
+  },
+  "leadStatus": {
+    "new": "New",
+    "open": "Open",
+    "in_progress": "In Progress",
+    "open_deal": "Open Deal",
+    "unqualified": "Unqualified",
+    "attempted": "Attempted To Contact",
+    "connected": "Connected",
+    "bad_timing": "Bad Timing"
+  },
+  "lifecycleStage": {
+    "subscriber": "Subscriber",
+    "lead": "Lead",
+    "mql": "Marketing Qualified Lead",
+    "sql": "Sales Qualified Lead",
+    "opportunity": "Opportunity",
+    "customer": "Customer",
+    "evangelist": "Evangelist",
+    "other": "Other"
+  },
+  "activityFilter": {
+    "empty": "All",
+    "note": "Notes",
+    "email": "Emails",
+    "call": "Calls",
+    "meeting": "Meetings",
+    "task": "Tasks"
+  },
+  "callOutcome": {
+    "connected": "Connected",
+    "left_voicemail": "Left Voicemail",
+    "no_answer": "No Answer",
+    "busy": "Busy",
+    "wrong_number": "Wrong Number"
+  },
+  "projectStatus": {
+    "draft": "Draft",
+    "not_started": "Not Started",
+    "planning": "Planning",
+    "in_progress": "In Progress",
+    "on_hold": "On Hold",
+    "review": "Review",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "projectPriority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "projectVisibility": {
+    "internal": "Internal Only",
+    "shared_with_client": "Shared With Client",
+    "restricted": "Restricted Team Access"
+  },
+  "projectClientPermission": {
+    "view_only": "View Only",
+    "view_comment": "View + Comment",
+    "view_comment_chat": "View + Comment + Chat",
+    "view_comment_chat_tasks": "View + Comment + Chat + Create Tasks",
+    "full_collaboration": "Full Collaboration"
+  },
+  "projectContentVisibility": {
+    "internal": "Internal",
+    "shared_with_client": "Shared With Client"
+  },
+  "projectUpdateVisibility": {
+    "internal": "Internal Only",
+    "client_visible": "Client Visible"
+  },
+  "milestoneStatus": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "overdue": "Overdue"
+  },
+  "taskStatus": {
+    "todo": "To Do",
+    "pending": "Pending",
+    "due": "Due",
+    "completed": "Completed",
+    "failed": "Failed",
+    "cancelled": "Cancelled"
+  },
+  "taskPriority": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "none": "None"
+  },
+  "taskVisibility": {
+    "internal": "Internal Only",
+    "shared_with_client": "Shared With Client"
+  },
+  "taskRecurrence": {
+    "daily": "Daily",
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "quarterly": "Quarterly",
+    "semiannual": "6 Months",
+    "yearly": "Yearly"
+  },
+  "ticketStatus": {
+    "open": "Open",
+    "in_progress": "In Progress",
+    "waiting_on_client": "Waiting On Client",
+    "resolved": "Resolved",
+    "closed": "Closed"
+  },
+  "ticketPriority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "urgent": "Urgent"
+  },
+  "ticketVisibilityScope": {
+    "internal_only": "Internal Only",
+    "assigned_client_only": "Assigned Client Only",
+    "company_all_clients": "All Company Clients"
+  },
+  "hrEmployeeStatus": {
+    "active": "Active",
+    "inactive": "Inactive",
+    "on_leave": "On Leave",
+    "probation": "Probation",
+    "invited": "Invited",
+    "inviteExpired": "Invite expired"
+  },
+  "leaveStatus": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "cancelled": "Cancelled"
+  },
+  "leaveDuration": {
+    "full_day": "Full Day",
+    "multiple": "Multiple Days",
+    "first_half": "First Half",
+    "second_half": "Second Half"
+  },
+  "leaveType": {
+    "Sick Leave": "Sick Leave",
+    "Casual Leave": "Casual Leave",
+    "Annual Leave": "Annual Leave",
+    "Maternity Leave": "Maternity Leave",
+    "Paternity Leave": "Paternity Leave",
+    "Unpaid Leave": "Unpaid Leave"
+  },
+  "attendanceStatus": {
+    "present": "Present",
+    "absent": "Absent",
+    "half_day": "Half Day",
+    "late": "Late",
+    "on_leave": "On Leave",
+    "day_off": "Day Off",
+    "holiday": "Holiday"
+  },
+  "attendanceSource": {
+    "office": "Office",
+    "home": "Home",
+    "remote": "Remote"
+  },
+  "shiftType": {
+    "day_off": "Day Off",
+    "general": "General Shift",
+    "morning": "Morning Shift",
+    "evening": "Evening Shift",
+    "night": "Night Shift"
+  },
+  "goalStatus": {
+    "Not Started": "Not Started",
+    "In Progress": "In Progress",
+    "On Track": "On Track",
+    "At Risk": "At Risk",
+    "Completed": "Completed",
+    "Not met": "Not Met",
+    "Cancelled": "Cancelled",
+    "On Hold": "On Hold",
+    "Failed": "Failed"
+  },
+  "goalMetricType": {
+    "percentage": "Percentage",
+    "checklist": "Milestone Checklist",
+    "yes_no": "Yes / No",
+    "key_results": "Key Results",
+    "linked": "Linked Project / Tasks"
+  },
+  "goalVisibility": {
+    "Private": "Private",
+    "Team visible": "Team Visible"
+  },
+  "goalReminder": {
+    "empty": "No reminder",
+    "Weekly": "Weekly",
+    "Bi-weekly": "Bi-weekly",
+    "Monthly": "Monthly",
+    "Custom": "Custom date"
+  },
+  "goalKeyResultStatus": {
+    "Not Started": "Not Started",
+    "In Progress": "In Progress",
+    "Completed": "Completed"
+  },
+  "goalType": {
+    "Monthly": "Monthly",
+    "Quarterly": "Quarterly",
+    "Annual": "Annual"
+  },
+  "goalPriority": {
+    "Low": "Low",
+    "Medium": "Medium",
+    "High": "High",
+    "Critical": "Critical"
+  },
+  "goalCategory": {
+    "Performance": "Performance",
+    "Professional Development": "Professional Development",
+    "Learning & Growth": "Learning & Growth",
+    "Team Collaboration": "Team Collaboration",
+    "Company Alignment": "Company Alignment"
+  },
+  "goalApproval": {
+    "Pending": "Pending",
+    "Approved": "Approved",
+    "Rejected": "Rejected",
+    "Accepted": "Accepted"
+  },
+  "incentiveType": {
+    "Bonus": "Bonus",
+    "Commission": "Commission",
+    "Performance Award": "Performance Award",
+    "Spot Bonus": "Spot Bonus",
+    "Referral Bonus": "Referral Bonus",
+    "Sales Incentive": "Sales Incentive",
+    "Other": "Other"
+  },
+  "incentiveStatus": {
+    "Pending": "Pending",
+    "Approved": "Approved",
+    "Rejected": "Rejected",
+    "Paid": "Paid"
+  },
+  "reviewType": {
+    "Annual Review": "Annual Review",
+    "Mid-Year Review": "Mid-Year Review",
+    "Probation Review": "Probation Review",
+    "360° Review": "360° Review",
+    "Performance Improvement Plan": "Performance Improvement Plan"
+  },
+  "reviewStatus": {
+    "Pending": "Pending",
+    "In Progress": "In Progress",
+    "Completed": "Completed",
+    "Overdue": "Overdue",
+    "Cancelled": "Cancelled"
+  },
+  "reviewBehavior": {
+    "Outstanding": "Outstanding",
+    "Strong": "Strong",
+    "Solid": "Solid",
+    "Developing": "Developing",
+    "Needs work": "Needs Work"
+  },
+  "reviewPromotion": {
+    "empty": "Not assessed",
+    "Yes": "Yes",
+    "No": "No"
+  },
+  "goalReviewAchieved": {
+    "Achieved": "Achieved",
+    "Partially achieved": "Partially Achieved",
+    "Not achieved": "Not Achieved"
+  },
+  "quoteStatus": {
+    "draft": "Draft",
+    "sent": "Sent",
+    "viewed": "Viewed",
+    "accepted": "Accepted",
+    "declined": "Declined",
+    "expired": "Expired",
+    "converted": "Converted"
+  },
+  "discountType": {
+    "percent": "% off",
+    "fixed": "Amount off"
+  },
+  "subscriptionStatus": {
+    "active": "Active",
+    "paused": "Paused",
+    "cancelled": "Cancelled",
+    "expired": "Expired"
+  },
+  "billingCycle": {
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "quarterly": "Quarterly",
+    "yearly": "Yearly"
+  },
+  "campaignType": {
+    "email": "Email",
+    "social": "Social",
+    "ads": "Ads",
+    "event": "Event",
+    "content": "Content",
+    "webinar": "Webinar",
+    "other": "Other"
+  },
+  "campaignStatus": {
+    "draft": "Draft",
+    "scheduled": "Scheduled",
+    "active": "Active",
+    "paused": "Paused",
+    "completed": "Completed",
+    "cancelled": "Cancelled"
+  },
+  "adPlatform": {
+    "google": "Google",
+    "meta": "Meta",
+    "linkedin": "LinkedIn",
+    "tiktok": "TikTok",
+    "x": "X",
+    "other": "Other"
+  },
+  "adStatus": {
+    "draft": "Draft",
+    "active": "Active",
+    "paused": "Paused",
+    "completed": "Completed"
+  },
+  "socialChannel": {
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "linkedin": "LinkedIn",
+    "twitter": "Twitter",
+    "youtube": "YouTube",
+    "email": "Email",
+    "other": "Other"
+  },
+  "socialPostStatus": {
+    "draft": "Draft",
+    "scheduled": "Scheduled",
+    "published": "Published"
+  },
+  "formStatus": {
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "currency": {
+    "USD": "USD — US Dollar",
+    "EUR": "EUR — Euro",
+    "GBP": "GBP — British Pound",
+    "CAD": "CAD — Canadian Dollar",
+    "AUD": "AUD — Australian Dollar",
+    "AED": "AED — UAE Dirham",
+    "INR": "INR — Indian Rupee",
+    "SGD": "SGD — Singapore Dollar",
+    "JPY": "JPY — Japanese Yen",
+    "CNY": "CNY — Chinese Yuan"
+  },
+  "projectClientFeature": {
+    "updates": "Updates",
+    "files": "Files",
+    "chat": "Chat",
+    "tasks": "Tasks",
+    "milestones": "Milestones",
+    "notes": "Notes",
+    "comments": "Comments"
+  },
+  "projectClientFeatureInteract": {
+    "files": "Upload",
+    "chat": "Post",
+    "tasks": "Create",
+    "comments": "Add"
+  },
+  "invoiceStatus": {
+    "draft": "Draft",
+    "sent": "Sent",
+    "overdue": "Overdue",
+    "partially_paid": "Partially Paid",
+    "paid": "Paid",
+    "cancelled": "Cancelled"
+  },
+  "vendorCostStatus": {
+    "unpaid": "Unpaid",
+    "partially_paid": "Partially Paid",
+    "paid": "Paid",
+    "cancelled": "Cancelled"
+  },
+  "poStatus": {
+    "draft": "Draft",
+    "active": "Active",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "superseded": "Superseded"
+  },
+  "expenseStatus": {
+    "pending": "Pending",
+    "approved": "Approved",
+    "reimbursed": "Reimbursed",
+    "rejected": "Rejected"
+  },
+  "paymentMethod": {
+    "bank_transfer": "Bank Transfer",
+    "cheque": "Cheque",
+    "cash": "Cash",
+    "credit_card": "Credit Card",
+    "other": "Other"
+  },
+  "projectHealth": {
+    "healthy": "Healthy",
+    "at_risk": "At Risk",
+    "critical": "Critical",
+    "not_started": "Not Started"
+  },
+  "projectHealthStrings": {
+    "noRiskFactors": "No risk factors",
+    "score": "Score {{score}}/100"
+  },
+  "clientFeatureLevel": {
+    "interactWith": "Interact ({{action}})",
+    "none": "Hidden",
+    "view": "View",
+    "interact": "Interact"
+  },
+  "maritalStatus": {
+    "single": "Single",
+    "married": "Married",
+    "divorced": "Divorced",
+    "widowed": "Widowed",
+    "widower": "Widower"
+  },
+  "shiftTypeShort": {
+    "general": "GS",
+    "morning": "MS",
+    "evening": "ES",
+    "night": "NS",
+    "day_off": "Off"
+  },
+  "reviewRating": {
+    "5": "Exceeds expectations",
+    "4": "Exceeds expectations",
+    "3": "Meets expectations",
+    "2": "Needs support",
+    "1": "At risk",
+    "0": "Meets expectations"
+  },
+  "common": {
+    "all": "All"
+  }
+}
